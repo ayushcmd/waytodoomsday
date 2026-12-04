@@ -27,7 +27,8 @@ export function useWatched() {
   }, []);
 
   const toggleWatched = useCallback((id) => {
-    const next = { ...readStorage(), [id]: !readStorage()[id] };
+    const previous = readStorage();
+    const next = { ...previous, [id]: !previous[id] };
     writeStorage(next);
   }, []);
 

@@ -1,7 +1,8 @@
+import { memo } from "react";
 import CharacterAvatar from "./CharacterAvatar.jsx";
 import { getUniverseById, getTeamById, getPortrayalPortraitUrl } from "../../data/encyclopedia/index.js";
 
-export default function CharacterCard({ character }) {
+function CharacterCard({ character }) {
   const universe = getUniverseById(character.universeId);
   const portraitUrl = getPortrayalPortraitUrl(character);
   const primaryTeam = character.teamMemberships?.[0]
@@ -29,7 +30,7 @@ export default function CharacterCard({ character }) {
       aria-label={`View profile of ${character.name}, portrayed by ${character.actor}`}
     >
       {/* Top Banner / Avatar */}
-      <div className="relative aspect-[3/4] w-full overflow-hidden">
+      <div className="bounded-card-media relative aspect-[3/4] w-full overflow-hidden">
         <CharacterAvatar
           src={portraitUrl}
           alt={`Actor portrait of ${character.actor} (${character.name})`}
@@ -42,7 +43,7 @@ export default function CharacterCard({ character }) {
         {/* Floating Badges */}
         <div className="absolute top-3 left-3 right-3 flex items-start justify-between gap-2 z-10 pointer-events-none">
           <span
-            className={`text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full border backdrop-blur-md ${
+            className={`text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full border bg-neutral-950/85 ${
               universe?.badgeColor || "border-white/20 text-white bg-black/60"
             }`}
           >
@@ -50,7 +51,7 @@ export default function CharacterCard({ character }) {
           </span>
 
           <span
-            className={`text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full border backdrop-blur-md ${
+            className={`text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full border bg-neutral-950/85 ${
               roleColors[character.role] || "border-white/20 text-white bg-black/60"
             }`}
           >
@@ -61,7 +62,7 @@ export default function CharacterCard({ character }) {
         {/* Film debut year badge at bottom right of image */}
         {character.filmDebut && (
           <div className="absolute bottom-3 right-3 z-10 pointer-events-none">
-            <span className="text-[10px] font-mono font-medium px-2 py-0.5 rounded-md bg-black/80 border border-white/15 text-neutral-300 backdrop-blur-sm">
+            <span className="text-[10px] font-mono font-medium px-2 py-0.5 rounded-md bg-black/80 border border-white/15 text-neutral-300">
               Debut {character.filmDebut.year}
             </span>
           </div>
@@ -107,3 +108,5 @@ export default function CharacterCard({ character }) {
     </a>
   );
 }
+
+export default memo(CharacterCard);

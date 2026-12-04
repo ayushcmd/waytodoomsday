@@ -6,6 +6,8 @@ import {
   getUniverseById,
 } from "../../data/encyclopedia/index.js";
 
+const memberCounts = new Map(TEAMS.map(team => [team.id, getTeamMembers(team.id).length]));
+
 export default function TeamDirectory() {
   const searchInputId = useId();
   const [universe, setUniverse] = useState("all");
@@ -141,7 +143,7 @@ export default function TeamDirectory() {
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
         {filteredTeams.map((t) => {
           const u = getUniverseById(t.universeId);
-          const members = getTeamMembers(t.id);
+          const memberCount = memberCounts.get(t.id) ?? 0;
 
           return (
             <a
@@ -176,7 +178,7 @@ export default function TeamDirectory() {
 
               <div className="mt-6 pt-4 border-t border-white/5 flex items-center justify-between text-xs text-muted">
                 <span className="font-medium text-emerald-400">
-                  {members.length} {members.length === 1 ? "verified member" : "verified members"}
+                  {memberCount} {memberCount === 1 ? "verified member" : "verified members"}
                 </span>
                 <span className="group-hover:text-white transition-colors">
                   Explore roster →

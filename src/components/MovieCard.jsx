@@ -1,5 +1,5 @@
-import { useState, useEffect } from "react";
-import { motion, AnimatePresence } from "framer-motion";
+import { memo, useState, useEffect, useRef } from "react";
+import { observeActivity } from "../utils/visibleActivity.js";
 
 const TYPE_LABEL = { movie: "Movie", series: "Series", special: "Special" };
 const TYPE_COLOR = { movie: "bg-accent", series: "bg-steel", special: "bg-accent" };
@@ -12,26 +12,36 @@ function getTimeRemaining(releaseDate) {
   return { days, hours };
 }
 
-function useCountdown(releaseDate) {
-  const [timeLeft, setTimeLeft] = useState(() =>
-    releaseDate ? getTimeRemaining(releaseDate) : null
-  );
+function useCountdown(releaseDate, cardRef) {
+  // A static build cannot know the viewer's current release countdown.
+  const [timeLeft, setTimeLeft] = useState(releaseDate ? undefined : null);
 
   useEffect(() => {
     if (!releaseDate) return;
-    const tick = () => setTimeLeft(getTimeRemaining(releaseDate));
-    tick();
-    const id = setInterval(tick, 60 * 1000);
-    return () => clearInterval(id);
-  }, [releaseDate]);
+    let timer;
+    const stop = () => { clearInterval(timer); timer = undefined; };
+    const tick = () => {
+      const next = getTimeRemaining(releaseDate);
+      setTimeLeft(next);
+      if (!next) stop();
+      return next;
+    };
+    const dispose = observeActivity(cardRef.current, active => {
+      stop();
+      if (active && tick()) timer = setInterval(tick, 60 * 1000);
+    }, { respectMotion: false });
+    return () => { dispose(); stop(); };
+  }, [releaseDate, cardRef]);
 
   return timeLeft;
 }
 
-export default function MovieCard({ item, watched, onToggleWatched, layout = "timeline", sortMode = "story" }) {
+function MovieCard({ item, watched, onToggleWatched, layout = "timeline", sortMode = "story" }) {
+  const cardRef = useRef(null);
   const posterIsPlaceholder = item.poster?.includes("PLACEHOLDER");
-  const timeLeft = useCountdown(item.releaseDate);
-  const isUpcoming = !!timeLeft;
+  const timeLeft = useCountdown(item.releaseDate, cardRef);
+  const pendingRelease = Boolean(item.releaseDate) && timeLeft === undefined;
+  const isUpcoming = pendingRelease || Boolean(timeLeft);
 
   // Plain external link — set this per-movie in movies.json (e.g. "link": "https://...").
   const downloadUrl = item.link || null;
@@ -42,14 +52,10 @@ export default function MovieCard({ item, watched, onToggleWatched, layout = "ti
   const redirectUrl = item.redirect || null;
 
   return (
-    <motion.div
+    <div
+      ref={cardRef}
       id={item.id}
-      initial={{ opacity: 0, y: 40 }}
-      whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, margin: "-80px" }}
-      transition={{ duration: 0.5, ease: "easeOut" }}
-      whileHover={{ y: -6, scale: 1.015 }}
-      className={`group relative scroll-mt-24 rounded-2xl overflow-hidden border transition-colors duration-300 bg-white/[0.06] backdrop-blur-xl shadow-xl shadow-black/50 ${
+      className={`movie-card group relative scroll-mt-24 rounded-2xl overflow-hidden border bg-[#171819]/95 shadow-xl shadow-black/50 ${
         watched
           ? "border-accent/60 shadow-accent/10"
           : "border-white/10 hover:border-white/25"
@@ -57,7 +63,7 @@ export default function MovieCard({ item, watched, onToggleWatched, layout = "ti
     >
       <div className="pointer-events-none absolute inset-0 rounded-2xl bg-gradient-to-b from-white/10 via-transparent to-transparent opacity-60" />
 
-      <div className="relative aspect-[16/9] bg-black overflow-hidden">
+      <div className="bounded-card-media relative aspect-[16/9] bg-black overflow-hidden">
         {posterIsPlaceholder ? (
           <div className="media-placeholder absolute inset-0 flex flex-col items-center justify-center gap-2 text-muted">
             <span className="text-xs uppercase tracking-widest">Poster goes here</span>
@@ -68,18 +74,19 @@ export default function MovieCard({ item, watched, onToggleWatched, layout = "ti
             src={item.poster}
             alt={`${item.title} poster`}
             loading="lazy"
+            decoding="async"
             className="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
           />
         )}
         <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent" />
 
         {isUpcoming && (
-          <div className="absolute inset-0 flex flex-col items-center justify-center gap-2 bg-black/40 backdrop-blur-[2px]">
+          <div className="absolute inset-0 flex flex-col items-center justify-center gap-2 bg-black/55">
             <span className="text-[10px] font-bold uppercase tracking-[0.2em] text-white/60">
-              Coming Soon
+              {pendingRelease ? "Release countdown" : "Coming Soon"}
             </span>
             <span className="font-display text-lg text-white tracking-wide">
-              {timeLeft.days}d {timeLeft.hours}h
+              {timeLeft ? `${timeLeft.days}d ${timeLeft.hours}h` : "Checking release…"}
             </span>
           </div>
         )}
@@ -91,30 +98,18 @@ export default function MovieCard({ item, watched, onToggleWatched, layout = "ti
             {TYPE_LABEL[item.type] ?? item.type}
           </span>
           {!isUpcoming && (
-          <motion.button
+          <button
             type="button"
             onClick={() => onToggleWatched(item.id)}
             aria-pressed={watched}
-            whileTap={{ scale: 0.92 }}
             className={`text-[11px] font-bold uppercase tracking-wide px-2.5 py-1 rounded-full border transition-colors ${
               watched
                 ? "bg-white text-black border-white"
                 : "bg-transparent text-muted border-white/15 hover:border-white/40 hover:text-white"
             }`}
           >
-            <AnimatePresence mode="wait" initial={false}>
-              <motion.span
-                key={watched ? "on" : "off"}
-                initial={{ opacity: 0, scale: 0.7 }}
-                animate={{ opacity: 1, scale: 1 }}
-                exit={{ opacity: 0, scale: 0.7 }}
-                transition={{ duration: 0.15 }}
-                className="inline-block"
-              >
-                {watched ? "✓ Watched" : "Mark watched"}
-              </motion.span>
-            </AnimatePresence>
-          </motion.button>
+            <span className="inline-block">{watched ? "✓ Watched" : "Mark watched"}</span>
+          </button>
           )}
         </div>
 
@@ -140,7 +135,7 @@ export default function MovieCard({ item, watched, onToggleWatched, layout = "ti
 
         {isUpcoming ? (
           <span className="mt-1 inline-flex items-center gap-1.5 self-start text-[11px] font-bold uppercase tracking-wide px-3 py-2 rounded-full bg-white/10 text-muted border border-white/15">
-            ⏳ {timeLeft.days}d {timeLeft.hours}h until release
+            {timeLeft ? `⏳ ${timeLeft.days}d ${timeLeft.hours}h until release` : "Checking release date…"}
           </span>
         ) : (
           <div className="mt-1 flex flex-wrap items-center gap-2">
@@ -183,6 +178,7 @@ export default function MovieCard({ item, watched, onToggleWatched, layout = "ti
           </div>
         )}
       </div>
-    </motion.div>
+    </div>
   );
 }
+export default memo(MovieCard);
