@@ -4,23 +4,7 @@ import { useWatched } from "../hooks/useWatched.js";
 // Disney+'s "Countdown to Avengers: Doomsday" 15-title collection.
 // Keep this curated order separate from the main MCU chronological timeline.
 // https://www.disneyplus.com/explore/articles/countdown-to-avengers-doomsday
-const COLLECTION = [
-  { id: "x-men-2000", title: "X-Men", year: 2000, type: "movie", universe: "Fox X-Men" },
-  { id: "x2-2003", title: "X2", year: 2003, type: "movie", universe: "Fox X-Men" },
-  { id: "captain-america-first-avenger" },
-  { id: "avengers" },
-  { id: "avengers-infinity-war" },
-  { id: "avengers-endgame" },
-  { id: "loki", note: "Watch seasons 1 & 2" },
-  { id: "shang-chi" },
-  { id: "spider-man-no-way-home" },
-  { id: "doctor-strange-multiverse-of-madness" },
-  { id: "black-panther-wakanda-forever" },
-  { id: "deadpool-and-wolverine" },
-  { id: "captain-america-brave-new-world" },
-  { id: "thunderbolts" },
-  { id: "fantastic-four-first-steps" },
-];
+import { COLLECTION, WATCHLIST_SOURCE } from "../data/officialWatchlist.js";
 
 const byId = new Map(movies.map((item) => [item.id, item]));
 const items = COLLECTION.map((entry) => ({ ...byId.get(entry.id), ...entry }));
@@ -43,7 +27,7 @@ export default function OfficialWatchlist() {
               This includes two X-Men films from a separate universe; it is not the main MCU timeline.
             </p>
           </div>
-          <a href="https://www.disneyplus.com/explore/articles/countdown-to-avengers-doomsday"
+          <a href={WATCHLIST_SOURCE}
              target="_blank" rel="noopener noreferrer"
              className="text-sm text-white underline underline-offset-4 hover:text-accent shrink-0">
             View Disney+ source ↗
