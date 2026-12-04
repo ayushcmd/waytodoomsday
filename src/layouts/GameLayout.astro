@@ -1,0 +1,15 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import SiteNav from "../../components/SiteNav.astro";
+const { title, description } = Astro.props;
+---
+<Layout title={title + " | Way to Doomsday"} description={description}>
+  <SiteNav />
+  <main class="max-w-4xl mx-auto px-4 sm:px-6 py-10 sm:py-14 pb-24 min-h-[70vh]">
+    <nav aria-label="Breadcrumb" class="flex flex-wrap gap-2 text-xs text-muted mb-5">
+      <a href="/" class="hover:text-white">Home</a><span aria-hidden="true">/</span><a href="/games" class="text-accent-bright hover:text-white">Games</a>
+    </nav>
+    <slot />
+    <p class="mt-8 text-xs text-muted leading-relaxed">Unofficial Marvel fan project. Released-film content only. Not endorsed by Marvel or Disney. <a href="/#official-watchlist" class="underline">Official Doomsday watchlist</a> · <a href="/characters" class="underline">Character encyclopedia</a> · <a href="/games" class="underline">Games hub</a></p>
+  </main>
+</Layout>

@@ -1,0 +1,31 @@
+---
+import GameLayout from "../../layouts/GameLayout.astro";
+import {FanStats} from "../../components/games/GamePlayer.jsx";
+import questions from "../../data/games/questions.json";
+import characters from "../../data/games/characters.json";
+---
+<GameLayout title="Marvel Games" description="Play unlimited Marvel film trivia and identify characters from across the cinematic multiverse.">
+  <header class="mb-8">
+    <p class="text-xs font-bold uppercase tracking-widest text-accent-bright">The multiverse is your arena</p>
+    <h1 class="font-display text-6xl sm:text-8xl leading-none mt-2">MARVEL <span class="text-accent-bright">GAMES</span></h1>
+    <p class="mt-3 text-muted max-w-xl">Challenge your film knowledge, climb your personal fan rank, and play whenever you want. Two games, no daily limit, no account.</p>
+  </header>
+  <div class="grid sm:grid-cols-2 gap-4 mb-6">
+    <a href="/games/quiz" class="group relative rounded-2xl border border-green-400/25 bg-gradient-to-br from-green-950/60 to-panel p-5 sm:p-6 flex flex-col focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent-bright">
+      <div class="text-accent-bright font-mono text-xs uppercase tracking-widest">01 / Knowledge</div>
+      <div aria-hidden="true" class="font-display text-6xl text-green-300/80 mt-5">?</div>
+      <h2 class="font-display text-4xl mt-3">MARVEL QUIZ</h2>
+      <p class="text-sm text-muted mt-2 flex-1">10, 15 or 20 questions. Four options, streak bonuses and explanations. {questions.length} questions in the starter bank.</p>
+      <span class="mt-5 text-sm font-bold text-accent-bright group-hover:text-white">Start challenge →</span>
+    </a>
+    <a href="/games/guess-character" class="group relative rounded-2xl border border-blue-400/25 bg-gradient-to-br from-blue-950/50 to-panel p-5 sm:p-6 flex flex-col focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent-bright">
+      <div class="text-blue-300 font-mono text-xs uppercase tracking-widest">02 / Identity</div>
+      <div aria-hidden="true" class="font-display text-6xl text-blue-300/80 mt-5">•••</div>
+      <h2 class="font-display text-4xl mt-3">GUESS THE CHARACTER</h2>
+      <p class="text-sm text-muted mt-2 flex-1">Ten mystery characters per round. Five clues, three wrong attempts, rewards for early solves. {characters.length} characters in the starter bank.</p>
+      <span class="mt-5 text-sm font-bold text-blue-300 group-hover:text-white">Start guessing →</span>
+    </a>
+  </div>
+  <FanStats client:load />
+  <p class="mt-5 text-xs text-muted">Spoilers: select a release-year limit before playing. Questions cover the MCU, X-Men, Spider-Man, Fantastic Four, Sony and legacy Marvel films. The starter banks will expand with editorial review.</p>
+</GameLayout>

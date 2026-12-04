@@ -5,6 +5,7 @@ const navLinks = [
   { href: "/#official-watchlist", label: "Watchlist" },
   { href: "/characters", label: "Characters", highlight: true },
   { href: "/teams", label: "Teams", highlight: true },
+  { href: "/games", label: "Games", highlight: true },
   { href: "/#road-to-doomsday", label: "Road to Doomsday" },
 ];
 ---
@@ -16,7 +17,7 @@ const navLinks = [
     </a>
 
     <!-- Desktop Navigation -->
-    <div class="hidden md:flex items-center gap-5 lg:gap-6">
+    <div class="hidden lg:flex items-center gap-4 xl:gap-6">
       {navLinks.map((link) => (
         <a
           href={link.href}
@@ -37,7 +38,8 @@ const navLinks = [
       type="button"
       aria-label="Toggle navigation menu"
       aria-expanded="false"
-      class="md:hidden p-2 rounded-lg text-muted hover:text-white hover:bg-white/5 focus:outline-none focus:ring-1 focus:ring-accent"
+      aria-controls="mobile-nav-menu"
+      class="lg:hidden p-2 rounded-lg text-muted hover:text-white hover:bg-white/5 focus:outline-none focus:ring-1 focus:ring-accent"
     >
       <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
@@ -46,7 +48,7 @@ const navLinks = [
   </div>
 
   <!-- Mobile Dropdown Menu -->
-  <div id="mobile-nav-menu" class="hidden md:hidden border-t border-white/5 bg-bg/95 backdrop-blur-2xl px-4 py-4 space-y-3">
+  <div id="mobile-nav-menu" class="hidden lg:hidden border-t border-white/5 bg-bg/95 backdrop-blur-2xl px-4 py-4 space-y-3">
     {navLinks.map((link) => (
       <a
         href={link.href}

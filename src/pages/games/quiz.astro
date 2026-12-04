@@ -1,0 +1,10 @@
+---
+import GameLayout from "../../layouts/GameLayout.astro";
+import GamePlayer from "../../components/games/GamePlayer.jsx";
+import bank from "../../data/games/questions.json";
+---
+<GameLayout title="Marvel Knowledge Quiz" description="Test your knowledge of released Marvel films in unlimited randomized trivia rounds.">
+  <h1 class="font-display text-5xl sm:text-6xl text-white leading-none mb-5">MARVEL KNOWLEDGE QUIZ</h1>
+  <GamePlayer mode="quiz" bank={bank} client:load />
+  <noscript><p class="mt-4 text-amber-200">Enable JavaScript to play. No account or server connection is needed for gameplay.</p></noscript>
+</GameLayout>

@@ -145,11 +145,15 @@
     "universe": "mcu",
     "scope": "MCU",
     "acceptedAnswers": [
-      "black panther",
       "tchalla",
-      "t challa"
+      "t challa",
+      "black panther tchalla",
+      "black panther t challa",
+      "chadwick boseman black panther"
     ],
-    "ambiguousAnswers": [],
+    "ambiguousAnswers": [
+      "black panther"
+    ],
     "filmIds": [
       "black-panther"
     ],
@@ -248,7 +252,7 @@
     ],
     "spoilerYear": 2002,
     "clues": [
-      "I take photographs for a newspaper.",
+      "I struggle to balance school and a new set of abilities.",
       "I produce webbing without mechanical web-shooters.",
       "My best friend is Harry Osborn.",
       "I face Norman Osborn's alter ego.",
@@ -281,7 +285,7 @@
     ],
     "spoilerYear": 2012,
     "clues": [
-      "I investigate my parents' scientific past.",
+      "I become interested in my father's past research.",
       "I build mechanical web-shooters.",
       "I seek out Dr. Curt Connors.",
       "I face the Lizard.",
@@ -470,12 +474,19 @@
     "universe": "fox-xmen",
     "scope": "X-Men (Fox)",
     "acceptedAnswers": [
+      "fox wolverine",
+      "original wolverine",
+      "wolverine 2000",
+      "2000 wolverine",
+      "logan 2000",
+      "x men wolverine",
+      "wolverine x men"
+    ],
+    "ambiguousAnswers": [
       "wolverine",
       "logan",
-      "fox wolverine",
-      "original wolverine"
+      "hugh jackman wolverine"
     ],
-    "ambiguousAnswers": [],
     "filmIds": [
       "x-men-2000"
     ],
@@ -499,11 +510,18 @@
     "universe": "fox-xmen",
     "scope": "X-Men (Fox)",
     "acceptedAnswers": [
-      "magneto",
-      "erik lehnsherr",
-      "ian mckellen magneto"
+      "ian mckellen magneto",
+      "magneto ian mckellen",
+      "magneto 2000",
+      "2000 magneto",
+      "original magneto",
+      "older magneto",
+      "erik lehnsherr 2000"
     ],
-    "ambiguousAnswers": [],
+    "ambiguousAnswers": [
+      "magneto",
+      "erik lehnsherr"
+    ],
     "filmIds": [
       "x-men-2000"
     ],
@@ -555,10 +573,14 @@
     "scope": "X-Men (Fox)",
     "acceptedAnswers": [
       "deadpool",
-      "wade wilson",
-      "2016 deadpool"
+      "2016 deadpool",
+      "deadpool 2016",
+      "wade wilson 2016",
+      "ryan reynolds deadpool"
     ],
-    "ambiguousAnswers": [],
+    "ambiguousAnswers": [
+      "wade wilson"
+    ],
     "filmIds": [
       "deadpool-2016"
     ],
@@ -661,7 +683,7 @@
     "spoilerYear": 2025,
     "clues": [
       "I am a scientist in a retro-futuristic reality.",
-      "My family includes a pilot and a rocky-skinned teammate.",
+      "My team operates from the Baxter Building.",
       "I help face a cosmic threat.",
       "My body stretches.",
       "Pedro Pascal portrays me."
@@ -678,12 +700,19 @@
     "universe": "story-fantastic-four",
     "scope": "Story F4",
     "acceptedAnswers": [
-      "the thing",
-      "thing",
-      "ben grimm",
-      "2005 thing"
+      "2005 thing",
+      "thing 2005",
+      "the thing 2005",
+      "2005 the thing",
+      "ben grimm 2005",
+      "michael chiklis thing",
+      "michael chiklis the thing"
     ],
-    "ambiguousAnswers": [],
+    "ambiguousAnswers": [
+      "thing",
+      "the thing",
+      "ben grimm"
+    ],
     "filmIds": [
       "fantastic-four-2005"
     ],
@@ -707,11 +736,17 @@
     "universe": "sony-ssu",
     "scope": "SSU",
     "acceptedAnswers": [
-      "venom",
-      "eddie brock",
-      "tom hardy venom"
+      "tom hardy venom",
+      "venom tom hardy",
+      "venom 2018",
+      "2018 venom",
+      "eddie brock 2018",
+      "sony venom"
     ],
-    "ambiguousAnswers": [],
+    "ambiguousAnswers": [
+      "venom",
+      "eddie brock"
+    ],
     "filmIds": [
       "venom-2018"
     ],
