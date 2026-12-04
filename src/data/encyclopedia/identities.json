@@ -460,5 +460,149 @@
     "name": "Billy Russoti",
     "heroName": "Jigsaw",
     "description": "Vain mobster disfigured by glass-crushing machinery during a raid by the Punisher, reborn as the vengeful Jigsaw."
+  },
+  {
+    "id": "sersi",
+    "name": "Sersi",
+    "heroName": "Sersi",
+    "description": "Cinematic character identity for Sersi; specific film incarnations are recorded separately."
+  },
+  {
+    "id": "ikaris",
+    "name": "Ikaris",
+    "heroName": "Ikaris",
+    "description": "Cinematic character identity for Ikaris; specific film incarnations are recorded separately."
+  },
+  {
+    "id": "thena",
+    "name": "Thena",
+    "heroName": "Thena",
+    "description": "Cinematic character identity for Thena; specific film incarnations are recorded separately."
+  },
+  {
+    "id": "ajak",
+    "name": "Ajak",
+    "heroName": "Ajak",
+    "description": "Cinematic character identity for Ajak; specific film incarnations are recorded separately."
+  },
+  {
+    "id": "kingo",
+    "name": "Kingo",
+    "heroName": "Kingo",
+    "description": "Cinematic character identity for Kingo; specific film incarnations are recorded separately."
+  },
+  {
+    "id": "sprite",
+    "name": "Sprite",
+    "heroName": "Sprite",
+    "description": "Cinematic character identity for Sprite; specific film incarnations are recorded separately."
+  },
+  {
+    "id": "phastos",
+    "name": "Phastos",
+    "heroName": "Phastos",
+    "description": "Cinematic character identity for Phastos; specific film incarnations are recorded separately."
+  },
+  {
+    "id": "makkari",
+    "name": "Makkari",
+    "heroName": "Makkari",
+    "description": "Cinematic character identity for Makkari; specific film incarnations are recorded separately."
+  },
+  {
+    "id": "druig",
+    "name": "Druig",
+    "heroName": "Druig",
+    "description": "Cinematic character identity for Druig; specific film incarnations are recorded separately."
+  },
+  {
+    "id": "gilgamesh",
+    "name": "Gilgamesh",
+    "heroName": "Gilgamesh",
+    "description": "Cinematic character identity for Gilgamesh; specific film incarnations are recorded separately."
+  },
+  {
+    "id": "john-walker",
+    "name": "John Walker",
+    "heroName": "U.S. Agent",
+    "description": "Cinematic character identity for John Walker; specific film incarnations are recorded separately."
+  },
+  {
+    "id": "alexei-shostakov",
+    "name": "Alexei Shostakov",
+    "heroName": "Red Guardian",
+    "description": "Cinematic character identity for Alexei Shostakov; specific film incarnations are recorded separately."
+  },
+  {
+    "id": "ava-starr",
+    "name": "Ava Starr",
+    "heroName": "Ghost",
+    "description": "Cinematic character identity for Ava Starr; specific film incarnations are recorded separately."
+  },
+  {
+    "id": "robert-reynolds",
+    "name": "Robert Reynolds",
+    "heroName": "Bob Reynolds",
+    "description": "Cinematic character identity for Robert Reynolds; specific film incarnations are recorded separately."
+  },
+  {
+    "id": "antonia-dreykov",
+    "name": "Taskmaster",
+    "heroName": "Taskmaster",
+    "description": "Cinematic character identity for Taskmaster; specific film incarnations are recorded separately."
+  },
+  {
+    "id": "remy-lebeau",
+    "name": "Remy LeBeau",
+    "heroName": "Gambit (Void)",
+    "description": "Cinematic character identity for Remy LeBeau; specific film incarnations are recorded separately."
+  },
+  {
+    "id": "mbaku",
+    "name": "M'Baku",
+    "heroName": "M'Baku",
+    "description": "Cinematic character identity for M'Baku; specific film incarnations are recorded separately."
+  },
+  {
+    "id": "namora",
+    "name": "Namora",
+    "heroName": "Namora",
+    "description": "Cinematic character identity for Namora; specific film incarnations are recorded separately."
+  },
+  {
+    "id": "cassie-lang",
+    "name": "Cassie Lang",
+    "heroName": "Cassie Lang (Quantumania)",
+    "description": "Cinematic character identity for Cassie Lang; specific film incarnations are recorded separately."
+  },
+  {
+    "id": "joaquin-torres",
+    "name": "Joaquin Torres",
+    "heroName": "Falcon (Joaquin Torres)",
+    "description": "Cinematic character identity for Joaquin Torres; specific film incarnations are recorded separately."
+  },
+  {
+    "id": "flint-marko",
+    "name": "Flint Marko",
+    "heroName": "Sandman",
+    "description": "Cinematic character identity for Flint Marko; specific film incarnations are recorded separately."
+  },
+  {
+    "id": "harry-osborn",
+    "name": "Harry Osborn",
+    "heroName": "New Goblin",
+    "description": "Cinematic character identity for Harry Osborn; specific film incarnations are recorded separately."
+  },
+  {
+    "id": "curt-connors",
+    "name": "Curt Connors",
+    "heroName": "The Lizard",
+    "description": "Cinematic character identity for Curt Connors; specific film incarnations are recorded separately."
+  },
+  {
+    "id": "cletus-kasady",
+    "name": "Cletus Kasady",
+    "heroName": "Carnage",
+    "description": "Cinematic character identity for Cletus Kasady; specific film incarnations are recorded separately."
   }
 ]

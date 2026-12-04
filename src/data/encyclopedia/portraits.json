@@ -928,7 +928,8 @@
   {
     "actorName": "Michael B. Jordan",
     "portrayalSlugs": [
-      "killmonger"
+      "killmonger",
+      "johnny-storm-michael-b-jordan"
     ],
     "tmdb": {
       "personId": 135651,
@@ -1569,6 +1570,546 @@
         "title": "The Punisher",
         "year": 1989,
         "character": "Frank Castle",
+        "mediaType": "movie"
+      }
+    }
+  },
+  {
+    "actorName": "Gemma Chan",
+    "portrayalSlugs": [
+      "sersi-gemma-chan"
+    ],
+    "tmdb": {
+      "personId": null,
+      "profilePath": null,
+      "verifiedAt": null,
+      "creditId": null,
+      "matchCredit": {
+        "title": "Eternals",
+        "year": 2021,
+        "character": "Sersi",
+        "mediaType": "movie"
+      }
+    }
+  },
+  {
+    "actorName": "Richard Madden",
+    "portrayalSlugs": [
+      "ikaris-richard-madden"
+    ],
+    "tmdb": {
+      "personId": null,
+      "profilePath": null,
+      "verifiedAt": null,
+      "creditId": null,
+      "matchCredit": {
+        "title": "Eternals",
+        "year": 2021,
+        "character": "Ikaris",
+        "mediaType": "movie"
+      }
+    }
+  },
+  {
+    "actorName": "Angelina Jolie",
+    "portrayalSlugs": [
+      "thena-angelina-jolie"
+    ],
+    "tmdb": {
+      "personId": null,
+      "profilePath": null,
+      "verifiedAt": null,
+      "creditId": null,
+      "matchCredit": {
+        "title": "Eternals",
+        "year": 2021,
+        "character": "Thena",
+        "mediaType": "movie"
+      }
+    }
+  },
+  {
+    "actorName": "Salma Hayek",
+    "portrayalSlugs": [
+      "ajak-salma-hayek"
+    ],
+    "tmdb": {
+      "personId": null,
+      "profilePath": null,
+      "verifiedAt": null,
+      "creditId": null,
+      "matchCredit": {
+        "title": "Eternals",
+        "year": 2021,
+        "character": "Ajak",
+        "mediaType": "movie"
+      }
+    }
+  },
+  {
+    "actorName": "Kumail Nanjiani",
+    "portrayalSlugs": [
+      "kingo-kumail-nanjiani"
+    ],
+    "tmdb": {
+      "personId": null,
+      "profilePath": null,
+      "verifiedAt": null,
+      "creditId": null,
+      "matchCredit": {
+        "title": "Eternals",
+        "year": 2021,
+        "character": "Kingo",
+        "mediaType": "movie"
+      }
+    }
+  },
+  {
+    "actorName": "Lia McHugh",
+    "portrayalSlugs": [
+      "sprite-lia-mchugh"
+    ],
+    "tmdb": {
+      "personId": null,
+      "profilePath": null,
+      "verifiedAt": null,
+      "creditId": null,
+      "matchCredit": {
+        "title": "Eternals",
+        "year": 2021,
+        "character": "Sprite",
+        "mediaType": "movie"
+      }
+    }
+  },
+  {
+    "actorName": "Brian Tyree Henry",
+    "portrayalSlugs": [
+      "phastos-brian-tyree-henry"
+    ],
+    "tmdb": {
+      "personId": null,
+      "profilePath": null,
+      "verifiedAt": null,
+      "creditId": null,
+      "matchCredit": {
+        "title": "Eternals",
+        "year": 2021,
+        "character": "Phastos",
+        "mediaType": "movie"
+      }
+    }
+  },
+  {
+    "actorName": "Lauren Ridloff",
+    "portrayalSlugs": [
+      "makkari-lauren-ridloff"
+    ],
+    "tmdb": {
+      "personId": null,
+      "profilePath": null,
+      "verifiedAt": null,
+      "creditId": null,
+      "matchCredit": {
+        "title": "Eternals",
+        "year": 2021,
+        "character": "Makkari",
+        "mediaType": "movie"
+      }
+    }
+  },
+  {
+    "actorName": "Barry Keoghan",
+    "portrayalSlugs": [
+      "druig-barry-keoghan"
+    ],
+    "tmdb": {
+      "personId": null,
+      "profilePath": null,
+      "verifiedAt": null,
+      "creditId": null,
+      "matchCredit": {
+        "title": "Eternals",
+        "year": 2021,
+        "character": "Druig",
+        "mediaType": "movie"
+      }
+    }
+  },
+  {
+    "actorName": "Don Lee",
+    "portrayalSlugs": [
+      "gilgamesh-don-lee"
+    ],
+    "tmdb": {
+      "personId": null,
+      "profilePath": null,
+      "verifiedAt": null,
+      "creditId": null,
+      "matchCredit": {
+        "title": "Eternals",
+        "year": 2021,
+        "character": "Gilgamesh",
+        "mediaType": "movie"
+      }
+    }
+  },
+  {
+    "actorName": "Miles Teller",
+    "portrayalSlugs": [
+      "reed-richards-miles-teller"
+    ],
+    "tmdb": {
+      "personId": null,
+      "profilePath": null,
+      "verifiedAt": null,
+      "creditId": null,
+      "matchCredit": {
+        "title": "Fantastic Four",
+        "year": 2015,
+        "character": "Reed Richards",
+        "mediaType": "movie"
+      }
+    }
+  },
+  {
+    "actorName": "Kate Mara",
+    "portrayalSlugs": [
+      "sue-storm-kate-mara"
+    ],
+    "tmdb": {
+      "personId": null,
+      "profilePath": null,
+      "verifiedAt": null,
+      "creditId": null,
+      "matchCredit": {
+        "title": "Fantastic Four",
+        "year": 2015,
+        "character": "Sue Storm",
+        "mediaType": "movie"
+      }
+    }
+  },
+  {
+    "actorName": "Jamie Bell",
+    "portrayalSlugs": [
+      "ben-grimm-jamie-bell"
+    ],
+    "tmdb": {
+      "personId": null,
+      "profilePath": null,
+      "verifiedAt": null,
+      "creditId": null,
+      "matchCredit": {
+        "title": "Fantastic Four",
+        "year": 2015,
+        "character": "Ben Grimm",
+        "mediaType": "movie"
+      }
+    }
+  },
+  {
+    "actorName": "Toby Kebbell",
+    "portrayalSlugs": [
+      "doctor-doom-toby-kebbell"
+    ],
+    "tmdb": {
+      "personId": null,
+      "profilePath": null,
+      "verifiedAt": null,
+      "creditId": null,
+      "matchCredit": {
+        "title": "Fantastic Four",
+        "year": 2015,
+        "character": "Victor von Doom",
+        "mediaType": "movie"
+      }
+    }
+  },
+  {
+    "actorName": "Wyatt Russell",
+    "portrayalSlugs": [
+      "us-agent-wyatt-russell"
+    ],
+    "tmdb": {
+      "personId": 986808,
+      "profilePath": "/zIldBzXdBWskPZB7x35G2hYEVDo.jpg",
+      "verifiedAt": "2026-11-28",
+      "creditId": 986056,
+      "matchCredit": {
+        "title": "Thunderbolts*",
+        "year": 2025,
+        "character": "John Walker",
+        "mediaType": "movie"
+      }
+    }
+  },
+  {
+    "actorName": "David Harbour",
+    "portrayalSlugs": [
+      "red-guardian-david-harbour"
+    ],
+    "tmdb": {
+      "personId": 35029,
+      "profilePath": "/qMFtMWlYVtFVyBoBhX5IoA5sN5a.jpg",
+      "verifiedAt": "2026-11-28",
+      "creditId": 986056,
+      "matchCredit": {
+        "title": "Thunderbolts*",
+        "year": 2025,
+        "character": "Alexei",
+        "mediaType": "movie"
+      }
+    }
+  },
+  {
+    "actorName": "Hannah John-Kamen",
+    "portrayalSlugs": [
+      "ghost-hannah-john-kamen"
+    ],
+    "tmdb": {
+      "personId": 1408809,
+      "profilePath": "/2fqNQQW3B7upH4rBubhxXkIIoGk.jpg",
+      "verifiedAt": "2026-11-28",
+      "creditId": 986056,
+      "matchCredit": {
+        "title": "Thunderbolts*",
+        "year": 2025,
+        "character": "Ava",
+        "mediaType": "movie"
+      }
+    }
+  },
+  {
+    "actorName": "Lewis Pullman",
+    "portrayalSlugs": [
+      "bob-reynolds-lewis-pullman"
+    ],
+    "tmdb": {
+      "personId": 1700685,
+      "profilePath": "/i2wJQ2eaVuTPaA84jzxNtxs54mO.jpg",
+      "verifiedAt": "2026-11-28",
+      "creditId": 986056,
+      "matchCredit": {
+        "title": "Thunderbolts*",
+        "year": 2025,
+        "character": "Robert Reynolds",
+        "mediaType": "movie"
+      }
+    }
+  },
+  {
+    "actorName": "Olga Kurylenko",
+    "portrayalSlugs": [
+      "taskmaster-olga-kurylenko"
+    ],
+    "tmdb": {
+      "personId": null,
+      "profilePath": null,
+      "verifiedAt": null,
+      "creditId": null,
+      "matchCredit": {
+        "title": "Black Widow",
+        "year": 2021,
+        "character": "Taskmaster",
+        "mediaType": "movie"
+      }
+    }
+  },
+  {
+    "actorName": "Kelsey Grammer",
+    "portrayalSlugs": [
+      "beast-kelsey-grammer"
+    ],
+    "tmdb": {
+      "personId": 7090,
+      "profilePath": "/qn38jJHEqRBsj50Gqo2uM38fgJx.jpg",
+      "verifiedAt": "2026-11-28",
+      "creditId": 36668,
+      "matchCredit": {
+        "title": "X-Men: The Last Stand",
+        "year": 2006,
+        "character": "Beast",
+        "mediaType": "movie"
+      }
+    }
+  },
+  {
+    "actorName": "Channing Tatum",
+    "portrayalSlugs": [
+      "gambit-channing-tatum"
+    ],
+    "tmdb": {
+      "personId": 38673,
+      "profilePath": "/a6RUGyodDsJLzb0ypXnrks2ol1G.jpg",
+      "verifiedAt": "2026-11-28",
+      "creditId": 533535,
+      "matchCredit": {
+        "title": "Deadpool & Wolverine",
+        "year": 2024,
+        "character": "Gambit",
+        "mediaType": "movie"
+      }
+    }
+  },
+  {
+    "actorName": "Winston Duke",
+    "portrayalSlugs": [
+      "mbaku-winston-duke"
+    ],
+    "tmdb": {
+      "personId": 1447932,
+      "profilePath": "/MhBiZbryibwuoEtPL9Ns8pYHC1.jpg",
+      "verifiedAt": "2026-11-28",
+      "creditId": 505642,
+      "matchCredit": {
+        "title": "Black Panther: Wakanda Forever",
+        "year": 2022,
+        "character": "M’Baku",
+        "mediaType": "movie"
+      }
+    }
+  },
+  {
+    "actorName": "Mabel Cadena",
+    "portrayalSlugs": [
+      "namora-mabel-cadena"
+    ],
+    "tmdb": {
+      "personId": 2213811,
+      "profilePath": "/z0kAf1LBESLPj4zUaXSngKH7cwg.jpg",
+      "verifiedAt": "2026-11-28",
+      "creditId": 505642,
+      "matchCredit": {
+        "title": "Black Panther: Wakanda Forever",
+        "year": 2022,
+        "character": "Namora",
+        "mediaType": "movie"
+      }
+    }
+  },
+  {
+    "actorName": "Kathryn Newton",
+    "portrayalSlugs": [
+      "cassie-lang-kathryn-newton"
+    ],
+    "tmdb": {
+      "personId": 221192,
+      "profilePath": "/3mos4oK6bps0uhQzW1L7nj5O0Gd.jpg",
+      "verifiedAt": "2026-11-28",
+      "creditId": 640146,
+      "matchCredit": {
+        "title": "Ant-Man and the Wasp: Quantumania",
+        "year": 2023,
+        "character": "Cassie Lang",
+        "mediaType": "movie"
+      }
+    }
+  },
+  {
+    "actorName": "Danny Ramirez",
+    "portrayalSlugs": [
+      "falcon-danny-ramirez"
+    ],
+    "tmdb": {
+      "personId": null,
+      "profilePath": null,
+      "verifiedAt": null,
+      "creditId": null,
+      "matchCredit": {
+        "title": "Captain America: Brave New World",
+        "year": 2025,
+        "character": "Joaquin Torres",
+        "mediaType": "movie"
+      }
+    }
+  },
+  {
+    "actorName": "Thomas Haden Church",
+    "portrayalSlugs": [
+      "sandman-thomas-haden-church"
+    ],
+    "tmdb": {
+      "personId": null,
+      "profilePath": null,
+      "verifiedAt": null,
+      "creditId": null,
+      "matchCredit": {
+        "title": "Spider-Man 3",
+        "year": 2007,
+        "character": "Sandman",
+        "mediaType": "movie"
+      }
+    }
+  },
+  {
+    "actorName": "Topher Grace",
+    "portrayalSlugs": [
+      "venom-topher-grace"
+    ],
+    "tmdb": {
+      "personId": null,
+      "profilePath": null,
+      "verifiedAt": null,
+      "creditId": null,
+      "matchCredit": {
+        "title": "Spider-Man 3",
+        "year": 2007,
+        "character": "Eddie Brock",
+        "mediaType": "movie"
+      }
+    }
+  },
+  {
+    "actorName": "James Franco",
+    "portrayalSlugs": [
+      "new-goblin-james-franco"
+    ],
+    "tmdb": {
+      "personId": null,
+      "profilePath": null,
+      "verifiedAt": null,
+      "creditId": null,
+      "matchCredit": {
+        "title": "Spider-Man 3",
+        "year": 2007,
+        "character": "Harry Osborn",
+        "mediaType": "movie"
+      }
+    }
+  },
+  {
+    "actorName": "Rhys Ifans",
+    "portrayalSlugs": [
+      "lizard-rhys-ifans"
+    ],
+    "tmdb": {
+      "personId": null,
+      "profilePath": null,
+      "verifiedAt": null,
+      "creditId": null,
+      "matchCredit": {
+        "title": "The Amazing Spider-Man",
+        "year": 2012,
+        "character": "Curt Connors",
+        "mediaType": "movie"
+      }
+    }
+  },
+  {
+    "actorName": "Woody Harrelson",
+    "portrayalSlugs": [
+      "carnage-woody-harrelson"
+    ],
+    "tmdb": {
+      "personId": null,
+      "profilePath": null,
+      "verifiedAt": null,
+      "creditId": null,
+      "matchCredit": {
+        "title": "Venom: Let There Be Carnage",
+        "year": 2021,
+        "character": "Cletus Kasady",
         "mediaType": "movie"
       }
     }

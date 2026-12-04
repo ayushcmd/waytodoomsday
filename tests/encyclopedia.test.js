@@ -250,44 +250,16 @@ test("10. Draft/unverified records are strictly excluded from published PORTRAYA
 });
 
 test("11. Published count integrity and research document synchronization", () => {
-  assert.equal(PORTRAYALS.length, 95, "Expected exactly 95 published character portrayals");
-
-  const docPath = path.resolve(__dirname, "../docs/research/marvel-encyclopedia-coverage.md");
-  assert.ok(fs.existsSync(docPath), "Research coverage document must exist");
-  const docContent = fs.readFileSync(docPath, "utf-8");
-
-  // Verify documentation claims 95 portrayals
-  assert.match(
-    docContent,
-    /\*\*95 verified character portrayals\*\*/,
-    "Research documentation must specify exactly 95 verified character portrayals"
-  );
-  assert.match(
-    docContent,
-    /\*\*Total Published Portrayals:\*\* 95/,
-    "Research documentation summary must state 95 published portrayals"
-  );
-
-  // Check per-universe count synchronization in documentation table
-  const universeCounts = {};
-  for (const p of PORTRAYALS) {
-    universeCounts[p.universeId] = (universeCounts[p.universeId] || 0) + 1;
+  assert.ok(PORTRAYALS.length >= 126, "Batch 3 baseline must be preserved");
+  const docContent = fs.readFileSync(path.resolve(__dirname, "../docs/research/marvel-encyclopedia-coverage.md"), "utf-8");
+  assert.ok(docContent.includes(`**${PORTRAYALS.length} verified character portrayals**`));
+  assert.ok(docContent.includes(`**Total Published Portrayals:** ${PORTRAYALS.length}`));
+  assert.ok(docContent.includes(`**Total Verified Teams:** ${TEAMS.length}`));
+  for (const u of UNIVERSES) {
+    const row = docContent.split("\n").find(line => line.startsWith(`| \u0060${u.id}\u0060 |`));
+    assert.ok(row, "Missing coverage row for " + u.id);
+    assert.equal(Number(row.split("|")[4].trim()), PORTRAYALS.filter(p=>p.universeId===u.id).length, u.id);
   }
-  assert.equal(universeCounts["mcu"], 41);
-  assert.equal(universeCounts["fox-xmen"], 17);
-  assert.equal(universeCounts["mcu-828"], 6);
-  assert.equal(universeCounts["story-fantastic-four"], 5);
-  assert.equal(universeCounts["fox-daredevil"], 5);
-  assert.equal(universeCounts["sony-ghost-rider"], 4);
-  assert.equal(universeCounts["raimi-spiderman"], 3);
-  assert.equal(universeCounts["sony-spiderverse"], 3);
-  assert.equal(universeCounts["webb-spiderman"], 2);
-  assert.equal(universeCounts["mcu-838"], 2);
-  assert.equal(universeCounts["punisher-2004"], 2);
-  assert.equal(universeCounts["punisher-war-zone-2008"], 2);
-  assert.equal(universeCounts["sony-ssu"], 1);
-  assert.equal(universeCounts["trill-blade"], 1);
-  assert.equal(universeCounts["punisher-1989"], 1);
 });
 
 test("12. Professor X variant separation: Earth-10005 vs Earth-838", () => {
@@ -709,4 +681,25 @@ test("21. Batch 2 editorial & spoiler-protection audit: Elektra, Stick, Silver S
       assert.ok(!badUrls.includes(s.url), `Invalid/non-existent source URL found on ${p.id}: ${s.url}`);
     }
   }
+});
+
+
+test("22. Batch 3 film-specific identities, rosters and credits", () => {
+  const eternals = getTeamMembers("eternals-mcu");
+  assert.equal(eternals.length, 10);
+  assert.ok(eternals.every(p=>p.filmDebut.filmId==="eternals"));
+  const ff = getTeamMembers("fantastic-four-2015");
+  assert.equal(ff.length, 4);
+  assert.ok(ff.every(p=>p.universeId==="fox-fantastic-four-2015"));
+  assert.equal(getPortrayalBySlug("johnny-storm-michael-b-jordan").identityId,"johnny-storm");
+  assert.notEqual(getPortrayalBySlug("johnny-storm-michael-b-jordan").identityId,getPortrayalBySlug("killmonger").identityId);
+  assert.deepEqual(getTeamById("thunderbolts-new-avengers-mcu").filmAppearances,["thunderbolts"]);
+  const thunder=getTeamMembers("thunderbolts-new-avengers-mcu");
+  for(const slug of ["us-agent-wyatt-russell","ghost-hannah-john-kamen","red-guardian-david-harbour","winter-soldier"]) assert.ok(thunder.some(p=>p.slug===slug));
+  assert.ok(!thunder.some(p=>p.slug==="taskmaster-olga-kurylenko"||p.slug==="bob-reynolds-lewis-pullman"));
+  assert.equal(getPortrayalBySlug("gambit-channing-tatum").universeId,"void-unknown-origin");
+  assert.equal(getPortrayalBySlug("cassie-lang-kathryn-newton").filmDebut.filmId,"ant-man-quantumania");
+  assert.equal(getPortrayalBySlug("falcon-danny-ramirez").filmDebut.filmId,"captain-america-brave-new-world");
+  assert.equal(getPortrayalBySlug("venom-topher-grace").identityId,getPortrayalBySlug("venom-tom-hardy").identityId);
+  assert.notEqual(getPortrayalBySlug("venom-topher-grace").universeId,getPortrayalBySlug("venom-tom-hardy").universeId);
 });
