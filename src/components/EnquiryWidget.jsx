@@ -152,6 +152,8 @@ export default function EnquiryWidget() {
     setValidationError("");
   };
 
+  const compactViewport = isOpen && (viewport?.keyboard || (viewport?.height ?? Infinity) < 420);
+
   return (
     <>
       <style>{`
@@ -179,6 +181,7 @@ export default function EnquiryWidget() {
         style={{
           bottom: "max(1.25rem, env(safe-area-inset-bottom, 1.25rem))",
           right: "max(1.25rem, env(safe-area-inset-right, 1.25rem))",
+          visibility: compactViewport ? "hidden" : undefined,
         }}
       >
         {/* Desktop Tooltip */}
@@ -265,7 +268,7 @@ export default function EnquiryWidget() {
           role="dialog"
           aria-modal="true"
           aria-labelledby="enquiry-modal-title"
-          className="fixed inset-0 z-[55] bg-black/60 backdrop-blur-sm flex items-end justify-center sm:justify-end p-3 sm:p-6 transition-opacity duration-200"
+          className="fixed inset-0 z-[55] bg-black/60 backdrop-blur-sm flex items-end justify-center sm:justify-end p-2 sm:p-4 transition-opacity duration-200"
           style={{ top: viewport?.top ?? 0, height: viewport ? viewport.height : "100dvh", bottom: "auto" }}
           onClick={handleClose}
         >
@@ -273,31 +276,22 @@ export default function EnquiryWidget() {
             ref={panelRef}
             onClick={(e) => e.stopPropagation()}
             style={{
-              maxHeight: viewport?.keyboard ? "100%" : "calc(100% - max(4.25rem, calc(env(safe-area-inset-bottom, 0px) + 3.75rem)))",
-              marginBottom: viewport?.keyboard ? 0 : "max(4.25rem, calc(env(safe-area-inset-bottom, 0px) + 3.75rem))",
-              height: activeMode === "chat" ? "36rem" : undefined,
+              maxHeight: compactViewport ? "100%" : "calc(100% - max(4.25rem, calc(env(safe-area-inset-bottom, 0px) + 3.75rem)))",
+              marginBottom: compactViewport ? 0 : "max(4.25rem, calc(env(safe-area-inset-bottom, 0px) + 3.75rem))",
+              height: activeMode === "chat" ? "44rem" : undefined,
             }}
-            className="enquiry-panel-animated min-h-0 w-full sm:w-[390px] max-w-[420px] rounded-2xl bg-[#131317] border border-white/20 shadow-2xl shadow-black/95 flex flex-col text-left overflow-hidden"
+            className="enquiry-panel-animated min-h-0 w-full sm:w-[420px] max-w-[460px] rounded-2xl bg-[#131317] border border-white/20 shadow-2xl shadow-black/95 flex flex-col text-left overflow-hidden"
           >
             {/* Top Accent Gradient Bar */}
             <div className="h-1 w-full bg-gradient-to-r from-emerald-600 via-accent-bright to-emerald-500 rounded-t-2xl flex-shrink-0" />
 
-            {/* Header */}
-            <div className="p-4 sm:p-5 border-b border-white/10 flex items-start justify-between gap-3 flex-shrink-0 bg-[#16161b]">
-              <div>
-                <div className="inline-flex items-center gap-1.5 text-[10px] font-mono uppercase tracking-widest text-accent-bright font-semibold mb-1 px-2 py-0.5 rounded-full bg-accent-bright/10 border border-accent-bright/20">
-                  <span className="w-1.5 h-1.5 rounded-full bg-accent-bright motion-safe:animate-pulse" />
-                  Way to Doomsday
-                </div>
-                <h2
-                  id="enquiry-modal-title"
-                  className="font-display text-2xl tracking-wide text-white leading-none"
-                >
+            {/* Compact shared header: keep the conversation as the main content. */}
+            <div className="px-3 py-1.5 sm:px-4 border-b border-white/10 flex items-center justify-between gap-2 shrink-0 bg-[#16161b]">
+              <div className="min-w-0">
+                <h2 id="enquiry-modal-title" className="font-display text-xl tracking-wide text-white leading-tight">
                   CHAT &amp; <span className="text-accent-bright">SUPPORT</span>
                 </h2>
-                <p className="mt-1 text-xs text-muted leading-relaxed">
-                  Ask a Marvel question or send website feedback.
-                </p>
+                <p className="text-[10px] uppercase tracking-wider text-muted leading-tight">Way to Doomsday</p>
               </div>
 
               <button
@@ -324,7 +318,7 @@ export default function EnquiryWidget() {
             </div>
 
             <div role="tablist" aria-label="Chat and support modes" onKeyDown={handleTabKeys}
-              className="mx-3 mt-2 grid grid-cols-2 gap-1 rounded-xl border border-white/10 bg-black/30 p-1 shrink-0">
+              className="mx-2 my-1 grid grid-cols-2 gap-1 rounded-lg border border-white/10 bg-black/30 p-0.5 shrink-0">
               {[
                 { id: "chat", title: "Ask Marvel AI", ref: chatTabRef },
                 { id: "enquiry", title: "Website Enquiry", ref: enquiryTabRef },
@@ -333,7 +327,7 @@ export default function EnquiryWidget() {
                   type="button" aria-selected={activeMode === tab.id}
                   aria-controls={tab.id + "-support-panel"} tabIndex={activeMode === tab.id ? 0 : -1}
                   onClick={() => setActiveMode(tab.id)}
-                  className={`min-h-11 rounded-lg px-2 py-2 text-xs font-semibold transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent-bright ${activeMode === tab.id ? "bg-accent-bright text-black" : "text-neutral-300 hover:bg-white/10"}`}>
+                  className={`min-h-11 rounded-md px-2 py-1 text-xs font-semibold transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent-bright ${activeMode === tab.id ? "bg-accent-bright text-black" : "text-neutral-300 hover:bg-white/10"}`}>
                   {tab.title}
                 </button>
               ))}
