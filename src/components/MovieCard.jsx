@@ -13,9 +13,8 @@ function getTimeRemaining(releaseDate) {
 }
 
 function useCountdown(releaseDate, cardRef) {
-  const [timeLeft, setTimeLeft] = useState(() =>
-    releaseDate ? getTimeRemaining(releaseDate) : null
-  );
+  // A static build cannot know the viewer's current release countdown.
+  const [timeLeft, setTimeLeft] = useState(releaseDate ? undefined : null);
 
   useEffect(() => {
     if (!releaseDate) return;
@@ -41,7 +40,8 @@ function MovieCard({ item, watched, onToggleWatched, layout = "timeline", sortMo
   const cardRef = useRef(null);
   const posterIsPlaceholder = item.poster?.includes("PLACEHOLDER");
   const timeLeft = useCountdown(item.releaseDate, cardRef);
-  const isUpcoming = !!timeLeft;
+  const pendingRelease = Boolean(item.releaseDate) && timeLeft === undefined;
+  const isUpcoming = pendingRelease || Boolean(timeLeft);
 
   // Plain external link — set this per-movie in movies.json (e.g. "link": "https://...").
   const downloadUrl = item.link || null;
@@ -83,10 +83,10 @@ function MovieCard({ item, watched, onToggleWatched, layout = "timeline", sortMo
         {isUpcoming && (
           <div className="absolute inset-0 flex flex-col items-center justify-center gap-2 bg-black/55">
             <span className="text-[10px] font-bold uppercase tracking-[0.2em] text-white/60">
-              Coming Soon
+              {pendingRelease ? "Release countdown" : "Coming Soon"}
             </span>
             <span className="font-display text-lg text-white tracking-wide">
-              {timeLeft.days}d {timeLeft.hours}h
+              {timeLeft ? `${timeLeft.days}d ${timeLeft.hours}h` : "Checking release…"}
             </span>
           </div>
         )}
@@ -135,7 +135,7 @@ function MovieCard({ item, watched, onToggleWatched, layout = "timeline", sortMo
 
         {isUpcoming ? (
           <span className="mt-1 inline-flex items-center gap-1.5 self-start text-[11px] font-bold uppercase tracking-wide px-3 py-2 rounded-full bg-white/10 text-muted border border-white/15">
-            ⏳ {timeLeft.days}d {timeLeft.hours}h until release
+            {timeLeft ? `⏳ ${timeLeft.days}d ${timeLeft.hours}h until release` : "Checking release date…"}
           </span>
         ) : (
           <div className="mt-1 flex flex-wrap items-center gap-2">

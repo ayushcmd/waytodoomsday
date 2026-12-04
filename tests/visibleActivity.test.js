@@ -28,7 +28,8 @@ function fixture({ observer = true, hidden = false, reduced = false } = {}) {
 test("activity runs only in viewport, visible tab and allowed motion", () => {
   const f = fixture();
   const stop = observeActivity(f.element, active => f.calls.push(active));
-  f.intersect(true, 0);
+  f.intersect(true, 0); // edge entry must activate at threshold 0
+  assert.deepEqual(f.calls, [false, true]);
   f.intersect(true); f.intersect(true);
   f.hide(true); f.hide(false);
   f.reduce(true); f.reduce(false);

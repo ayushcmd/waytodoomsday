@@ -51,7 +51,7 @@ export default function CharacterSpotlight() {
     >
       {/* Poster area */}
       <div className="relative aspect-[3/4] overflow-hidden bg-black">
-        <AnimatePresence mode="wait" custom={direction}>
+        <AnimatePresence mode="wait" custom={direction} initial={false}>
           <motion.img
             key={current.slug}
             src={current.poster}

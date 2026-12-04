@@ -18,7 +18,9 @@ export function observeActivity(element, onChange, { respectMotion = true } = {}
     if (disposed) return;
     const entry = entries.find(item => item.target === element);
     if (entry) {
-      visible = entry.isIntersecting && entry.intersectionRatio > 0;
+      // At threshold 0, an edge-touching entry can become positive-area
+      // without another notification. Treat intersection itself as active.
+      visible = entry.isIntersecting;
       sync();
     }
   }) : null;
