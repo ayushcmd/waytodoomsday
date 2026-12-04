@@ -16,6 +16,9 @@ import {
   getUniverseById,
   getFilmById,
   searchAndFilterPortrayals,
+  readDirectoryFilters,
+  formatDirectoryFilters,
+  normalizeDirectoryFilters,
   getTeamAllies,
   isTeamMember,
   isTeamAlly,
@@ -702,4 +705,31 @@ test("22. Batch 3 film-specific identities, rosters and credits", () => {
   assert.equal(getPortrayalBySlug("falcon-danny-ramirez").filmDebut.filmId,"captain-america-brave-new-world");
   assert.equal(getPortrayalBySlug("venom-topher-grace").identityId,getPortrayalBySlug("venom-tom-hardy").identityId);
   assert.notEqual(getPortrayalBySlug("venom-topher-grace").universeId,getPortrayalBySlug("venom-tom-hardy").universeId);
+});
+
+test("23. Directory URL round-trip, debut years, membership and accent-aware search", () => {
+  const filters = readDirectoryFilters("?q=M%27Baku&universe=mcu&debut=2018&sort=name-asc");
+  assert.equal(filters.query, "M'Baku");
+  assert.equal(filters.debutYear, "2018");
+  const results = searchAndFilterPortrayals(filters);
+  assert.ok(results.some(p => p.slug === "mbaku-winston-duke"));
+  assert.ok(results.every(p => p.filmDebut.year === 2018 && p.universeId === "mcu"));
+  assert.ok(searchAndFilterPortrayals({query:"Zoe Saldana"}).some(p=>p.slug==="gamora"));
+  assert.ok(searchAndFilterPortrayals({query:"M Baku"}).length || searchAndFilterPortrayals({query:"mbaku"}).some(p=>p.slug==="mbaku-winston-duke"));
+  const all = searchAndFilterPortrayals({team:"thunderbolts-new-avengers-mcu"});
+  const members = searchAndFilterPortrayals({team:"thunderbolts-new-avengers-mcu",membership:"members"});
+  const allies = searchAndFilterPortrayals({team:"thunderbolts-new-avengers-mcu",membership:"allies"});
+  assert.ok(all.some(p=>p.slug==="bob-reynolds-lewis-pullman"));
+  assert.ok(!members.some(p=>p.slug==="bob-reynolds-lewis-pullman"));
+  assert.ok(allies.some(p=>p.slug==="bob-reynolds-lewis-pullman"));
+  assert.ok(members.every(p=>!allies.some(a=>a.slug===p.slug)));
+  const share = formatDirectoryFilters({...filters,team:"eternals-mcu",membership:"members"}, "utm_source=share&debut=1900");
+  const roundtrip = readDirectoryFilters(share);
+  assert.equal(roundtrip.membership,"members");
+  assert.equal(roundtrip.team,"eternals-mcu");
+  assert.equal(roundtrip.debutYear,"2018");
+  assert.equal(new URLSearchParams(share).get("utm_source"),"share");
+  const invalid = readDirectoryFilters("?universe=unknown&team=nope&role=invalid&debut=9999&sort=invalid&membership=allies");
+  assert.deepEqual(invalid,normalizeDirectoryFilters({}));
+  assert.equal(formatDirectoryFilters(normalizeDirectoryFilters({}),"utm_source=share&team=foo"),"utm_source=share");
 });

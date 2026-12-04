@@ -297,3 +297,6 @@ All records are programmatically verified in `tests/encyclopedia.test.js`:
 - Accurate documentation count verification (preventing doc/data drift)
 - Spoiler warning presence on characters with hidden narrative developments
 - Preservation of legacy properties on the 5 original MCU character profiles
+
+### Directory search and URL contract
+The directory normalizes accented names and punctuation, matches search terms across public identity, actor, appearance, continuity and team fields, and supports film debut year (`debut=YYYY`). Team filtering retains existing all-affiliation behavior by default; use `membership=members` or `membership=allies` to distinguish members/former members from allies/collaborators. Existing `q`, `universe`, `team`, `role`, and `sort` parameters remain compatible. Invalid filter values fall back safely, unrelated query parameters and hashes are preserved, and Back/Forward restores the filters from the URL. New entries use the existing character and team routes and the same local Ask Marvel knowledge snapshot without changing watch-progress keys.
