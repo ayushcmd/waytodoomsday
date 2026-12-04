@@ -106,3 +106,26 @@ test("knowledge projection excludes unrelated link/portrait fields",()=>{const j
 test("explicit spoiler preference",()=>{assert.ok(answerMarvel("What happens to Gamora?",knowledge,{spoilers:true}).text.includes("Recorded story details"));});
 test("invalid or absent data fails safely",()=>{assert.equal(answerMarvel("x".repeat(501),knowledge).kind,"invalid");assert.equal(answerMarvel("Who is Iron Man?",null).kind,"unavailable");});
 test("references stay within approved local routes or HTTPS",()=>{for(const [q] of fixtures)for(const source of answerMarvel(q,knowledge).sources)assert.ok(/^\/(character\/|teams\/|#|$)|^https:\/\//.test(source.url));});
+
+test("static knowledge endpoint returns the projected public dataset",async()=>{
+  const {GET}=await import("../src/pages/api/ask-marvel/knowledge.json.js");
+  const response=GET();
+  assert.match(response.headers.get("content-type"),/application\/json/);
+  const data=await response.json();
+  assert.equal(data.version,1);
+  assert.equal(data.portrayals.length,knowledge.portrayals.length);
+});
+test("widget retains the independent enquiry payload and a single launcher",async()=>{
+  const {readFile}=await import("node:fs/promises");
+  const shell=await readFile(new URL("../src/components/EnquiryWidget.jsx",import.meta.url),"utf8");
+  const chat=await readFile(new URL("../src/components/AskMarvelChat.jsx",import.meta.url),"utf8");
+  assert.ok(shell.includes("https://formspree.io/f/mjyyvbal"));
+  for(const key of ["enquiry_type: enquiryType","message: trimmedMessage","subject: dynamicSubject","_subject: dynamicSubject"]) assert.ok(shell.includes(key));
+  for(const type of ["Report a Bug","Website Issue","Ask a Question","Suggestion","Other"]) assert.ok(shell.includes(type));
+  assert.equal((shell.match(/aria-haspopup="dialog"/g)||[]).length,1);
+  assert.ok(shell.includes('setActiveMode("chat")'));
+  assert.ok(!chat.includes("formspree.io"));
+  assert.ok(!chat.includes("localStorage"));
+  assert.ok(chat.includes('fetch(SNAPSHOT_URL,'));
+  assert.ok(!chat.includes('method: "POST"'));
+});
