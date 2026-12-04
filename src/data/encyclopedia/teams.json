@@ -249,16 +249,15 @@
     "name": "Thunderbolts* / New Avengers",
     "universeId": "mcu",
     "category": "team",
-    "leader": "Contessa Valentina Allegra de Fontaine / Bucky Barnes",
-    "headquarters": "Avengers Tower (Former) / O.X.E. Facility",
+    "leader": "No single formal leader established",
+    "headquarters": "Not specified here to avoid ending spoilers",
     "firstFilmAppearance": "Thunderbolts* (2025)",
     "filmAppearances": [
-      "black-widow",
-      "captain-america-civil-war"
+      "thunderbolts"
     ],
-    "description": "A covert ops unit of reformed anti-heroes and assassins assembled by Valentina Allegra de Fontaine, including Yelena Belova, Bucky Barnes, U.S. Agent, Ghost, and Red Guardian.",
-    "sourceUrl": "https://www.marvel.com/teams-and-groups/thunderbolts",
-    "verifiedDate": "2026-11-28"
+    "description": "An unlikely collection of former operatives and antiheroes brought together in Thunderbolts* (2025). The roster records film-established affiliations, rather than assuming everyone associated with the mission becomes a member.",
+    "sourceUrl": "https://movies.disney.com/thunderbolts",
+    "verifiedDate": "2026-12-04"
   },
   {
     "id": "eternals-mcu",
@@ -272,9 +271,9 @@
     "filmAppearances": [
       "eternals"
     ],
-    "description": "An immortal synthetic race of ancient cosmic beings dispatched to Earth by the Celestial Arishem in 5000 BC to eliminate Deviants and incubate the planet.",
-    "sourceUrl": "https://www.marvel.com/teams-and-groups/eternals",
-    "verifiedDate": "2026-11-28"
+    "description": "A group of ten long-lived cosmic protectors introduced in Eternals (2021). They reunite when the threat of the Deviants returns, bringing different abilities and perspectives to the same mission.",
+    "sourceUrl": "https://movies.disney.com/eternals",
+    "verifiedDate": "2026-12-04"
   },
   {
     "id": "fantastic-four-828",
@@ -291,5 +290,21 @@
     "description": "Earth-828's celebrated retro-futuristic 1960s superhero family—Mister Fantastic, Invisible Woman, Human Torch, and The Thing—who defend their world from Galactus and Shalla-Bal.",
     "sourceUrl": "https://www.marvel.com/movies/the-fantastic-four-first-steps",
     "verifiedDate": "2026-11-28"
+  },
+  {
+    "id": "fantastic-four-2015",
+    "slug": "fantastic-four-2015",
+    "name": "Fantastic Four (2015)",
+    "universeId": "fox-fantastic-four-2015",
+    "category": "team",
+    "leader": "Reed Richards",
+    "headquarters": "Baxter Foundation research facility",
+    "firstFilmAppearance": "Fantastic Four (2015)",
+    "filmAppearances": [
+      "fantastic-four-2015"
+    ],
+    "description": "Four young explorers acquire extraordinary physical abilities after an experimental journey to another dimension. Their shared challenges bring them together as this film's distinct Fantastic Four.",
+    "sourceUrl": "https://family.20thcenturystudios.com/movies/fantastic-four",
+    "verifiedDate": "2026-12-04"
   }
 ]

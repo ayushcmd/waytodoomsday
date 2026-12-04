@@ -1,147 +1,56 @@
-import { useState, useEffect, useMemo, useId, useRef } from "react";
+import { useState, useEffect, useMemo, useId } from "react";
 import CharacterCard from "./CharacterCard.jsx";
 import {
   PORTRAYALS,
   UNIVERSES,
   TEAMS,
+  DEBUT_YEARS,
+  DIRECTORY_DEFAULTS,
+  normalizeDirectoryFilters,
+  readDirectoryFilters,
+  formatDirectoryFilters,
   searchAndFilterPortrayals,
 } from "../../data/encyclopedia/index.js";
 
 export default function CharacterDirectory() {
   const searchInputId = useId();
 
-  // Default state matches SSR to prevent hydration mismatches
-  const [query, setQuery] = useState("");
-  const [universe, setUniverse] = useState("all");
-  const [team, setTeam] = useState("all");
-  const [role, setRole] = useState("all");
-  const [sort, setSort] = useState("debut-asc");
+  // Keep server and initial client markup identical; restore URL filters after mount.
+  const [filters, setFilters] = useState(DIRECTORY_DEFAULTS);
+  const { query, universe, team, role, debutYear, membership, sort } = filters;
+  const roleId = useId();
+  const teamId = useId();
+  const yearId = useId();
+  const membershipId = useId();
+  const sortId = useId();
 
-  // Read URL params safely on client mount without touching history
   useEffect(() => {
-    if (typeof window === "undefined") return;
-
-    const params = new URLSearchParams(window.location.search);
-    const q = params.get("q") || "";
-    const u = params.get("universe") || "all";
-    const t = params.get("team") || "all";
-    const r = params.get("role") || "all";
-    const s = params.get("sort") || "debut-asc";
-
-    if (q) setQuery(q);
-    if (u !== "all") setUniverse(u);
-    if (t !== "all") setTeam(t);
-    if (r !== "all") setRole(r);
-    if (s !== "debut-asc") setSort(s);
-
-    // Seed current history entry with state so browser history tracks in-page transitions
-    window.history.replaceState(
-      { query: q, universe: u, team: t, role: r, sort: s },
-      "",
-      window.location.href
-    );
+    const restore = () => setFilters(readDirectoryFilters(window.location.search));
+    restore();
+    window.addEventListener("popstate", restore);
+    return () => window.removeEventListener("popstate", restore);
   }, []);
 
-  // Handle browser back / forward navigation via popstate
-  useEffect(() => {
-    if (typeof window === "undefined") return;
-
-    const handlePopState = (e) => {
-      const state = e.state;
-      const params = new URLSearchParams(window.location.search);
-      const q = state?.query ?? (params.get("q") || "");
-      const u = state?.universe ?? (params.get("universe") || "all");
-      const t = state?.team ?? (params.get("team") || "all");
-      const r = state?.role ?? (params.get("role") || "all");
-      const s = state?.sort ?? (params.get("sort") || "debut-asc");
-
-      setQuery(q);
-      setUniverse(u);
-      setTeam(t);
-      setRole(r);
-      setSort(s);
-    };
-
-    window.addEventListener("popstate", handlePopState);
-    return () => window.removeEventListener("popstate", handlePopState);
-  }, []);
-
-  // Update URL helper: pushState for discrete navigation, replaceState for keystrokes
-  const updateUrl = (newQuery, newUniverse, newTeam, newRole, newSort, isPush = true) => {
-    if (typeof window === "undefined") return;
-
-    const params = new URLSearchParams();
-    if (newQuery.trim()) params.set("q", newQuery.trim());
-    if (newUniverse !== "all") params.set("universe", newUniverse);
-    if (newTeam !== "all") params.set("team", newTeam);
-    if (newRole !== "all") params.set("role", newRole);
-    if (newSort !== "debut-asc") params.set("sort", newSort);
-
-    const queryString = params.toString();
-    const newUrl = queryString
-      ? `${window.location.pathname}?${queryString}`
-      : window.location.pathname;
-
-    const historyState = {
-      query: newQuery,
-      universe: newUniverse,
-      team: newTeam,
-      role: newRole,
-      sort: newSort,
-    };
-
-    if (isPush) {
-      window.history.pushState(historyState, "", newUrl);
-    } else {
-      window.history.replaceState(historyState, "", newUrl);
-    }
+  const updateFilters = (changes, push = true) => {
+    const next = normalizeDirectoryFilters({ ...filters, ...changes });
+    setFilters(next);
+    const params = formatDirectoryFilters(next, window.location.search);
+    const nextUrl = window.location.pathname + (params ? "?" + params : "") + window.location.hash;
+    if (nextUrl === window.location.pathname + window.location.search + window.location.hash) return;
+    // Preserve any unrelated history state. The URL remains the source of truth on Back/Forward.
+    if (push) window.history.pushState(window.history.state, "", nextUrl);
+    else window.history.replaceState(window.history.state, "", nextUrl);
   };
 
-  const handleQueryChange = (val) => {
-    setQuery(val);
-    updateUrl(val, universe, team, role, sort, false);
-  };
+  const handleQueryChange = (value) => updateFilters({ query: value }, false);
+  const handleUniverseChange = (value) => updateFilters({ universe: value });
+  const handleRoleChange = (value) => updateFilters({ role: value });
+  const handleTeamChange = (value) => updateFilters({ team: value });
+  const handleSortChange = (value) => updateFilters({ sort: value });
+  const handleReset = () => updateFilters(DIRECTORY_DEFAULTS);
 
-  const handleUniverseChange = (val) => {
-    setUniverse(val);
-    updateUrl(query, val, team, role, sort, true);
-  };
-
-  const handleRoleChange = (val) => {
-    setRole(val);
-    updateUrl(query, universe, team, val, sort, true);
-  };
-
-  const handleTeamChange = (val) => {
-    setTeam(val);
-    updateUrl(query, universe, val, role, sort, true);
-  };
-
-  const handleSortChange = (val) => {
-    setSort(val);
-    updateUrl(query, universe, team, role, val, true);
-  };
-
-  const handleReset = () => {
-    setQuery("");
-    setUniverse("all");
-    setTeam("all");
-    setRole("all");
-    setSort("debut-asc");
-    updateUrl("", "all", "all", "all", "debut-asc", true);
-  };
-
-  const filteredCharacters = useMemo(() => {
-    return searchAndFilterPortrayals({
-      query,
-      universe,
-      team,
-      role,
-      sort,
-    });
-  }, [query, universe, team, role, sort]);
-
-  const isFiltered = query || universe !== "all" || team !== "all" || role !== "all" || sort !== "debut-asc";
+  const filteredCharacters = useMemo(() => searchAndFilterPortrayals(filters), [filters]);
+  const isFiltered = Object.keys(DIRECTORY_DEFAULTS).some(key => filters[key] !== DIRECTORY_DEFAULTS[key]);
 
   return (
     <div className="w-full">
@@ -170,6 +79,7 @@ export default function CharacterDirectory() {
           <input
             id={searchInputId}
             type="search"
+            maxLength={200}
             value={query}
             onChange={(e) => handleQueryChange(e.target.value)}
             placeholder="Search by character, real name, actor, movie, or team..."
@@ -198,6 +108,7 @@ export default function CharacterDirectory() {
             <button
               type="button"
               onClick={() => handleUniverseChange("all")}
+              aria-pressed={universe === "all"}
               className={`px-3 py-1.5 rounded-xl text-xs font-semibold whitespace-nowrap transition-colors ${
                 universe === "all"
                   ? "bg-accent text-white shadow-sm"
@@ -215,6 +126,7 @@ export default function CharacterDirectory() {
                   key={u.id}
                   type="button"
                   onClick={() => handleUniverseChange(u.id)}
+                  aria-pressed={isActive}
                   className={`px-3 py-1.5 rounded-xl text-xs font-semibold whitespace-nowrap transition-colors ${
                     isActive
                       ? "bg-accent text-white shadow-sm"
@@ -229,13 +141,14 @@ export default function CharacterDirectory() {
         </div>
 
         {/* Secondary Filters Grid */}
-        <div className="mt-5 grid grid-cols-1 sm:grid-cols-3 gap-3.5 pt-4 border-t border-white/5">
+        <div className="mt-5 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5 pt-4 border-t border-white/5">
           {/* Role Filter */}
           <div>
-            <label className="block text-[11px] font-bold uppercase tracking-wider text-muted mb-1.5">
+            <label htmlFor={roleId} className="block text-[11px] font-bold uppercase tracking-wider text-muted mb-1.5">
               Character Role
             </label>
             <select
+              id={roleId}
               value={role}
               onChange={(e) => handleRoleChange(e.target.value)}
               className="w-full px-3 py-2 rounded-xl bg-black/60 border border-white/15 text-white text-xs focus:outline-none focus:border-accent"
@@ -250,10 +163,11 @@ export default function CharacterDirectory() {
 
           {/* Team Filter */}
           <div>
-            <label className="block text-[11px] font-bold uppercase tracking-wider text-muted mb-1.5">
+            <label htmlFor={teamId} className="block text-[11px] font-bold uppercase tracking-wider text-muted mb-1.5">
               Team / Organization
             </label>
             <select
+              id={teamId}
               value={team}
               onChange={(e) => handleTeamChange(e.target.value)}
               className="w-full px-3 py-2 rounded-xl bg-black/60 border border-white/15 text-white text-xs focus:outline-none focus:border-accent"
@@ -267,12 +181,25 @@ export default function CharacterDirectory() {
             </select>
           </div>
 
+          {/* Film debut year (not release year of every appearance) */}
+          <div>
+            <label htmlFor={yearId} className="block text-[11px] font-bold uppercase tracking-wider text-muted mb-1.5">
+              Film Debut Year
+            </label>
+            <select id={yearId} value={debutYear} onChange={e => updateFilters({ debutYear: e.target.value })}
+              className="w-full px-3 py-2 rounded-xl bg-black/60 border border-white/15 text-white text-xs focus:outline-none focus:border-accent">
+              <option value="all">All Years</option>
+              {DEBUT_YEARS.map(year => <option key={year} value={year}>{year}</option>)}
+            </select>
+          </div>
+
           {/* Sort Order */}
           <div>
-            <label className="block text-[11px] font-bold uppercase tracking-wider text-muted mb-1.5">
+            <label htmlFor={sortId} className="block text-[11px] font-bold uppercase tracking-wider text-muted mb-1.5">
               Sort Order
             </label>
             <select
+              id={sortId}
               value={sort}
               onChange={(e) => handleSortChange(e.target.value)}
               className="w-full px-3 py-2 rounded-xl bg-black/60 border border-white/15 text-white text-xs focus:outline-none focus:border-accent"
@@ -285,9 +212,21 @@ export default function CharacterDirectory() {
           </div>
         </div>
 
+        {team !== "all" && (
+          <div className="mt-3 flex flex-wrap items-center gap-2">
+            <label htmlFor={membershipId} className="text-xs font-semibold text-muted">Affiliation type</label>
+            <select id={membershipId} value={membership} onChange={e => updateFilters({ membership: e.target.value })}
+              className="max-w-full px-3 py-2 rounded-xl bg-black/60 border border-white/15 text-white text-xs focus:outline-none focus:border-accent">
+              <option value="all">All recorded affiliations</option>
+              <option value="members">Members / former members</option>
+              <option value="allies">Allies / collaborators</option>
+            </select>
+          </div>
+        )}
+
         {/* Results Bar / Reset */}
         <div className="mt-5 pt-4 border-t border-white/5 flex flex-wrap items-center justify-between gap-3 text-xs">
-          <div className="text-muted">
+          <div className="text-muted" role="status" aria-live="polite">
             Showing <span className="text-white font-bold">{filteredCharacters.length}</span> of{" "}
             <span className="text-white font-semibold">{PORTRAYALS.length}</span> verified portrayals
             {universe !== "all" && (

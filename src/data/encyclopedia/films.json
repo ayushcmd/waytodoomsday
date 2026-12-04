@@ -488,5 +488,19 @@
     "releaseYear": 2008,
     "universeId": "punisher-war-zone-2008",
     "isMcu": false
+  },
+  {
+    "id": "captain-america-brave-new-world",
+    "title": "Captain America: Brave New World",
+    "releaseYear": 2025,
+    "universeId": "mcu",
+    "isMcu": true
+  },
+  {
+    "id": "fantastic-four-2015",
+    "title": "Fantastic Four",
+    "releaseYear": 2015,
+    "universeId": "fox-fantastic-four-2015",
+    "isMcu": false
   }
 ]

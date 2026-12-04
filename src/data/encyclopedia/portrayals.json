@@ -3681,6 +3681,12 @@
         "title": "Avengers: Endgame",
         "year": 2019,
         "type": "starring"
+      },
+      {
+        "filmId": "thunderbolts",
+        "title": "Thunderbolts*",
+        "year": 2025,
+        "type": "starring"
       }
     ],
     "relationships": [
@@ -3707,6 +3713,11 @@
         "title": "Marvel.com Bucky Barnes Winter Soldier Bio",
         "url": "https://www.marvel.com/characters/winter-soldier-bucky-barnes",
         "verifiedDate": "2026-11-28"
+      },
+      {
+        "title": "Disney — Thunderbolts* (2025)",
+        "url": "https://movies.disney.com/thunderbolts",
+        "verifiedDate": "2026-12-04"
       }
     ]
   },
@@ -3783,6 +3794,12 @@
         "title": "Avengers: Endgame",
         "year": 2019,
         "type": "starring"
+      },
+      {
+        "filmId": "captain-america-brave-new-world",
+        "title": "Captain America: Brave New World",
+        "year": 2025,
+        "type": "starring"
       }
     ],
     "relationships": [
@@ -3808,6 +3825,16 @@
         "title": "Marvel.com Captain America Sam Wilson Official Bio",
         "url": "https://www.marvel.com/characters/captain-america-sam-wilson",
         "verifiedDate": "2026-11-28"
+      },
+      {
+        "title": "Disney — Captain America: Brave New World",
+        "url": "https://movies.disney.com/captain-america-brave-new-world",
+        "verifiedDate": "2026-12-04"
+      },
+      {
+        "title": "D23 — Behind the Scenes with Danny Ramirez",
+        "url": "https://d23.com/behind-the-scenes-of-marvel-studios-captain-america-brave-new-world-with-danny-ramirez/",
+        "verifiedDate": "2026-12-04"
       }
     ],
     "spoilerBio": "Following the Battle of Earth in Endgame, an elderly Steve Rogers passed his original circular vibranium shield to Wilson. Initially donating the shield to the Smithsonian due to the complex racial history of America, Wilson reclaimed it after John Walker disgraced the mantle, formally flying into action as the new Captain America in a custom Wakandan vibranium flight suit.",
@@ -7884,6 +7911,1730 @@
         "title": "Wikipedia: The Punisher (1989 film)",
         "url": "https://en.wikipedia.org/wiki/The_Punisher_(1989_film)",
         "verifiedDate": "2026-11-28"
+      }
+    ]
+  },
+  {
+    "id": "portrayal-sersi-gemma-chan",
+    "slug": "sersi-gemma-chan",
+    "identityId": "sersi",
+    "name": "Sersi",
+    "realName": "Sersi",
+    "aliases": [],
+    "actor": "Gemma Chan",
+    "universeId": "mcu",
+    "role": "hero",
+    "tagline": "Sersi is an Eternal who lives among humans and values their lives",
+    "biography": "Sersi is an Eternal who lives among humans and values their lives. Her ability to change matter gives her a distinctive role when the scattered team reunites.",
+    "powers": [
+      "Transforming matter by touch"
+    ],
+    "equipment": [],
+    "teamMemberships": [
+      {
+        "teamId": "eternals-mcu",
+        "role": "Member",
+        "type": "member"
+      }
+    ],
+    "filmDebut": {
+      "filmId": "eternals",
+      "title": "Eternals",
+      "year": 2021
+    },
+    "appearances": [
+      {
+        "filmId": "eternals",
+        "title": "Eternals",
+        "year": 2021,
+        "type": "starring"
+      }
+    ],
+    "relationships": [],
+    "poster": null,
+    "status": "published",
+    "sources": [
+      {
+        "title": "Disney — Eternals (2021)",
+        "url": "https://movies.disney.com/eternals",
+        "verifiedDate": "2026-12-04"
+      },
+      {
+        "title": "D23 — Meet the Characters of Marvel Studios’ Eternals",
+        "url": "https://d23.com/meet-the-characters-of-marvel-studios-eternals/",
+        "verifiedDate": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "id": "portrayal-ikaris-richard-madden",
+    "slug": "ikaris-richard-madden",
+    "identityId": "ikaris",
+    "name": "Ikaris",
+    "realName": "Ikaris",
+    "aliases": [],
+    "actor": "Richard Madden",
+    "universeId": "mcu",
+    "role": "hero",
+    "tagline": "Ikaris is an experienced aerial fighter among the Eternals",
+    "biography": "Ikaris is an experienced aerial fighter among the Eternals. He combines flight with immense physical power and is committed to the mission that brought the group to Earth.",
+    "powers": [
+      "Flight",
+      "Energy beams from the eyes"
+    ],
+    "equipment": [],
+    "teamMemberships": [
+      {
+        "teamId": "eternals-mcu",
+        "role": "Member",
+        "type": "member"
+      }
+    ],
+    "filmDebut": {
+      "filmId": "eternals",
+      "title": "Eternals",
+      "year": 2021
+    },
+    "appearances": [
+      {
+        "filmId": "eternals",
+        "title": "Eternals",
+        "year": 2021,
+        "type": "starring"
+      }
+    ],
+    "relationships": [],
+    "poster": null,
+    "status": "published",
+    "sources": [
+      {
+        "title": "Disney — Eternals (2021)",
+        "url": "https://movies.disney.com/eternals",
+        "verifiedDate": "2026-12-04"
+      },
+      {
+        "title": "D23 — Meet the Characters of Marvel Studios’ Eternals",
+        "url": "https://d23.com/meet-the-characters-of-marvel-studios-eternals/",
+        "verifiedDate": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "id": "portrayal-thena-angelina-jolie",
+    "slug": "thena-angelina-jolie",
+    "identityId": "thena",
+    "name": "Thena",
+    "realName": "Thena",
+    "aliases": [],
+    "actor": "Angelina Jolie",
+    "universeId": "mcu",
+    "role": "hero",
+    "tagline": "Thena is an Eternal with extensive combat experience",
+    "biography": "Thena is an Eternal with extensive combat experience. She creates weapons using cosmic energy and shares a close bond with her teammate Gilgamesh.",
+    "powers": [
+      "Cosmic-energy weapon creation"
+    ],
+    "equipment": [],
+    "teamMemberships": [
+      {
+        "teamId": "eternals-mcu",
+        "role": "Member",
+        "type": "member"
+      }
+    ],
+    "filmDebut": {
+      "filmId": "eternals",
+      "title": "Eternals",
+      "year": 2021
+    },
+    "appearances": [
+      {
+        "filmId": "eternals",
+        "title": "Eternals",
+        "year": 2021,
+        "type": "starring"
+      }
+    ],
+    "relationships": [],
+    "poster": null,
+    "status": "published",
+    "sources": [
+      {
+        "title": "Disney — Eternals (2021)",
+        "url": "https://movies.disney.com/eternals",
+        "verifiedDate": "2026-12-04"
+      },
+      {
+        "title": "D23 — Meet the Characters of Marvel Studios’ Eternals",
+        "url": "https://d23.com/meet-the-characters-of-marvel-studios-eternals/",
+        "verifiedDate": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "id": "portrayal-ajak-salma-hayek",
+    "slug": "ajak-salma-hayek",
+    "identityId": "ajak",
+    "name": "Ajak",
+    "realName": "Ajak",
+    "aliases": [],
+    "actor": "Salma Hayek",
+    "universeId": "mcu",
+    "role": "hero",
+    "tagline": "Ajak serves as the Eternals' spiritual guide and mediator",
+    "biography": "Ajak serves as the Eternals' spiritual guide and mediator. She can heal injuries and helps the team understand its purpose on Earth.",
+    "powers": [
+      "Healing"
+    ],
+    "equipment": [],
+    "teamMemberships": [
+      {
+        "teamId": "eternals-mcu",
+        "role": "Leader",
+        "type": "member"
+      }
+    ],
+    "filmDebut": {
+      "filmId": "eternals",
+      "title": "Eternals",
+      "year": 2021
+    },
+    "appearances": [
+      {
+        "filmId": "eternals",
+        "title": "Eternals",
+        "year": 2021,
+        "type": "starring"
+      }
+    ],
+    "relationships": [],
+    "poster": null,
+    "status": "published",
+    "sources": [
+      {
+        "title": "Disney — Eternals (2021)",
+        "url": "https://movies.disney.com/eternals",
+        "verifiedDate": "2026-12-04"
+      },
+      {
+        "title": "D23 — Meet the Characters of Marvel Studios’ Eternals",
+        "url": "https://d23.com/meet-the-characters-of-marvel-studios-eternals/",
+        "verifiedDate": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "id": "portrayal-kingo-kumail-nanjiani",
+    "slug": "kingo-kumail-nanjiani",
+    "identityId": "kingo",
+    "name": "Kingo",
+    "realName": "Kingo",
+    "aliases": [],
+    "actor": "Kumail Nanjiani",
+    "universeId": "mcu",
+    "role": "hero",
+    "tagline": "Kingo is a charismatic Eternal who has built a life in the film industry",
+    "biography": "Kingo is a charismatic Eternal who has built a life in the film industry. When the team needs him, he brings his energy-projecting combat abilities and experience to its mission.",
+    "powers": [
+      "Cosmic-energy projectiles"
+    ],
+    "equipment": [],
+    "teamMemberships": [
+      {
+        "teamId": "eternals-mcu",
+        "role": "Member",
+        "type": "member"
+      }
+    ],
+    "filmDebut": {
+      "filmId": "eternals",
+      "title": "Eternals",
+      "year": 2021
+    },
+    "appearances": [
+      {
+        "filmId": "eternals",
+        "title": "Eternals",
+        "year": 2021,
+        "type": "starring"
+      }
+    ],
+    "relationships": [],
+    "poster": null,
+    "status": "published",
+    "sources": [
+      {
+        "title": "Disney — Eternals (2021)",
+        "url": "https://movies.disney.com/eternals",
+        "verifiedDate": "2026-12-04"
+      },
+      {
+        "title": "D23 — Meet the Characters of Marvel Studios’ Eternals",
+        "url": "https://d23.com/meet-the-characters-of-marvel-studios-eternals/",
+        "verifiedDate": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "id": "portrayal-sprite-lia-mchugh",
+    "slug": "sprite-lia-mchugh",
+    "identityId": "sprite",
+    "name": "Sprite",
+    "realName": "Sprite",
+    "aliases": [],
+    "actor": "Lia McHugh",
+    "universeId": "mcu",
+    "role": "hero",
+    "tagline": "Sprite is an Eternal who appears to be a child despite her long life",
+    "biography": "Sprite is an Eternal who appears to be a child despite her long life. Her illusions let her shape what others perceive, and she has lived alongside Sersi in London.",
+    "powers": [
+      "Illusion creation"
+    ],
+    "equipment": [],
+    "teamMemberships": [
+      {
+        "teamId": "eternals-mcu",
+        "role": "Member",
+        "type": "member"
+      }
+    ],
+    "filmDebut": {
+      "filmId": "eternals",
+      "title": "Eternals",
+      "year": 2021
+    },
+    "appearances": [
+      {
+        "filmId": "eternals",
+        "title": "Eternals",
+        "year": 2021,
+        "type": "starring"
+      }
+    ],
+    "relationships": [],
+    "poster": null,
+    "status": "published",
+    "sources": [
+      {
+        "title": "Disney — Eternals (2021)",
+        "url": "https://movies.disney.com/eternals",
+        "verifiedDate": "2026-12-04"
+      },
+      {
+        "title": "D23 — Meet the Characters of Marvel Studios’ Eternals",
+        "url": "https://d23.com/meet-the-characters-of-marvel-studios-eternals/",
+        "verifiedDate": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "id": "portrayal-phastos-brian-tyree-henry",
+    "slug": "phastos-brian-tyree-henry",
+    "identityId": "phastos",
+    "name": "Phastos",
+    "realName": "Phastos",
+    "aliases": [],
+    "actor": "Brian Tyree Henry",
+    "universeId": "mcu",
+    "role": "hero",
+    "tagline": "Phastos is the Eternals' inventive technologist",
+    "biography": "Phastos is the Eternals' inventive technologist. He uses his abilities to construct devices and has a complicated relationship with humanity's use of technological progress.",
+    "powers": [
+      "Cosmic-energy technology construction"
+    ],
+    "equipment": [],
+    "teamMemberships": [
+      {
+        "teamId": "eternals-mcu",
+        "role": "Member",
+        "type": "member"
+      }
+    ],
+    "filmDebut": {
+      "filmId": "eternals",
+      "title": "Eternals",
+      "year": 2021
+    },
+    "appearances": [
+      {
+        "filmId": "eternals",
+        "title": "Eternals",
+        "year": 2021,
+        "type": "starring"
+      }
+    ],
+    "relationships": [],
+    "poster": null,
+    "status": "published",
+    "sources": [
+      {
+        "title": "Disney — Eternals (2021)",
+        "url": "https://movies.disney.com/eternals",
+        "verifiedDate": "2026-12-04"
+      },
+      {
+        "title": "D23 — Meet the Characters of Marvel Studios’ Eternals",
+        "url": "https://d23.com/meet-the-characters-of-marvel-studios-eternals/",
+        "verifiedDate": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "id": "portrayal-makkari-lauren-ridloff",
+    "slug": "makkari-lauren-ridloff",
+    "identityId": "makkari",
+    "name": "Makkari",
+    "realName": "Makkari",
+    "aliases": [],
+    "actor": "Lauren Ridloff",
+    "universeId": "mcu",
+    "role": "hero",
+    "tagline": "Makkari is a deaf Eternal whose speed makes her exceptionally effective at traversing distances and in combat",
+    "biography": "Makkari is a deaf Eternal whose speed makes her exceptionally effective at traversing distances and in combat. She has accumulated artifacts during her long time on Earth.",
+    "powers": [
+      "Superhuman speed"
+    ],
+    "equipment": [],
+    "teamMemberships": [
+      {
+        "teamId": "eternals-mcu",
+        "role": "Member",
+        "type": "member"
+      }
+    ],
+    "filmDebut": {
+      "filmId": "eternals",
+      "title": "Eternals",
+      "year": 2021
+    },
+    "appearances": [
+      {
+        "filmId": "eternals",
+        "title": "Eternals",
+        "year": 2021,
+        "type": "starring"
+      }
+    ],
+    "relationships": [],
+    "poster": null,
+    "status": "published",
+    "sources": [
+      {
+        "title": "Disney — Eternals (2021)",
+        "url": "https://movies.disney.com/eternals",
+        "verifiedDate": "2026-12-04"
+      },
+      {
+        "title": "D23 — Meet the Characters of Marvel Studios’ Eternals",
+        "url": "https://d23.com/meet-the-characters-of-marvel-studios-eternals/",
+        "verifiedDate": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "id": "portrayal-druig-barry-keoghan",
+    "slug": "druig-barry-keoghan",
+    "identityId": "druig",
+    "name": "Druig",
+    "realName": "Druig",
+    "aliases": [],
+    "actor": "Barry Keoghan",
+    "universeId": "mcu",
+    "role": "hero",
+    "tagline": "Druig is an Eternal who can influence minds",
+    "biography": "Druig is an Eternal who can influence minds. His views about interfering in human affairs differ from those of other members of the team.",
+    "powers": [
+      "Mind control"
+    ],
+    "equipment": [],
+    "teamMemberships": [
+      {
+        "teamId": "eternals-mcu",
+        "role": "Member",
+        "type": "member"
+      }
+    ],
+    "filmDebut": {
+      "filmId": "eternals",
+      "title": "Eternals",
+      "year": 2021
+    },
+    "appearances": [
+      {
+        "filmId": "eternals",
+        "title": "Eternals",
+        "year": 2021,
+        "type": "starring"
+      }
+    ],
+    "relationships": [],
+    "poster": null,
+    "status": "published",
+    "sources": [
+      {
+        "title": "Disney — Eternals (2021)",
+        "url": "https://movies.disney.com/eternals",
+        "verifiedDate": "2026-12-04"
+      },
+      {
+        "title": "D23 — Meet the Characters of Marvel Studios’ Eternals",
+        "url": "https://d23.com/meet-the-characters-of-marvel-studios-eternals/",
+        "verifiedDate": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "id": "portrayal-gilgamesh-don-lee",
+    "slug": "gilgamesh-don-lee",
+    "identityId": "gilgamesh",
+    "name": "Gilgamesh",
+    "realName": "Gilgamesh",
+    "aliases": [],
+    "actor": "Don Lee",
+    "universeId": "mcu",
+    "role": "hero",
+    "tagline": "Gilgamesh is a physically powerful Eternal who fights with reinforced cosmic-energy strikes",
+    "biography": "Gilgamesh is a physically powerful Eternal who fights with reinforced cosmic-energy strikes. His long friendship with Thena gives him a protective role within the group.",
+    "powers": [
+      "Superhuman strength",
+      "Cosmic-energy enhanced strikes"
+    ],
+    "equipment": [],
+    "teamMemberships": [
+      {
+        "teamId": "eternals-mcu",
+        "role": "Member",
+        "type": "member"
+      }
+    ],
+    "filmDebut": {
+      "filmId": "eternals",
+      "title": "Eternals",
+      "year": 2021
+    },
+    "appearances": [
+      {
+        "filmId": "eternals",
+        "title": "Eternals",
+        "year": 2021,
+        "type": "starring"
+      }
+    ],
+    "relationships": [],
+    "poster": null,
+    "status": "published",
+    "sources": [
+      {
+        "title": "Disney — Eternals (2021)",
+        "url": "https://movies.disney.com/eternals",
+        "verifiedDate": "2026-12-04"
+      },
+      {
+        "title": "D23 — Meet the Characters of Marvel Studios’ Eternals",
+        "url": "https://d23.com/meet-the-characters-of-marvel-studios-eternals/",
+        "verifiedDate": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "id": "portrayal-reed-richards-miles-teller",
+    "slug": "reed-richards-miles-teller",
+    "identityId": "reed-richards",
+    "name": "Mister Fantastic (2015)",
+    "realName": "Reed Richards",
+    "aliases": [],
+    "actor": "Miles Teller",
+    "universeId": "fox-fantastic-four-2015",
+    "role": "hero",
+    "tagline": "Reed is a young inventor recruited to develop a device that can reach another dimension",
+    "biography": "Reed is a young inventor recruited to develop a device that can reach another dimension. The expedition alters his body, allowing him to stretch and reshape his limbs.",
+    "powers": [
+      "Elastic body"
+    ],
+    "equipment": [],
+    "teamMemberships": [
+      {
+        "teamId": "fantastic-four-2015",
+        "role": "Team leader",
+        "type": "member"
+      }
+    ],
+    "filmDebut": {
+      "filmId": "fantastic-four-2015",
+      "title": "Fantastic Four",
+      "year": 2015
+    },
+    "appearances": [
+      {
+        "filmId": "fantastic-four-2015",
+        "title": "Fantastic Four",
+        "year": 2015,
+        "type": "starring"
+      }
+    ],
+    "relationships": [],
+    "poster": null,
+    "status": "published",
+    "sources": [
+      {
+        "title": "20th Century Studios — Fantastic Four (2015)",
+        "url": "https://family.20thcenturystudios.com/movies/fantastic-four",
+        "verifiedDate": "2026-12-04"
+      },
+      {
+        "title": "AFI Catalog — Fantastic Four (2015), credited roles",
+        "url": "https://catalog.afi.com/Film/70399-FANTASTIC-FOUR",
+        "verifiedDate": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "id": "portrayal-sue-storm-kate-mara",
+    "slug": "sue-storm-kate-mara",
+    "identityId": "sue-storm",
+    "name": "Invisible Woman (2015)",
+    "realName": "Sue Storm",
+    "aliases": [],
+    "actor": "Kate Mara",
+    "universeId": "fox-fantastic-four-2015",
+    "role": "hero",
+    "tagline": "Sue is a scientist involved in the Baxter Foundation's experimental research",
+    "biography": "Sue is a scientist involved in the Baxter Foundation's experimental research. Exposure to the accident's energy gives her the ability to disappear from sight and create protective fields.",
+    "powers": [
+      "Invisibility",
+      "Force fields"
+    ],
+    "equipment": [],
+    "teamMemberships": [
+      {
+        "teamId": "fantastic-four-2015",
+        "role": "Member",
+        "type": "member"
+      }
+    ],
+    "filmDebut": {
+      "filmId": "fantastic-four-2015",
+      "title": "Fantastic Four",
+      "year": 2015
+    },
+    "appearances": [
+      {
+        "filmId": "fantastic-four-2015",
+        "title": "Fantastic Four",
+        "year": 2015,
+        "type": "starring"
+      }
+    ],
+    "relationships": [],
+    "poster": null,
+    "status": "published",
+    "sources": [
+      {
+        "title": "20th Century Studios — Fantastic Four (2015)",
+        "url": "https://family.20thcenturystudios.com/movies/fantastic-four",
+        "verifiedDate": "2026-12-04"
+      },
+      {
+        "title": "AFI Catalog — Fantastic Four (2015), credited roles",
+        "url": "https://catalog.afi.com/Film/70399-FANTASTIC-FOUR",
+        "verifiedDate": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "id": "portrayal-johnny-storm-michael-b-jordan",
+    "slug": "johnny-storm-michael-b-jordan",
+    "identityId": "johnny-storm",
+    "name": "Human Torch (2015)",
+    "realName": "Johnny Storm",
+    "aliases": [],
+    "actor": "Michael B. Jordan",
+    "universeId": "fox-fantastic-four-2015",
+    "role": "hero",
+    "tagline": "Johnny is Sue's brother and participates in the experimental project",
+    "biography": "Johnny is Sue's brother and participates in the experimental project. The expedition gives him the ability to ignite his body and fly, changing the course of his life.",
+    "powers": [
+      "Flame generation",
+      "Flight"
+    ],
+    "equipment": [],
+    "teamMemberships": [
+      {
+        "teamId": "fantastic-four-2015",
+        "role": "Member",
+        "type": "member"
+      }
+    ],
+    "filmDebut": {
+      "filmId": "fantastic-four-2015",
+      "title": "Fantastic Four",
+      "year": 2015
+    },
+    "appearances": [
+      {
+        "filmId": "fantastic-four-2015",
+        "title": "Fantastic Four",
+        "year": 2015,
+        "type": "starring"
+      }
+    ],
+    "relationships": [],
+    "poster": null,
+    "status": "published",
+    "sources": [
+      {
+        "title": "20th Century Studios — Fantastic Four (2015)",
+        "url": "https://family.20thcenturystudios.com/movies/fantastic-four",
+        "verifiedDate": "2026-12-04"
+      },
+      {
+        "title": "AFI Catalog — Fantastic Four (2015), credited roles",
+        "url": "https://catalog.afi.com/Film/70399-FANTASTIC-FOUR",
+        "verifiedDate": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "id": "portrayal-ben-grimm-jamie-bell",
+    "slug": "ben-grimm-jamie-bell",
+    "identityId": "ben-grimm",
+    "name": "The Thing (2015)",
+    "realName": "Ben Grimm",
+    "aliases": [],
+    "actor": "Jamie Bell",
+    "universeId": "fox-fantastic-four-2015",
+    "role": "hero",
+    "tagline": "Ben is Reed's childhood friend and accompanies the explorers on their journey",
+    "biography": "Ben is Reed's childhood friend and accompanies the explorers on their journey. After the experiment, he has a rock-like body with exceptional physical strength and durability.",
+    "powers": [
+      "Superhuman strength",
+      "Rock-like body"
+    ],
+    "equipment": [],
+    "teamMemberships": [
+      {
+        "teamId": "fantastic-four-2015",
+        "role": "Member",
+        "type": "member"
+      }
+    ],
+    "filmDebut": {
+      "filmId": "fantastic-four-2015",
+      "title": "Fantastic Four",
+      "year": 2015
+    },
+    "appearances": [
+      {
+        "filmId": "fantastic-four-2015",
+        "title": "Fantastic Four",
+        "year": 2015,
+        "type": "starring"
+      }
+    ],
+    "relationships": [],
+    "poster": null,
+    "status": "published",
+    "sources": [
+      {
+        "title": "20th Century Studios — Fantastic Four (2015)",
+        "url": "https://family.20thcenturystudios.com/movies/fantastic-four",
+        "verifiedDate": "2026-12-04"
+      },
+      {
+        "title": "AFI Catalog — Fantastic Four (2015), credited roles",
+        "url": "https://catalog.afi.com/Film/70399-FANTASTIC-FOUR",
+        "verifiedDate": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "id": "portrayal-doctor-doom-toby-kebbell",
+    "slug": "doctor-doom-toby-kebbell",
+    "identityId": "victor-von-doom",
+    "name": "Doctor Doom (2015)",
+    "realName": "Victor von Doom",
+    "aliases": [],
+    "actor": "Toby Kebbell",
+    "universeId": "fox-fantastic-four-2015",
+    "role": "villain",
+    "tagline": "Victor is a gifted but isolated researcher who works on the interdimensional project",
+    "biography": "Victor is a gifted but isolated researcher who works on the interdimensional project. His involvement in the dangerous expedition brings him into conflict with the four explorers.",
+    "powers": [],
+    "equipment": [],
+    "teamMemberships": [],
+    "filmDebut": {
+      "filmId": "fantastic-four-2015",
+      "title": "Fantastic Four",
+      "year": 2015
+    },
+    "appearances": [
+      {
+        "filmId": "fantastic-four-2015",
+        "title": "Fantastic Four",
+        "year": 2015,
+        "type": "starring"
+      }
+    ],
+    "relationships": [],
+    "poster": null,
+    "status": "published",
+    "sources": [
+      {
+        "title": "20th Century Studios — Fantastic Four (2015)",
+        "url": "https://family.20thcenturystudios.com/movies/fantastic-four",
+        "verifiedDate": "2026-12-04"
+      },
+      {
+        "title": "AFI Catalog — Fantastic Four (2015), credited roles",
+        "url": "https://catalog.afi.com/Film/70399-FANTASTIC-FOUR",
+        "verifiedDate": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "id": "portrayal-us-agent-wyatt-russell",
+    "slug": "us-agent-wyatt-russell",
+    "identityId": "john-walker",
+    "name": "U.S. Agent",
+    "realName": "John Walker",
+    "aliases": [],
+    "actor": "Wyatt Russell",
+    "universeId": "mcu",
+    "role": "anti-hero",
+    "tagline": "John Walker is a former military officer who enters the covert mission at the center of Thunderbolts*",
+    "biography": "John Walker is a former military officer who enters the covert mission at the center of Thunderbolts*. His enhanced strength and experience with a shield make him a formidable field operative.",
+    "powers": [
+      "Enhanced strength",
+      "Military combat training"
+    ],
+    "equipment": [
+      "Shield"
+    ],
+    "teamMemberships": [
+      {
+        "teamId": "thunderbolts-new-avengers-mcu",
+        "role": "Field operative",
+        "type": "member"
+      }
+    ],
+    "filmDebut": {
+      "filmId": "thunderbolts",
+      "title": "Thunderbolts*",
+      "year": 2025
+    },
+    "appearances": [
+      {
+        "filmId": "thunderbolts",
+        "title": "Thunderbolts*",
+        "year": 2025,
+        "type": "starring"
+      }
+    ],
+    "relationships": [],
+    "poster": null,
+    "status": "published",
+    "sources": [
+      {
+        "title": "Disney — Thunderbolts* (2025)",
+        "url": "https://movies.disney.com/thunderbolts",
+        "verifiedDate": "2026-12-04"
+      },
+      {
+        "title": "Disney+ — Thunderbolts* characters",
+        "url": "https://www.disneyplus.com/explore/articles/thunderbolts-movie",
+        "verifiedDate": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "id": "portrayal-red-guardian-david-harbour",
+    "slug": "red-guardian-david-harbour",
+    "identityId": "alexei-shostakov",
+    "name": "Red Guardian",
+    "realName": "Alexei Shostakov",
+    "aliases": [],
+    "actor": "David Harbour",
+    "universeId": "mcu",
+    "role": "anti-hero",
+    "tagline": "Alexei is a former Soviet super-soldier with a complicated history as a father figure to Natasha Romanoff and Yelena Belova",
+    "biography": "Alexei is a former Soviet super-soldier with a complicated history as a father figure to Natasha Romanoff and Yelena Belova. In Black Widow and Thunderbolts*, he brings his strength and experience to a new set of allies.",
+    "powers": [
+      "Enhanced physical strength"
+    ],
+    "equipment": [],
+    "teamMemberships": [
+      {
+        "teamId": "thunderbolts-new-avengers-mcu",
+        "role": "Field operative",
+        "type": "member"
+      }
+    ],
+    "filmDebut": {
+      "filmId": "black-widow",
+      "title": "Black Widow",
+      "year": 2021
+    },
+    "appearances": [
+      {
+        "filmId": "black-widow",
+        "title": "Black Widow",
+        "year": 2021,
+        "type": "supporting"
+      },
+      {
+        "filmId": "thunderbolts",
+        "title": "Thunderbolts*",
+        "year": 2025,
+        "type": "starring"
+      }
+    ],
+    "relationships": [
+      {
+        "characterName": "Yelena Belova",
+        "relation": "Surrogate daughter",
+        "portrayalSlug": "yelena-belova"
+      },
+      {
+        "characterName": "Natasha Romanoff",
+        "relation": "Surrogate daughter",
+        "portrayalSlug": "black-widow"
+      }
+    ],
+    "poster": null,
+    "status": "published",
+    "sources": [
+      {
+        "title": "Disney — Black Widow (2021)",
+        "url": "https://movies.disney.com/black-widow",
+        "verifiedDate": "2026-12-04"
+      },
+      {
+        "title": "Disney — Thunderbolts* (2025)",
+        "url": "https://movies.disney.com/thunderbolts",
+        "verifiedDate": "2026-12-04"
+      },
+      {
+        "title": "Disney+ — Thunderbolts* characters",
+        "url": "https://www.disneyplus.com/explore/articles/thunderbolts-movie",
+        "verifiedDate": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "id": "portrayal-ghost-hannah-john-kamen",
+    "slug": "ghost-hannah-john-kamen",
+    "identityId": "ava-starr",
+    "name": "Ghost",
+    "realName": "Ava Starr",
+    "aliases": [],
+    "actor": "Hannah John-Kamen",
+    "universeId": "mcu",
+    "role": "anti-hero",
+    "tagline": "Ava Starr lives with an unstable quantum condition that allows her to move through solid matter",
+    "biography": "Ava Starr lives with an unstable quantum condition that allows her to move through solid matter. Introduced as an adversary in Ant-Man and The Wasp, she later works alongside other operatives in Thunderbolts*.",
+    "powers": [
+      "Phasing through solid objects"
+    ],
+    "equipment": [],
+    "teamMemberships": [
+      {
+        "teamId": "thunderbolts-new-avengers-mcu",
+        "role": "Field operative",
+        "type": "member"
+      }
+    ],
+    "filmDebut": {
+      "filmId": "ant-man-wasp",
+      "title": "Ant-Man and the Wasp",
+      "year": 2018
+    },
+    "appearances": [
+      {
+        "filmId": "ant-man-wasp",
+        "title": "Ant-Man and the Wasp",
+        "year": 2018,
+        "type": "supporting"
+      },
+      {
+        "filmId": "thunderbolts",
+        "title": "Thunderbolts*",
+        "year": 2025,
+        "type": "starring"
+      }
+    ],
+    "relationships": [],
+    "poster": null,
+    "status": "published",
+    "sources": [
+      {
+        "title": "Disney — Ant-Man and The Wasp (2018)",
+        "url": "https://movies.disney.com/ant-man-and-the-wasp",
+        "verifiedDate": "2026-12-04"
+      },
+      {
+        "title": "Disney — Thunderbolts* (2025)",
+        "url": "https://movies.disney.com/thunderbolts",
+        "verifiedDate": "2026-12-04"
+      },
+      {
+        "title": "Disney+ — Thunderbolts* characters",
+        "url": "https://www.disneyplus.com/explore/articles/thunderbolts-movie",
+        "verifiedDate": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "id": "portrayal-bob-reynolds-lewis-pullman",
+    "slug": "bob-reynolds-lewis-pullman",
+    "identityId": "robert-reynolds",
+    "name": "Bob Reynolds",
+    "realName": "Robert Reynolds",
+    "aliases": [],
+    "actor": "Lewis Pullman",
+    "universeId": "mcu",
+    "role": "supporting",
+    "tagline": "Bob is a mysterious participant in the events that bring the unconventional group together in Thunderbolts*",
+    "biography": "Bob is a mysterious participant in the events that bring the unconventional group together in Thunderbolts*. His connection to a secret experiment becomes central to the team's mission.",
+    "powers": [],
+    "equipment": [],
+    "teamMemberships": [
+      {
+        "teamId": "thunderbolts-new-avengers-mcu",
+        "role": "Mission associate",
+        "type": "ally"
+      }
+    ],
+    "filmDebut": {
+      "filmId": "thunderbolts",
+      "title": "Thunderbolts*",
+      "year": 2025
+    },
+    "appearances": [
+      {
+        "filmId": "thunderbolts",
+        "title": "Thunderbolts*",
+        "year": 2025,
+        "type": "starring"
+      }
+    ],
+    "relationships": [],
+    "poster": null,
+    "status": "published",
+    "sources": [
+      {
+        "title": "Disney — Thunderbolts* (2025)",
+        "url": "https://movies.disney.com/thunderbolts",
+        "verifiedDate": "2026-12-04"
+      },
+      {
+        "title": "The Walt Disney Company — Lewis Pullman Talks Who ‘Bob’ Is",
+        "url": "https://thewaltdisneycompany.com/news/bob-thunderbolts-lewis-pullman/",
+        "verifiedDate": "2026-12-04"
+      }
+    ],
+    "spoilerBio": "The experiment gives Bob the extraordinary powers associated with the Sentry, but his destructive Void persona becomes a major threat. His new allies help him confront that part of himself.",
+    "spoilerWarning": "Contains major developments from released films."
+  },
+  {
+    "id": "portrayal-taskmaster-olga-kurylenko",
+    "slug": "taskmaster-olga-kurylenko",
+    "identityId": "antonia-dreykov",
+    "name": "Taskmaster",
+    "realName": "Taskmaster",
+    "aliases": [],
+    "actor": "Olga Kurylenko",
+    "universeId": "mcu",
+    "role": "anti-hero",
+    "tagline": "Taskmaster is a masked combatant introduced in Black Widow, with a talent for reproducing the fighting techniques of opponents",
+    "biography": "Taskmaster is a masked combatant introduced in Black Widow, with a talent for reproducing the fighting techniques of opponents. The character also appears in the covert mission of Thunderbolts*.",
+    "powers": [
+      "Imitation of observed fighting techniques"
+    ],
+    "equipment": [],
+    "teamMemberships": [],
+    "filmDebut": {
+      "filmId": "black-widow",
+      "title": "Black Widow",
+      "year": 2021
+    },
+    "appearances": [
+      {
+        "filmId": "black-widow",
+        "title": "Black Widow",
+        "year": 2021,
+        "type": "supporting"
+      },
+      {
+        "filmId": "thunderbolts",
+        "title": "Thunderbolts*",
+        "year": 2025,
+        "type": "cameo"
+      }
+    ],
+    "relationships": [],
+    "poster": null,
+    "status": "published",
+    "sources": [
+      {
+        "title": "Disney — Black Widow (2021)",
+        "url": "https://movies.disney.com/black-widow",
+        "verifiedDate": "2026-12-04"
+      },
+      {
+        "title": "Disney — Thunderbolts* (2025)",
+        "url": "https://movies.disney.com/thunderbolts",
+        "verifiedDate": "2026-12-04"
+      },
+      {
+        "title": "Disney+ — Thunderbolts* characters",
+        "url": "https://www.disneyplus.com/explore/articles/thunderbolts-movie",
+        "verifiedDate": "2026-12-04"
+      }
+    ],
+    "spoilerBio": "In Black Widow, Taskmaster is revealed to be Antonia Dreykov, controlled by her father through the Red Room. Natasha helps free her from that control.",
+    "spoilerWarning": "Contains major developments from released films."
+  },
+  {
+    "id": "portrayal-beast-kelsey-grammer",
+    "slug": "beast-kelsey-grammer",
+    "identityId": "hank-mccoy",
+    "name": "Beast (Original Trilogy)",
+    "realName": "Hank McCoy",
+    "aliases": [],
+    "actor": "Kelsey Grammer",
+    "universeId": "fox-xmen",
+    "role": "hero",
+    "tagline": "Hank McCoy is a blue-furred mutant and a diplomat who works on mutant affairs in X-Men: The Last Stand",
+    "biography": "Hank McCoy is a blue-furred mutant and a diplomat who works on mutant affairs in X-Men: The Last Stand. When a proposed cure divides mutants and humans, he joins Xavier's team in confronting the escalating conflict.",
+    "powers": [
+      "Superhuman agility",
+      "Enhanced physical strength"
+    ],
+    "equipment": [],
+    "teamMemberships": [
+      {
+        "teamId": "x-men-fox",
+        "role": "Field member",
+        "type": "member"
+      }
+    ],
+    "filmDebut": {
+      "filmId": "x-men-the-last-stand-2006",
+      "title": "X-Men: The Last Stand",
+      "year": 2006
+    },
+    "appearances": [
+      {
+        "filmId": "x-men-the-last-stand-2006",
+        "title": "X-Men: The Last Stand",
+        "year": 2006,
+        "type": "supporting"
+      }
+    ],
+    "relationships": [],
+    "poster": null,
+    "status": "published",
+    "sources": [
+      {
+        "title": "20th Century Studios — X-Men: The Last Stand",
+        "url": "https://www.20thcenturystudios.com/movies/x-men-the-last-stand",
+        "verifiedDate": "2026-12-04"
+      },
+      {
+        "title": "Disney+ — Cast and characters, previous film credits",
+        "url": "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
+        "verifiedDate": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "id": "portrayal-gambit-channing-tatum",
+    "slug": "gambit-channing-tatum",
+    "identityId": "remy-lebeau",
+    "name": "Gambit (Void)",
+    "realName": "Remy LeBeau",
+    "aliases": [],
+    "actor": "Channing Tatum",
+    "universeId": "void-unknown-origin",
+    "role": "hero",
+    "tagline": "Gambit is a mutant fighter encountered in the Void in Deadpool & Wolverine",
+    "biography": "Gambit is a mutant fighter encountered in the Void in Deadpool & Wolverine. He uses charged playing cards and a staff in combat; the film does not establish a specific home reality for this portrayal.",
+    "powers": [
+      "Charging objects with kinetic energy"
+    ],
+    "equipment": [
+      "Playing cards",
+      "Staff"
+    ],
+    "teamMemberships": [],
+    "filmDebut": {
+      "filmId": "deadpool-and-wolverine",
+      "title": "Deadpool & Wolverine",
+      "year": 2024
+    },
+    "appearances": [
+      {
+        "filmId": "deadpool-and-wolverine",
+        "title": "Deadpool & Wolverine",
+        "year": 2024,
+        "type": "supporting"
+      }
+    ],
+    "relationships": [],
+    "poster": null,
+    "status": "published",
+    "sources": [
+      {
+        "title": "Variety — Director Shawn Levy on Deadpool & Wolverine cameos",
+        "url": "https://au.variety.com/2024/film/features/shawn-levy-deadpool-and-wolverine-spoilers-cameos-16778/",
+        "verifiedDate": "2026-12-04"
+      },
+      {
+        "title": "TIME — Gambit in Deadpool & Wolverine",
+        "url": "https://time.com/7001779/deadpool-and-wolverine-channing-tatum-gambit-cameo/",
+        "verifiedDate": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "id": "portrayal-mbaku-winston-duke",
+    "slug": "mbaku-winston-duke",
+    "identityId": "mbaku",
+    "name": "M'Baku",
+    "realName": "M'Baku",
+    "aliases": [],
+    "actor": "Winston Duke",
+    "universeId": "mcu",
+    "role": "supporting",
+    "tagline": "M'Baku leads Wakanda's Jabari tribe and challenges T'Challa during the events of Black Panther",
+    "biography": "M'Baku leads Wakanda's Jabari tribe and challenges T'Challa during the events of Black Panther. He is a powerful warrior and an independent political voice who also helps defend Wakanda.",
+    "powers": [
+      "Skilled physical combat"
+    ],
+    "equipment": [],
+    "teamMemberships": [],
+    "filmDebut": {
+      "filmId": "black-panther",
+      "title": "Black Panther",
+      "year": 2018
+    },
+    "appearances": [
+      {
+        "filmId": "black-panther",
+        "title": "Black Panther",
+        "year": 2018,
+        "type": "supporting"
+      },
+      {
+        "filmId": "avengers-infinity-war",
+        "title": "Avengers: Infinity War",
+        "year": 2018,
+        "type": "supporting"
+      },
+      {
+        "filmId": "avengers-endgame",
+        "title": "Avengers: Endgame",
+        "year": 2019,
+        "type": "cameo"
+      },
+      {
+        "filmId": "black-panther-wakanda-forever",
+        "title": "Black Panther: Wakanda Forever",
+        "year": 2022,
+        "type": "supporting"
+      }
+    ],
+    "relationships": [
+      {
+        "characterName": "T'Challa",
+        "relation": "Rival and ally",
+        "portrayalSlug": "black-panther"
+      },
+      {
+        "characterName": "Shuri",
+        "relation": "Wakandan ally",
+        "portrayalSlug": "shuri"
+      }
+    ],
+    "poster": null,
+    "status": "published",
+    "sources": [
+      {
+        "title": "D23 — Black Panther (2018)",
+        "url": "https://d23.com/a-to-z/black-panther-film/",
+        "verifiedDate": "2026-12-04"
+      },
+      {
+        "title": "Disney — Wakanda Forever",
+        "url": "https://movies.disney.com/black-panther-wakanda-forever",
+        "verifiedDate": "2026-12-04"
+      },
+      {
+        "title": "D23 — Wakanda Forever (film)",
+        "url": "https://d23.com/a-to-z/black-panther-wakanda-forever-film/",
+        "verifiedDate": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "id": "portrayal-namora-mabel-cadena",
+    "slug": "namora-mabel-cadena",
+    "identityId": "namora",
+    "name": "Namora",
+    "realName": "Namora",
+    "aliases": [],
+    "actor": "Mabel Cadena",
+    "universeId": "mcu",
+    "role": "supporting",
+    "tagline": "Namora is a warrior of the underwater nation Talokan in Wakanda Forever",
+    "biography": "Namora is a warrior of the underwater nation Talokan in Wakanda Forever. She serves Namor and takes an active part in protecting her people as their hidden civilization becomes involved in the conflict with Wakanda.",
+    "powers": [
+      "Underwater survival and combat"
+    ],
+    "equipment": [],
+    "teamMemberships": [],
+    "filmDebut": {
+      "filmId": "black-panther-wakanda-forever",
+      "title": "Black Panther: Wakanda Forever",
+      "year": 2022
+    },
+    "appearances": [
+      {
+        "filmId": "black-panther-wakanda-forever",
+        "title": "Black Panther: Wakanda Forever",
+        "year": 2022,
+        "type": "supporting"
+      }
+    ],
+    "relationships": [
+      {
+        "characterName": "Namor",
+        "relation": "Leader and ally",
+        "portrayalSlug": "namor"
+      }
+    ],
+    "poster": null,
+    "status": "published",
+    "sources": [
+      {
+        "title": "D23 — Meet the New Characters of Wakanda Forever",
+        "url": "https://d23.com/meet-the-new-characters-of-black-panther-wakanda-forever/",
+        "verifiedDate": "2026-12-04"
+      },
+      {
+        "title": "Disney — Return to Wakanda",
+        "url": "https://news.disney.com/black-panther-wakanda-forever",
+        "verifiedDate": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "id": "portrayal-cassie-lang-kathryn-newton",
+    "slug": "cassie-lang-kathryn-newton",
+    "identityId": "cassie-lang",
+    "name": "Cassie Lang (Quantumania)",
+    "realName": "Cassie Lang",
+    "aliases": [],
+    "actor": "Kathryn Newton",
+    "universeId": "mcu",
+    "role": "hero",
+    "tagline": "Cassie is Scott Lang's daughter, now a young adult with an interest in science and helping others",
+    "biography": "Cassie is Scott Lang's daughter, now a young adult with an interest in science and helping others. In Quantumania, she explores the Quantum Realm alongside her family and uses size-changing technology.",
+    "powers": [
+      "Suit-assisted size changing"
+    ],
+    "equipment": [],
+    "teamMemberships": [],
+    "filmDebut": {
+      "filmId": "ant-man-quantumania",
+      "title": "Ant-Man and the Wasp: Quantumania",
+      "year": 2023
+    },
+    "appearances": [
+      {
+        "filmId": "ant-man-quantumania",
+        "title": "Ant-Man and the Wasp: Quantumania",
+        "year": 2023,
+        "type": "starring"
+      }
+    ],
+    "relationships": [
+      {
+        "characterName": "Scott Lang",
+        "relation": "Father",
+        "portrayalSlug": "ant-man"
+      }
+    ],
+    "poster": null,
+    "status": "published",
+    "sources": [
+      {
+        "title": "Disney — A Family of Super Heroes in Quantumania",
+        "url": "https://news.disney.com/ant-man-and-the-wasp-quantumania",
+        "verifiedDate": "2026-12-04"
+      },
+      {
+        "title": "Disney — Quantumania",
+        "url": "https://movies.disney.com/ant-man-and-the-wasp-quantumania",
+        "verifiedDate": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "id": "portrayal-falcon-danny-ramirez",
+    "slug": "falcon-danny-ramirez",
+    "identityId": "joaquin-torres",
+    "name": "Falcon (Joaquin Torres)",
+    "realName": "Joaquin Torres",
+    "aliases": [],
+    "actor": "Danny Ramirez",
+    "universeId": "mcu",
+    "role": "hero",
+    "tagline": "Joaquin Torres works with Sam Wilson and takes on the Falcon mantle in Captain America: Brave New World",
+    "biography": "Joaquin Torres works with Sam Wilson and takes on the Falcon mantle in Captain America: Brave New World. He supports Captain America through aerial combat and reconnaissance using a winged flight suit.",
+    "powers": [
+      "Suit-assisted flight"
+    ],
+    "equipment": [
+      "Falcon flight suit"
+    ],
+    "teamMemberships": [],
+    "filmDebut": {
+      "filmId": "captain-america-brave-new-world",
+      "title": "Captain America: Brave New World",
+      "year": 2025
+    },
+    "appearances": [
+      {
+        "filmId": "captain-america-brave-new-world",
+        "title": "Captain America: Brave New World",
+        "year": 2025,
+        "type": "supporting"
+      }
+    ],
+    "relationships": [
+      {
+        "characterName": "Sam Wilson",
+        "relation": "Mentor and partner",
+        "portrayalSlug": "sam-wilson"
+      }
+    ],
+    "poster": null,
+    "status": "published",
+    "sources": [
+      {
+        "title": "Disney — Captain America: Brave New World",
+        "url": "https://movies.disney.com/captain-america-brave-new-world",
+        "verifiedDate": "2026-12-04"
+      },
+      {
+        "title": "D23 — Behind the Scenes with Danny Ramirez",
+        "url": "https://d23.com/behind-the-scenes-of-marvel-studios-captain-america-brave-new-world-with-danny-ramirez/",
+        "verifiedDate": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "id": "portrayal-sandman-thomas-haden-church",
+    "slug": "sandman-thomas-haden-church",
+    "identityId": "flint-marko",
+    "name": "Sandman",
+    "realName": "Flint Marko",
+    "aliases": [],
+    "actor": "Thomas Haden Church",
+    "universeId": "raimi-spiderman",
+    "role": "villain",
+    "tagline": "Flint Marko is an escaped convict whose encounter with an experimental particle accelerator transforms his body into sand",
+    "biography": "Flint Marko is an escaped convict whose encounter with an experimental particle accelerator transforms his body into sand. His new abilities bring him into conflict with Spider-Man in Spider-Man 3.",
+    "powers": [
+      "Sand manipulation",
+      "Changing size and shape using sand"
+    ],
+    "equipment": [],
+    "teamMemberships": [],
+    "filmDebut": {
+      "filmId": "spider-man-3-2007",
+      "title": "Spider-Man 3",
+      "year": 2007
+    },
+    "appearances": [
+      {
+        "filmId": "spider-man-3-2007",
+        "title": "Spider-Man 3",
+        "year": 2007,
+        "type": "starring"
+      },
+      {
+        "filmId": "spider-man-no-way-home",
+        "title": "Spider-Man: No Way Home",
+        "year": 2021,
+        "type": "supporting"
+      }
+    ],
+    "relationships": [
+      {
+        "characterName": "Spider-Man",
+        "relation": "Adversary",
+        "portrayalSlug": "spider-man-tobey-maguire"
+      }
+    ],
+    "poster": null,
+    "status": "published",
+    "sources": [
+      {
+        "title": "Sony Pictures — Spider-Man 3",
+        "url": "https://www.sonypictures.com/movies/spiderman3",
+        "verifiedDate": "2026-12-04"
+      },
+      {
+        "title": "Sony Pictures Museum — Spider-Man 3",
+        "url": "https://www.sonypicturesmuseum.com/collection/film/738/spider-man-3.html",
+        "verifiedDate": "2026-12-04"
+      },
+      {
+        "title": "Sony Pictures — Spider-Man: No Way Home",
+        "url": "https://www.sonypictures.com/movies/spidermannowayhome",
+        "verifiedDate": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "id": "portrayal-venom-topher-grace",
+    "slug": "venom-topher-grace",
+    "identityId": "eddie-brock",
+    "name": "Venom (Raimi)",
+    "realName": "Eddie Brock",
+    "aliases": [],
+    "actor": "Topher Grace",
+    "universeId": "raimi-spiderman",
+    "role": "villain",
+    "tagline": "Eddie Brock is a photographer who competes with Peter Parker at the Daily Bugle",
+    "biography": "Eddie Brock is a photographer who competes with Peter Parker at the Daily Bugle. An alien symbiote bonds with him in Spider-Man 3, creating a hostile counterpart to Peter's Spider-Man.",
+    "powers": [
+      "Symbiote-enhanced strength",
+      "Organic webbing"
+    ],
+    "equipment": [],
+    "teamMemberships": [],
+    "filmDebut": {
+      "filmId": "spider-man-3-2007",
+      "title": "Spider-Man 3",
+      "year": 2007
+    },
+    "appearances": [
+      {
+        "filmId": "spider-man-3-2007",
+        "title": "Spider-Man 3",
+        "year": 2007,
+        "type": "supporting"
+      }
+    ],
+    "relationships": [
+      {
+        "characterName": "Peter Parker",
+        "relation": "Professional rival",
+        "portrayalSlug": "spider-man-tobey-maguire"
+      }
+    ],
+    "poster": null,
+    "status": "published",
+    "sources": [
+      {
+        "title": "Sony Pictures — Spider-Man 3",
+        "url": "https://www.sonypictures.com/movies/spiderman3",
+        "verifiedDate": "2026-12-04"
+      },
+      {
+        "title": "Sony Pictures Museum — Spider-Man 3",
+        "url": "https://www.sonypicturesmuseum.com/collection/film/738/spider-man-3.html",
+        "verifiedDate": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "id": "portrayal-new-goblin-james-franco",
+    "slug": "new-goblin-james-franco",
+    "identityId": "harry-osborn",
+    "name": "New Goblin",
+    "realName": "Harry Osborn",
+    "aliases": [],
+    "actor": "James Franco",
+    "universeId": "raimi-spiderman",
+    "role": "anti-hero",
+    "tagline": "Harry Osborn is Peter Parker's longtime friend and the son of Norman Osborn",
+    "biography": "Harry Osborn is Peter Parker's longtime friend and the son of Norman Osborn. Their strained friendship takes a dangerous turn as Harry adopts technology derived from his father's equipment in Spider-Man 3.",
+    "powers": [],
+    "equipment": [
+      "Glider"
+    ],
+    "teamMemberships": [],
+    "filmDebut": {
+      "filmId": "spider-man-2002",
+      "title": "Spider-Man",
+      "year": 2002
+    },
+    "appearances": [
+      {
+        "filmId": "spider-man-2002",
+        "title": "Spider-Man",
+        "year": 2002,
+        "type": "supporting"
+      },
+      {
+        "filmId": "spider-man-2-2004",
+        "title": "Spider-Man 2",
+        "year": 2004,
+        "type": "supporting"
+      },
+      {
+        "filmId": "spider-man-3-2007",
+        "title": "Spider-Man 3",
+        "year": 2007,
+        "type": "starring"
+      }
+    ],
+    "relationships": [
+      {
+        "characterName": "Norman Osborn",
+        "relation": "Father",
+        "portrayalSlug": "green-goblin-willem-dafoe"
+      },
+      {
+        "characterName": "Peter Parker",
+        "relation": "Friend and rival",
+        "portrayalSlug": "spider-man-tobey-maguire"
+      }
+    ],
+    "poster": null,
+    "status": "published",
+    "sources": [
+      {
+        "title": "Sony Pictures — Spider-Man 3",
+        "url": "https://www.sonypictures.com/movies/spiderman3",
+        "verifiedDate": "2026-12-04"
+      },
+      {
+        "title": "Sony Pictures Museum — Spider-Man 3",
+        "url": "https://www.sonypicturesmuseum.com/collection/film/738/spider-man-3.html",
+        "verifiedDate": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "id": "portrayal-lizard-rhys-ifans",
+    "slug": "lizard-rhys-ifans",
+    "identityId": "curt-connors",
+    "name": "The Lizard",
+    "realName": "Curt Connors",
+    "aliases": [],
+    "actor": "Rhys Ifans",
+    "universeId": "webb-spiderman",
+    "role": "villain",
+    "tagline": "Curt Connors is an Oscorp researcher working on tissue regeneration",
+    "biography": "Curt Connors is an Oscorp researcher working on tissue regeneration. His experiments with a serum based on reptilian biology transform him into the Lizard and place Spider-Man in conflict with his former mentor.",
+    "powers": [
+      "Reptilian transformation",
+      "Regenerative abilities"
+    ],
+    "equipment": [],
+    "teamMemberships": [],
+    "filmDebut": {
+      "filmId": "the-amazing-spider-man-2012",
+      "title": "The Amazing Spider-Man",
+      "year": 2012
+    },
+    "appearances": [
+      {
+        "filmId": "the-amazing-spider-man-2012",
+        "title": "The Amazing Spider-Man",
+        "year": 2012,
+        "type": "starring"
+      },
+      {
+        "filmId": "spider-man-no-way-home",
+        "title": "Spider-Man: No Way Home",
+        "year": 2021,
+        "type": "supporting"
+      }
+    ],
+    "relationships": [
+      {
+        "characterName": "Peter Parker",
+        "relation": "Scientific mentor and adversary",
+        "portrayalSlug": "spider-man-andrew-garfield"
+      }
+    ],
+    "poster": null,
+    "status": "published",
+    "sources": [
+      {
+        "title": "Sony Pictures — The Amazing Spider-Man",
+        "url": "https://www.sonypictures.com/movies/theamazingspiderman",
+        "verifiedDate": "2026-12-04"
+      },
+      {
+        "title": "Sony Pictures — Spider-Man: No Way Home",
+        "url": "https://www.sonypictures.com/movies/spidermannowayhome",
+        "verifiedDate": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "id": "portrayal-carnage-woody-harrelson",
+    "slug": "carnage-woody-harrelson",
+    "identityId": "cletus-kasady",
+    "name": "Carnage",
+    "realName": "Cletus Kasady",
+    "aliases": [],
+    "actor": "Woody Harrelson",
+    "universeId": "sony-ssu",
+    "role": "villain",
+    "tagline": "Cletus Kasady is a convicted murderer interviewed by journalist Eddie Brock",
+    "biography": "Cletus Kasady is a convicted murderer interviewed by journalist Eddie Brock. In Venom: Let There Be Carnage, he becomes the host of a dangerous symbiote and a major adversary for Eddie and Venom.",
+    "powers": [
+      "Symbiote-enhanced strength",
+      "Shape-changing symbiote tendrils"
+    ],
+    "equipment": [],
+    "teamMemberships": [],
+    "filmDebut": {
+      "filmId": "venom-2018",
+      "title": "Venom",
+      "year": 2018
+    },
+    "appearances": [
+      {
+        "filmId": "venom-2018",
+        "title": "Venom",
+        "year": 2018,
+        "type": "post-credits"
+      },
+      {
+        "filmId": "venom-let-there-be-carnage-2021",
+        "title": "Venom: Let There Be Carnage",
+        "year": 2021,
+        "type": "starring"
+      }
+    ],
+    "relationships": [
+      {
+        "characterName": "Eddie Brock / Venom",
+        "relation": "Adversary",
+        "portrayalSlug": "venom-tom-hardy"
+      }
+    ],
+    "poster": null,
+    "status": "published",
+    "sources": [
+      {
+        "title": "Sony Pictures — Venom: Let There Be Carnage",
+        "url": "https://www.sonypictures.com/movies/venomlettherebecarnage",
+        "verifiedDate": "2026-12-04"
+      },
+      {
+        "title": "Sony Pictures India — Let There Be Carnage synopsis",
+        "url": "https://www.sonypictures.in/index.php/movies/venom-let-there-be-carnage",
+        "verifiedDate": "2026-12-04"
       }
     ]
   }

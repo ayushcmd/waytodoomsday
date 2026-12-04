@@ -100,68 +100,84 @@ export function getTeamAllies(teamId) {
   );
 }
 
-export function searchAndFilterPortrayals({
-  query = "",
-  universe = "all",
-  team = "all",
-  role = "all",
-  sort = "debut-asc"
-} = {}) {
-  const cleanQuery = query.trim().toLowerCase();
+// Use the same validated filter contract for the directory, links and regression tests.
+export const DEBUT_YEARS = [...new Set(PORTRAYALS.map(p => p.filmDebut?.year).filter(Number.isInteger))].sort((a, b) => b - a);
+export const DIRECTORY_DEFAULTS = Object.freeze({
+  query: "", universe: "all", team: "all", role: "all",
+  debutYear: "all", membership: "all", sort: "debut-asc",
+});
 
-  const filtered = PORTRAYALS.filter((item) => {
-    if (universe !== "all" && item.universeId !== universe) {
-      return false;
+export function normalizeDirectoryFilters(input = {}) {
+  const oneOf = (value, allowed, fallback) => allowed.includes(value) ? value : fallback;
+  const team = oneOf(input.team, ["all", ...TEAMS.map(t => t.id)], "all");
+  return {
+    query: typeof input.query === "string" ? input.query.slice(0, 200) : "",
+    universe: oneOf(input.universe, ["all", ...UNIVERSES.map(u => u.id)], "all"),
+    team,
+    role: oneOf(input.role, ["all", "hero", "villain", "anti-hero", "supporting"], "all"),
+    debutYear: oneOf(String(input.debutYear ?? "all"), ["all", ...DEBUT_YEARS.map(String)], "all"),
+    membership: team === "all" ? "all" : oneOf(input.membership, ["all", "members", "allies"], "all"),
+    sort: oneOf(input.sort, ["debut-asc", "debut-desc", "name-asc", "name-desc"], "debut-asc"),
+  };
+}
+
+const FILTER_PARAMS = {
+  query: "q", universe: "universe", team: "team", role: "role",
+  debutYear: "debut", membership: "membership", sort: "sort",
+};
+
+export function readDirectoryFilters(search = "") {
+  const params = new URLSearchParams(search);
+  return normalizeDirectoryFilters(Object.fromEntries(
+    Object.entries(FILTER_PARAMS).map(([key, param]) => [key, params.get(param)])
+  ));
+}
+
+export function formatDirectoryFilters(input = {}, existingSearch = "") {
+  const filters = normalizeDirectoryFilters(input);
+  const params = new URLSearchParams(existingSearch);
+  for (const [key, param] of Object.entries(FILTER_PARAMS)) {
+    params.delete(param);
+    const value = key === "query" ? filters[key].trim() : filters[key];
+    if (value !== DIRECTORY_DEFAULTS[key]) params.set(param, value);
+  }
+  return params.toString();
+}
+
+const normalizeSearchText = (value) => String(value ?? "")
+  .normalize("NFKD").replace(/\p{M}/gu, "").toLowerCase()
+  .replace(/['’]/g, "").replace(/[^\p{L}\p{N}]+/gu, " ").trim();
+
+const searchIndex = new Map(PORTRAYALS.map(p => [p.id, [
+  p.name, p.realName, p.actor, ...(p.aliases ?? []),
+  ...(p.appearances ?? []).map(a => a.title),
+  ...(p.teamMemberships ?? []).map(m => getTeamById(m.teamId)?.name),
+  getUniverseById(p.universeId)?.name, getUniverseById(p.universeId)?.shortName,
+].filter(Boolean).map(normalizeSearchText)]));
+
+export function searchAndFilterPortrayals(input = {}) {
+  const { query, universe, team, role, debutYear, membership, sort } = normalizeDirectoryFilters(input);
+  const cleanQuery = normalizeSearchText(query);
+  const words = cleanQuery.split(" ").filter(Boolean);
+  const filtered = PORTRAYALS.filter(item => {
+    if (universe !== "all" && item.universeId !== universe) return false;
+    if (role !== "all" && item.role !== role) return false;
+    if (debutYear !== "all" && String(item.filmDebut?.year) !== debutYear) return false;
+    if (team !== "all" && !(item.teamMemberships ?? []).some(m =>
+      m.teamId === team && (membership === "members" ? isTeamMember(m) :
+        membership === "allies" ? isTeamAlly(m) : isTeamMember(m) || isTeamAlly(m))
+    )) return false;
+    if (words.length) {
+      const fields = searchIndex.get(item.id) ?? [];
+      if (!words.every(word => fields.some(field => field.includes(word)))) return false;
     }
-
-    if (role !== "all" && item.role !== role) {
-      return false;
-    }
-
-    if (team !== "all") {
-      const inTeam = Array.isArray(item.teamMemberships) &&
-        item.teamMemberships.some((m) => m.teamId === team);
-      if (!inTeam) return false;
-    }
-
-    if (cleanQuery) {
-      const matchName = item.name.toLowerCase().includes(cleanQuery);
-      const matchReal = item.realName ? item.realName.toLowerCase().includes(cleanQuery) : false;
-      const matchActor = item.actor ? item.actor.toLowerCase().includes(cleanQuery) : false;
-      const matchAliases = Array.isArray(item.aliases) &&
-        item.aliases.some((a) => a.toLowerCase().includes(cleanQuery));
-      const matchFilms = Array.isArray(item.appearances) &&
-        item.appearances.some((a) => a.title.toLowerCase().includes(cleanQuery));
-      const matchTeams = Array.isArray(item.teamMemberships) &&
-        item.teamMemberships.some((m) => {
-          const t = getTeamById(m.teamId);
-          return t ? t.name.toLowerCase().includes(cleanQuery) : false;
-        });
-
-      if (!matchName && !matchReal && !matchActor && !matchAliases && !matchFilms && !matchTeams) {
-        return false;
-      }
-    }
-
     return true;
   });
-
+  const nameOrder = (a, b) => a.name.localeCompare(b.name) || a.slug.localeCompare(b.slug);
   return filtered.sort((a, b) => {
-    if (sort === "name-asc") {
-      return a.name.localeCompare(b.name);
-    }
-    if (sort === "name-desc") {
-      return b.name.localeCompare(a.name);
-    }
-    if (sort === "debut-desc") {
-      const yearA = a.filmDebut?.year || 0;
-      const yearB = b.filmDebut?.year || 0;
-      return yearB - yearA;
-    }
-    // Default debut-asc
-    const yearA = a.filmDebut?.year || 0;
-    const yearB = b.filmDebut?.year || 0;
-    if (yearA !== yearB) return yearA - yearB;
-    return a.name.localeCompare(b.name);
+    if (sort === "name-asc") return nameOrder(a, b);
+    if (sort === "name-desc") return nameOrder(b, a);
+    const delta = (a.filmDebut?.year || 0) - (b.filmDebut?.year || 0);
+    return (sort === "debut-desc" ? -delta : delta) || nameOrder(a, b);
   });
 }
