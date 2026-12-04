@@ -88,8 +88,11 @@ test("2. Identity vs Portrayal separation: variants are distinct entities", () =
   assert.ok(actors.includes("Andrew Garfield"), "Andrew Garfield must be Peter Parker");
 
   // Verify continuities are separate
-  const continuities = new Set(spiderMen.map((p) => p.universeId));
-  assert.equal(continuities.size, 3, "Each Spider-Man portrayal must belong to a different continuity");
+  const liveAction = spiderMen.filter(p => ["Tom Holland", "Tobey Maguire", "Andrew Garfield"].includes(p.actor));
+  const continuities = new Set(liveAction.map(p => p.universeId));
+  assert.equal(continuities.size, 3, "The three original live-action portrayals must remain distinct");
+  assert.ok(spiderMen.some(p=>p.slug==="spider-man-peter-b-parker"));
+  assert.ok(spiderMen.some(p=>p.slug==="spider-man-noir-nicolas-cage"));
 
   // Verify Miles Morales is a separate identity from Peter Parker
   const miles = getPortrayalsByIdentity("miles-morales");
@@ -103,7 +106,7 @@ test("2. Identity vs Portrayal separation: variants are distinct entities", () =
 
   // Alternate portrayals lookup helper
   const hollandAlts = getAlternatePortrayals("spider-man");
-  assert.equal(hollandAlts.length, 2);
+  assert.equal(hollandAlts.length, spiderMen.length - 1);
   assert.ok(hollandAlts.every((p) => p.slug !== "spider-man"));
 });
 
@@ -253,7 +256,7 @@ test("10. Draft/unverified records are strictly excluded from published PORTRAYA
 });
 
 test("11. Published count integrity and research document synchronization", () => {
-  assert.ok(PORTRAYALS.length >= 126, "Batch 3 baseline must be preserved");
+  assert.ok(PORTRAYALS.length >= 150, "Initial 150-portrayal target must be preserved");
   const docContent = fs.readFileSync(path.resolve(__dirname, "../docs/research/marvel-encyclopedia-coverage.md"), "utf-8");
   assert.ok(docContent.includes(`**${PORTRAYALS.length} verified character portrayals**`));
   assert.ok(docContent.includes(`**Total Published Portrayals:** ${PORTRAYALS.length}`));
@@ -732,4 +735,29 @@ test("23. Directory URL round-trip, debut years, membership and accent-aware sea
   const invalid = readDirectoryFilters("?universe=unknown&team=nope&role=invalid&debut=9999&sort=invalid&membership=allies");
   assert.deepEqual(invalid,normalizeDirectoryFilters({}));
   assert.equal(formatDirectoryFilters(normalizeDirectoryFilters({}),"utm_source=share&team=foo"),"utm_source=share");
+});
+
+
+test("24. Batch 4 separates film incarnations and preserves the initial coverage target", () => {
+  assert.ok(PORTRAYALS.length >= 150);
+  const get = getPortrayalBySlug;
+  for (const slug of ["whistler-kris-kristofferson","deacon-frost-stephen-dorff","nomak-luke-goss","hannibal-king-ryan-reynolds"]) assert.equal(get(slug).universeId,"trill-blade");
+  for (const slug of ["spider-man-peter-b-parker","spider-man-noir-nicolas-cage"]) {
+    assert.equal(get(slug).identityId,"peter-parker");
+    assert.equal(get(slug).universeId,"sony-spiderverse");
+    assert.ok(getAlternatePortrayals("spider-man").some(p=>p.slug===slug));
+  }
+  assert.notEqual(get("madame-web-dakota-johnson").universeId,get("venom-tom-hardy").universeId);
+  assert.equal(get("kang-jonathan-majors").universeId,"mcu-kang-exile");
+  assert.equal(get("war-machine-don-cheadle").filmDebut.filmId,"iron-man-2");
+  assert.deepEqual(get("red-skull-hugo-weaving").appearances.map(a=>a.filmId),["captain-america-first-avenger"]);
+  assert.deepEqual(get("juggernaut-vinnie-jones").appearances.map(a=>a.filmId),["x-men-the-last-stand-2006"]);
+  assert.ok(getTeamMembers("x-force-fox").some(p=>p.slug==="domino-zazie-beetz"));
+  assert.ok(getTeamMembers("hydra-mcu").some(p=>p.slug==="red-skull-hugo-weaving"));
+  assert.ok(getTeamMembers("avengers-mcu").some(p=>p.slug==="war-machine-don-cheadle"));
+  for(const p of PORTRAYALS) {
+    assert.ok(p.appearances.some(a=>a.filmId===p.filmDebut.filmId),p.slug);
+    for(const a of p.appearances) assert.equal(getFilmById(a.filmId).releaseYear,a.year,p.slug);
+    for(const rel of p.relationships??[]) if(rel.portrayalSlug) assert.notEqual(rel.portrayalSlug,p.slug);
+  }
 });

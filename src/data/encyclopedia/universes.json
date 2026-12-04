@@ -48,8 +48,8 @@
     "id": "sony-ssu",
     "name": "Sony's Spider-Man Universe",
     "shortName": "SSU",
-    "designation": "Earth-688",
-    "description": "Sony's live-action cinematic universe focusing on anti-heroes and adversaries including Venom and Eddie Brock.",
+    "designation": "Sony Marvel film grouping",
+    "description": "Sony's Marvel-character film franchise grouping. Membership in this browse group does not establish that every film shares a single reality.",
     "badgeColor": "border-purple-500/30 text-purple-400 bg-purple-500/10",
     "accentColor": "#a855f7"
   },
@@ -149,6 +149,24 @@
     "shortName": "Void (unknown origin)",
     "designation": "Origin reality not established",
     "description": "A grouping for released-film portrayals encountered in the Void whose home reality is not identified. This is not a claim that the Void is their origin universe.",
+    "badgeColor": "border-violet-400/30 text-violet-300 bg-violet-500/10",
+    "accentColor": "#a78bfa"
+  },
+  {
+    "id": "sony-madame-web",
+    "name": "Madame Web (2024)",
+    "shortName": "Madame Web",
+    "designation": "Standalone film continuity",
+    "description": "Sony describes this as a standalone story in another universe; no shared continuity with the Venom films is asserted.",
+    "badgeColor": "border-violet-400/30 text-violet-300 bg-violet-500/10",
+    "accentColor": "#a78bfa"
+  },
+  {
+    "id": "mcu-kang-exile",
+    "name": "Kang — Quantum Realm exile",
+    "shortName": "Kang (origin unknown)",
+    "designation": "Home reality unspecified",
+    "description": "The MCU film Quantumania depicts this individual in the Quantum Realm. The grouping does not identify the Quantum Realm as his home universe or merge him with other Kang variants.",
     "badgeColor": "border-violet-400/30 text-violet-300 bg-violet-500/10",
     "accentColor": "#a78bfa"
   }

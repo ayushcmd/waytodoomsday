@@ -502,5 +502,26 @@
     "releaseYear": 2015,
     "universeId": "fox-fantastic-four-2015",
     "isMcu": false
+  },
+  {
+    "id": "morbius-2022",
+    "title": "Morbius",
+    "releaseYear": 2022,
+    "universeId": "sony-ssu",
+    "isMcu": false
+  },
+  {
+    "id": "kraven-the-hunter-2024",
+    "title": "Kraven the Hunter",
+    "releaseYear": 2024,
+    "universeId": "sony-ssu",
+    "isMcu": false
+  },
+  {
+    "id": "madame-web-2024",
+    "title": "Madame Web",
+    "releaseYear": 2024,
+    "universeId": "sony-madame-web",
+    "isMcu": false
   }
 ]

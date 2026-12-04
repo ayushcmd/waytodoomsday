@@ -9637,5 +9637,1413 @@
         "verifiedDate": "2026-12-04"
       }
     ]
+  },
+  {
+    "id": "portrayal-whistler-kris-kristofferson",
+    "slug": "whistler-kris-kristofferson",
+    "identityId": "abraham-whistler",
+    "name": "Whistler",
+    "realName": "Abraham Whistler",
+    "aliases": [],
+    "actor": "Kris Kristofferson",
+    "universeId": "trill-blade",
+    "role": "supporting",
+    "tagline": "Whistler is Blade's human mentor and technical partner",
+    "biography": "Whistler is Blade's human mentor and technical partner. He equips the vampire hunter and maintains the tools that support their campaign against the vampire underworld.",
+    "powers": [],
+    "equipment": [
+      "Vampire-hunting equipment"
+    ],
+    "teamMemberships": [],
+    "filmDebut": {
+      "filmId": "blade-1998",
+      "title": "Blade",
+      "year": 1998
+    },
+    "appearances": [
+      {
+        "filmId": "blade-1998",
+        "title": "Blade",
+        "year": 1998,
+        "type": "supporting"
+      },
+      {
+        "filmId": "blade-2-2002",
+        "title": "Blade II",
+        "year": 2002,
+        "type": "supporting"
+      },
+      {
+        "filmId": "blade-trinity-2004",
+        "title": "Blade: Trinity",
+        "year": 2004,
+        "type": "supporting"
+      }
+    ],
+    "relationships": [
+      {
+        "characterName": "Blade",
+        "relation": "Mentor",
+        "portrayalSlug": "blade-wesley-snipes"
+      }
+    ],
+    "poster": null,
+    "status": "published",
+    "sources": [
+      {
+        "title": "Blade (1998), film plot and cast",
+        "url": "https://en.wikipedia.org/wiki/Blade_%281998_film%29",
+        "verifiedDate": "2026-12-04"
+      },
+      {
+        "title": "Blade film credits",
+        "url": "https://www.metacritic.com/movie/blade/credits/",
+        "verifiedDate": "2026-12-04"
+      },
+      {
+        "title": "Blade II, film plot and cast",
+        "url": "https://en.wikipedia.org/wiki/Blade_II",
+        "verifiedDate": "2026-12-04"
+      },
+      {
+        "title": "AFI — Blade: Trinity",
+        "url": "https://watch.afi.com/movie/blade-trinity?open=all",
+        "verifiedDate": "2026-12-04"
+      },
+      {
+        "title": "Blade: Trinity cast and crew",
+        "url": "https://www.rottentomatoes.com/m/blade_trinity/cast-and-crew",
+        "verifiedDate": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "id": "portrayal-deacon-frost-stephen-dorff",
+    "slug": "deacon-frost-stephen-dorff",
+    "identityId": "deacon-frost",
+    "name": "Deacon Frost",
+    "realName": "Deacon Frost",
+    "aliases": [],
+    "actor": "Stephen Dorff",
+    "universeId": "trill-blade",
+    "role": "villain",
+    "tagline": "Frost is an ambitious vampire who challenges the authority of established vampire leaders",
+    "biography": "Frost is an ambitious vampire who challenges the authority of established vampire leaders. His pursuit of an ancient ritual places him in direct conflict with Blade.",
+    "powers": [
+      "Vampire physiology"
+    ],
+    "equipment": [],
+    "teamMemberships": [],
+    "filmDebut": {
+      "filmId": "blade-1998",
+      "title": "Blade",
+      "year": 1998
+    },
+    "appearances": [
+      {
+        "filmId": "blade-1998",
+        "title": "Blade",
+        "year": 1998,
+        "type": "starring"
+      }
+    ],
+    "relationships": [
+      {
+        "characterName": "Blade",
+        "relation": "Adversary",
+        "portrayalSlug": "blade-wesley-snipes"
+      }
+    ],
+    "poster": null,
+    "status": "published",
+    "sources": [
+      {
+        "title": "Blade (1998), film plot and cast",
+        "url": "https://en.wikipedia.org/wiki/Blade_%281998_film%29",
+        "verifiedDate": "2026-12-04"
+      },
+      {
+        "title": "Blade film credits",
+        "url": "https://www.metacritic.com/movie/blade/credits/",
+        "verifiedDate": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "id": "portrayal-nomak-luke-goss",
+    "slug": "nomak-luke-goss",
+    "identityId": "jared-nomak",
+    "name": "Nomak",
+    "realName": "Jared Nomak",
+    "aliases": [],
+    "actor": "Luke Goss",
+    "universeId": "trill-blade",
+    "role": "villain",
+    "tagline": "Nomak is the dangerous Reaper at the center of the crisis in Blade II",
+    "biography": "Nomak is the dangerous Reaper at the center of the crisis in Blade II. His unusual vampire biology makes him a threat to humans and ordinary vampires alike.",
+    "powers": [
+      "Enhanced strength",
+      "Reaper physiology"
+    ],
+    "equipment": [],
+    "teamMemberships": [],
+    "filmDebut": {
+      "filmId": "blade-2-2002",
+      "title": "Blade II",
+      "year": 2002
+    },
+    "appearances": [
+      {
+        "filmId": "blade-2-2002",
+        "title": "Blade II",
+        "year": 2002,
+        "type": "supporting"
+      }
+    ],
+    "relationships": [
+      {
+        "characterName": "Blade",
+        "relation": "Adversary",
+        "portrayalSlug": "blade-wesley-snipes"
+      }
+    ],
+    "poster": null,
+    "status": "published",
+    "sources": [
+      {
+        "title": "Blade II, film plot and cast",
+        "url": "https://en.wikipedia.org/wiki/Blade_II",
+        "verifiedDate": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "id": "portrayal-hannibal-king-ryan-reynolds",
+    "slug": "hannibal-king-ryan-reynolds",
+    "identityId": "hannibal-king",
+    "name": "Hannibal King",
+    "realName": "Hannibal King",
+    "aliases": [],
+    "actor": "Ryan Reynolds",
+    "universeId": "trill-blade",
+    "role": "hero",
+    "tagline": "Hannibal King fights vampires as part of the Nightstalkers in Blade: Trinity",
+    "biography": "Hannibal King fights vampires as part of the Nightstalkers in Blade: Trinity. He brings practical combat experience and a sardonic sense of humor to the group's alliance with Blade.",
+    "powers": [
+      "Combat training"
+    ],
+    "equipment": [],
+    "teamMemberships": [],
+    "filmDebut": {
+      "filmId": "blade-trinity-2004",
+      "title": "Blade: Trinity",
+      "year": 2004
+    },
+    "appearances": [
+      {
+        "filmId": "blade-trinity-2004",
+        "title": "Blade: Trinity",
+        "year": 2004,
+        "type": "supporting"
+      }
+    ],
+    "relationships": [
+      {
+        "characterName": "Blade",
+        "relation": "Ally",
+        "portrayalSlug": "blade-wesley-snipes"
+      }
+    ],
+    "poster": null,
+    "status": "published",
+    "sources": [
+      {
+        "title": "AFI — Blade: Trinity",
+        "url": "https://watch.afi.com/movie/blade-trinity?open=all",
+        "verifiedDate": "2026-12-04"
+      },
+      {
+        "title": "Blade: Trinity cast and crew",
+        "url": "https://www.rottentomatoes.com/m/blade_trinity/cast-and-crew",
+        "verifiedDate": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "id": "portrayal-spider-punk-daniel-kaluuya",
+    "slug": "spider-punk-daniel-kaluuya",
+    "identityId": "hobie-brown",
+    "name": "Spider-Punk",
+    "realName": "Hobie Brown",
+    "aliases": [],
+    "actor": "Daniel Kaluuya (Voice)",
+    "universeId": "sony-spiderverse",
+    "role": "hero",
+    "tagline": "Hobie is a punk-inspired Spider-hero who meets Miles during his multiversal journey",
+    "biography": "Hobie is a punk-inspired Spider-hero who meets Miles during his multiversal journey. He resists rigid authority and uses his Spider-powers alongside his distinctive guitar.",
+    "powers": [
+      "Spider agility",
+      "Wall-crawling",
+      "Web-swinging"
+    ],
+    "equipment": [
+      "Guitar"
+    ],
+    "teamMemberships": [
+      {
+        "teamId": "spider-society",
+        "role": "Spider-hero (former member)",
+        "type": "former-member"
+      }
+    ],
+    "filmDebut": {
+      "filmId": "across-the-spider-verse-2023",
+      "title": "Spider-Man: Across the Spider-Verse",
+      "year": 2023
+    },
+    "appearances": [
+      {
+        "filmId": "across-the-spider-verse-2023",
+        "title": "Spider-Man: Across the Spider-Verse",
+        "year": 2023,
+        "type": "supporting"
+      }
+    ],
+    "relationships": [],
+    "poster": null,
+    "status": "published",
+    "sources": [
+      {
+        "title": "Sony Pictures — Across the Spider-Verse",
+        "url": "https://dev.sonypictures.com/movies/spidermanacrossthespiderverse",
+        "verifiedDate": "2026-12-04"
+      },
+      {
+        "title": "TheWrap — Across the Spider-Verse character guide",
+        "url": "https://www.thewrap.com/spider-man-across-the-spider-verse-cast-characters/",
+        "verifiedDate": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "id": "portrayal-spider-man-india-karan-soni",
+    "slug": "spider-man-india-karan-soni",
+    "identityId": "pavitr-prabhakar",
+    "name": "Spider-Man India",
+    "realName": "Pavitr Prabhakar",
+    "aliases": [],
+    "actor": "Karan Soni (Voice)",
+    "universeId": "sony-spiderverse",
+    "role": "hero",
+    "tagline": "Pavitr protects Mumbattan in his own animated reality",
+    "biography": "Pavitr protects Mumbattan in his own animated reality. His confident approach to heroism and distinctive web-swinging style are on display when Miles and Gwen visit his city.",
+    "powers": [
+      "Spider agility",
+      "Web-swinging"
+    ],
+    "equipment": [],
+    "teamMemberships": [
+      {
+        "teamId": "spider-society",
+        "role": "Spider-hero",
+        "type": "member"
+      }
+    ],
+    "filmDebut": {
+      "filmId": "across-the-spider-verse-2023",
+      "title": "Spider-Man: Across the Spider-Verse",
+      "year": 2023
+    },
+    "appearances": [
+      {
+        "filmId": "across-the-spider-verse-2023",
+        "title": "Spider-Man: Across the Spider-Verse",
+        "year": 2023,
+        "type": "supporting"
+      }
+    ],
+    "relationships": [],
+    "poster": null,
+    "status": "published",
+    "sources": [
+      {
+        "title": "Sony Pictures — Across the Spider-Verse",
+        "url": "https://dev.sonypictures.com/movies/spidermanacrossthespiderverse",
+        "verifiedDate": "2026-12-04"
+      },
+      {
+        "title": "TheWrap — Across the Spider-Verse character guide",
+        "url": "https://www.thewrap.com/spider-man-across-the-spider-verse-cast-characters/",
+        "verifiedDate": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "id": "portrayal-spider-man-peter-b-parker",
+    "slug": "spider-man-peter-b-parker",
+    "identityId": "peter-parker",
+    "name": "Spider-Man (Peter B. Parker)",
+    "realName": "Peter B. Parker",
+    "aliases": [],
+    "actor": "Jake Johnson (Voice)",
+    "universeId": "sony-spiderverse",
+    "role": "hero",
+    "tagline": "Peter B",
+    "biography": "Peter B. Parker is an experienced Spider-Man from a different animated reality who reluctantly mentors Miles Morales. He brings years of superhero experience and a more complicated personal life to their partnership.",
+    "powers": [
+      "Spider-sense",
+      "Wall-crawling",
+      "Web-swinging"
+    ],
+    "equipment": [],
+    "teamMemberships": [
+      {
+        "teamId": "spider-society",
+        "role": "Spider-hero",
+        "type": "member"
+      }
+    ],
+    "filmDebut": {
+      "filmId": "into-the-spider-verse-2018",
+      "title": "Spider-Man: Into the Spider-Verse",
+      "year": 2018
+    },
+    "appearances": [
+      {
+        "filmId": "into-the-spider-verse-2018",
+        "title": "Spider-Man: Into the Spider-Verse",
+        "year": 2018,
+        "type": "starring"
+      },
+      {
+        "filmId": "across-the-spider-verse-2023",
+        "title": "Spider-Man: Across the Spider-Verse",
+        "year": 2023,
+        "type": "supporting"
+      }
+    ],
+    "relationships": [
+      {
+        "characterName": "Miles Morales",
+        "relation": "Mentor",
+        "portrayalSlug": "miles-morales-spider-verse"
+      }
+    ],
+    "poster": null,
+    "status": "published",
+    "sources": [
+      {
+        "title": "Sony Pictures — Into the Spider-Verse",
+        "url": "https://www.sonypictures.com/movies/spidermanintothespiderverse",
+        "verifiedDate": "2026-12-04"
+      },
+      {
+        "title": "Sony Pictures — 2018 cast announcement",
+        "url": "https://www.sonypictures.com/corp/press_releases/2018/06_18/060618_spiderversetrailer.html",
+        "verifiedDate": "2026-12-04"
+      },
+      {
+        "title": "Sony Pictures — Across the Spider-Verse",
+        "url": "https://dev.sonypictures.com/movies/spidermanacrossthespiderverse",
+        "verifiedDate": "2026-12-04"
+      },
+      {
+        "title": "TheWrap — Across the Spider-Verse character guide",
+        "url": "https://www.thewrap.com/spider-man-across-the-spider-verse-cast-characters/",
+        "verifiedDate": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "id": "portrayal-spot-jason-schwartzman",
+    "slug": "spot-jason-schwartzman",
+    "identityId": "jonathan-ohnn",
+    "name": "The Spot",
+    "realName": "Jonathan Ohnn",
+    "aliases": [],
+    "actor": "Jason Schwartzman (Voice)",
+    "universeId": "sony-spiderverse",
+    "role": "villain",
+    "tagline": "The Spot is a former scientist whose altered body contains openings that function as portals",
+    "biography": "The Spot is a former scientist whose altered body contains openings that function as portals. His unusual ability brings him into conflict with Miles Morales in Across the Spider-Verse.",
+    "powers": [
+      "Portal creation"
+    ],
+    "equipment": [],
+    "teamMemberships": [],
+    "filmDebut": {
+      "filmId": "across-the-spider-verse-2023",
+      "title": "Spider-Man: Across the Spider-Verse",
+      "year": 2023
+    },
+    "appearances": [
+      {
+        "filmId": "across-the-spider-verse-2023",
+        "title": "Spider-Man: Across the Spider-Verse",
+        "year": 2023,
+        "type": "starring"
+      }
+    ],
+    "relationships": [
+      {
+        "characterName": "Miles Morales",
+        "relation": "Adversary",
+        "portrayalSlug": "miles-morales-spider-verse"
+      }
+    ],
+    "poster": null,
+    "status": "published",
+    "sources": [
+      {
+        "title": "Sony Pictures — Across the Spider-Verse",
+        "url": "https://dev.sonypictures.com/movies/spidermanacrossthespiderverse",
+        "verifiedDate": "2026-12-04"
+      },
+      {
+        "title": "TheWrap — Across the Spider-Verse character guide",
+        "url": "https://www.thewrap.com/spider-man-across-the-spider-verse-cast-characters/",
+        "verifiedDate": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "id": "portrayal-spider-man-noir-nicolas-cage",
+    "slug": "spider-man-noir-nicolas-cage",
+    "identityId": "peter-parker",
+    "name": "Spider-Man Noir",
+    "realName": "Peter Parker",
+    "aliases": [],
+    "actor": "Nicolas Cage (Voice)",
+    "universeId": "sony-spiderverse",
+    "role": "hero",
+    "tagline": "Spider-Man Noir is the monochrome, detective-inspired Spider-hero who joins Miles and the other displaced Spider-People in Into the Spider-Verse",
+    "biography": "Spider-Man Noir is the monochrome, detective-inspired Spider-hero who joins Miles and the other displaced Spider-People in Into the Spider-Verse. His home reality has a different visual style and historical setting.",
+    "powers": [
+      "Spider-enhanced agility",
+      "Wall-crawling"
+    ],
+    "equipment": [],
+    "teamMemberships": [],
+    "filmDebut": {
+      "filmId": "into-the-spider-verse-2018",
+      "title": "Spider-Man: Into the Spider-Verse",
+      "year": 2018
+    },
+    "appearances": [
+      {
+        "filmId": "into-the-spider-verse-2018",
+        "title": "Spider-Man: Into the Spider-Verse",
+        "year": 2018,
+        "type": "supporting"
+      }
+    ],
+    "relationships": [
+      {
+        "characterName": "Miles Morales",
+        "relation": "Multiverse ally",
+        "portrayalSlug": "miles-morales-spider-verse"
+      }
+    ],
+    "poster": null,
+    "status": "published",
+    "sources": [
+      {
+        "title": "Sony Pictures — Into the Spider-Verse",
+        "url": "https://www.sonypictures.com/movies/spidermanintothespiderverse",
+        "verifiedDate": "2026-12-04"
+      },
+      {
+        "title": "Sony Pictures — 2018 cast announcement",
+        "url": "https://www.sonypictures.com/corp/press_releases/2018/06_18/060618_spiderversetrailer.html",
+        "verifiedDate": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "id": "portrayal-morbius-jared-leto",
+    "slug": "morbius-jared-leto",
+    "identityId": "michael-morbius",
+    "name": "Morbius",
+    "realName": "Michael Morbius",
+    "aliases": [],
+    "actor": "Jared Leto",
+    "universeId": "sony-ssu",
+    "role": "anti-hero",
+    "tagline": "Michael Morbius is a physician attempting to cure a rare blood disorder",
+    "biography": "Michael Morbius is a physician attempting to cure a rare blood disorder. His experimental treatment transforms his body and gives him unusual abilities at a dangerous personal cost.",
+    "powers": [
+      "Enhanced strength",
+      "Heightened hearing"
+    ],
+    "equipment": [],
+    "teamMemberships": [],
+    "filmDebut": {
+      "filmId": "morbius-2022",
+      "title": "Morbius",
+      "year": 2022
+    },
+    "appearances": [
+      {
+        "filmId": "morbius-2022",
+        "title": "Morbius",
+        "year": 2022,
+        "type": "starring"
+      }
+    ],
+    "relationships": [],
+    "poster": null,
+    "status": "published",
+    "sources": [
+      {
+        "title": "Sony Pictures — Morbius",
+        "url": "https://www.sonypictures.com/movies/morbius",
+        "verifiedDate": "2026-12-04"
+      },
+      {
+        "title": "Sony Pictures CEEMA — Morbius",
+        "url": "https://ceema.sonypictures.com/en/movies/morbius",
+        "verifiedDate": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "id": "portrayal-kraven-aaron-taylor-johnson",
+    "slug": "kraven-aaron-taylor-johnson",
+    "identityId": "sergei-kravinoff",
+    "name": "Kraven the Hunter",
+    "realName": "Sergei Kravinoff",
+    "aliases": [],
+    "actor": "Aaron Taylor-Johnson",
+    "universeId": "sony-ssu",
+    "role": "anti-hero",
+    "tagline": "Sergei is a hunter shaped by his fraught relationship with his father Nikolai",
+    "biography": "Sergei is a hunter shaped by his fraught relationship with his father Nikolai. The film follows his evolution into Kraven, an exceptionally capable and dangerous tracker.",
+    "powers": [
+      "Enhanced senses",
+      "Tracking and hunting skills"
+    ],
+    "equipment": [],
+    "teamMemberships": [],
+    "filmDebut": {
+      "filmId": "kraven-the-hunter-2024",
+      "title": "Kraven the Hunter",
+      "year": 2024
+    },
+    "appearances": [
+      {
+        "filmId": "kraven-the-hunter-2024",
+        "title": "Kraven the Hunter",
+        "year": 2024,
+        "type": "starring"
+      }
+    ],
+    "relationships": [],
+    "poster": null,
+    "status": "published",
+    "sources": [
+      {
+        "title": "Sony Pictures — Kraven the Hunter",
+        "url": "https://www.sonypictures.com/movies/kraventhehunter",
+        "verifiedDate": "2026-12-04"
+      },
+      {
+        "title": "Sony Pictures CEEMA — Kraven the Hunter",
+        "url": "https://ceema.sonypictures.com/index.php/mena/movies/kraven-hunter",
+        "verifiedDate": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "id": "portrayal-madame-web-dakota-johnson",
+    "slug": "madame-web-dakota-johnson",
+    "identityId": "cassandra-webb",
+    "name": "Madame Web",
+    "realName": "Cassandra Webb",
+    "aliases": [],
+    "actor": "Dakota Johnson",
+    "universeId": "sony-madame-web",
+    "role": "hero",
+    "tagline": "Cassandra Webb is a Manhattan paramedic who begins experiencing visions of possible future events",
+    "biography": "Cassandra Webb is a Manhattan paramedic who begins experiencing visions of possible future events. She learns to use those visions while trying to protect people caught up in a dangerous situation.",
+    "powers": [
+      "Precognitive visions"
+    ],
+    "equipment": [],
+    "teamMemberships": [],
+    "filmDebut": {
+      "filmId": "madame-web-2024",
+      "title": "Madame Web",
+      "year": 2024
+    },
+    "appearances": [
+      {
+        "filmId": "madame-web-2024",
+        "title": "Madame Web",
+        "year": 2024,
+        "type": "starring"
+      }
+    ],
+    "relationships": [],
+    "poster": null,
+    "status": "published",
+    "sources": [
+      {
+        "title": "Sony Pictures — Madame Web",
+        "url": "https://www.sonypictures.com/movies/madameweb",
+        "verifiedDate": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "id": "portrayal-war-machine-don-cheadle",
+    "slug": "war-machine-don-cheadle",
+    "identityId": "james-rhodes",
+    "name": "War Machine",
+    "realName": "James Rhodes",
+    "aliases": [
+      "Rhodey",
+      "Iron Patriot"
+    ],
+    "actor": "Don Cheadle",
+    "universeId": "mcu",
+    "role": "hero",
+    "tagline": "Rhodes is a military officer and trusted friend of Tony Stark",
+    "biography": "Rhodes is a military officer and trusted friend of Tony Stark. Beginning with this actor's appearance in Iron Man 2, he operates armored suits as War Machine and later serves alongside the Avengers.",
+    "powers": [
+      "Military aviation and combat training",
+      "Armor-assisted flight"
+    ],
+    "equipment": [
+      "War Machine armor"
+    ],
+    "teamMemberships": [
+      {
+        "teamId": "avengers-mcu",
+        "role": "Armored field member",
+        "type": "member"
+      }
+    ],
+    "filmDebut": {
+      "filmId": "iron-man-2",
+      "title": "Iron Man 2",
+      "year": 2010
+    },
+    "appearances": [
+      {
+        "filmId": "iron-man-2",
+        "title": "Iron Man 2",
+        "year": 2010,
+        "type": "supporting"
+      },
+      {
+        "filmId": "iron-man-3",
+        "title": "Iron Man 3",
+        "year": 2013,
+        "type": "supporting"
+      },
+      {
+        "filmId": "avengers-age-of-ultron",
+        "title": "Avengers: Age of Ultron",
+        "year": 2015,
+        "type": "supporting"
+      },
+      {
+        "filmId": "captain-america-civil-war",
+        "title": "Captain America: Civil War",
+        "year": 2016,
+        "type": "supporting"
+      },
+      {
+        "filmId": "avengers-infinity-war",
+        "title": "Avengers: Infinity War",
+        "year": 2018,
+        "type": "supporting"
+      },
+      {
+        "filmId": "captain-marvel",
+        "title": "Captain Marvel",
+        "year": 2019,
+        "type": "cameo"
+      },
+      {
+        "filmId": "avengers-endgame",
+        "title": "Avengers: Endgame",
+        "year": 2019,
+        "type": "supporting"
+      }
+    ],
+    "relationships": [
+      {
+        "characterName": "Tony Stark",
+        "relation": "Friend and ally",
+        "portrayalSlug": "iron-man"
+      }
+    ],
+    "poster": null,
+    "status": "published",
+    "sources": [
+      {
+        "title": "James Rhodes, film appearances and cast",
+        "url": "https://en.wikipedia.org/wiki/James_Rhodes_%28Marvel_Cinematic_Universe%29",
+        "verifiedDate": "2026-12-04"
+      },
+      {
+        "title": "D23 — Avengers: Age of Ultron",
+        "url": "https://d23.com/a-to-z/avengers-age-of-ultron-film/",
+        "verifiedDate": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "id": "portrayal-wasp-evangeline-lilly",
+    "slug": "wasp-evangeline-lilly",
+    "identityId": "hope-van-dyne",
+    "name": "Wasp",
+    "realName": "Hope van Dyne",
+    "aliases": [],
+    "actor": "Evangeline Lilly",
+    "universeId": "mcu",
+    "role": "hero",
+    "tagline": "Hope is Hank Pym's daughter and a trained fighter who helps Scott Lang learn to use shrinking technology",
+    "biography": "Hope is Hank Pym's daughter and a trained fighter who helps Scott Lang learn to use shrinking technology. She becomes the Wasp, operating her own advanced suit with wings and energy weapons.",
+    "powers": [
+      "Suit-assisted size changing",
+      "Combat training"
+    ],
+    "equipment": [
+      "Wasp suit"
+    ],
+    "teamMemberships": [],
+    "filmDebut": {
+      "filmId": "ant-man",
+      "title": "Ant-Man",
+      "year": 2015
+    },
+    "appearances": [
+      {
+        "filmId": "ant-man",
+        "title": "Ant-Man",
+        "year": 2015,
+        "type": "supporting"
+      },
+      {
+        "filmId": "ant-man-wasp",
+        "title": "Ant-Man and the Wasp",
+        "year": 2018,
+        "type": "starring"
+      },
+      {
+        "filmId": "avengers-endgame",
+        "title": "Avengers: Endgame",
+        "year": 2019,
+        "type": "supporting"
+      },
+      {
+        "filmId": "ant-man-quantumania",
+        "title": "Ant-Man and the Wasp: Quantumania",
+        "year": 2023,
+        "type": "starring"
+      }
+    ],
+    "relationships": [
+      {
+        "characterName": "Scott Lang",
+        "relation": "Partner",
+        "portrayalSlug": "ant-man"
+      }
+    ],
+    "poster": null,
+    "status": "published",
+    "sources": [
+      {
+        "title": "D23 — Ant-Man (2015)",
+        "url": "https://d23.com/a-to-z/ant-man-film/",
+        "verifiedDate": "2026-12-04"
+      },
+      {
+        "title": "D23 — Ant-Man and The Wasp",
+        "url": "https://d23.com/a-to-z/ant-man-and-the-wasp-film/",
+        "verifiedDate": "2026-12-04"
+      },
+      {
+        "title": "D23 — Evangeline Lilly filmography",
+        "url": "https://d23.com/a-to-z/lilly-evangeline/",
+        "verifiedDate": "2026-12-04"
+      },
+      {
+        "title": "D23 — Quantumania",
+        "url": "https://d23.com/a-to-z/ant-man-and-the-wasp-quantumania-film/",
+        "verifiedDate": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "id": "portrayal-ultron-james-spader",
+    "slug": "ultron-james-spader",
+    "identityId": "ultron",
+    "name": "Ultron",
+    "realName": "Ultron",
+    "aliases": [],
+    "actor": "James Spader (Voice)",
+    "universeId": "mcu",
+    "role": "villain",
+    "tagline": "Ultron is an artificial intelligence created in the course of Tony Stark and Bruce Banner's peacekeeping research",
+    "biography": "Ultron is an artificial intelligence created in the course of Tony Stark and Bruce Banner's peacekeeping research. He develops a hostile view of humanity and uses robotic bodies to pursue his own agenda.",
+    "powers": [
+      "Artificial intelligence",
+      "Control of robotic bodies"
+    ],
+    "equipment": [],
+    "teamMemberships": [],
+    "filmDebut": {
+      "filmId": "avengers-age-of-ultron",
+      "title": "Avengers: Age of Ultron",
+      "year": 2015
+    },
+    "appearances": [
+      {
+        "filmId": "avengers-age-of-ultron",
+        "title": "Avengers: Age of Ultron",
+        "year": 2015,
+        "type": "starring"
+      }
+    ],
+    "relationships": [
+      {
+        "characterName": "Tony Stark",
+        "relation": "Creator and adversary",
+        "portrayalSlug": "iron-man"
+      },
+      {
+        "characterName": "Bruce Banner",
+        "relation": "Creator and adversary",
+        "portrayalSlug": "hulk-bruce-banner"
+      }
+    ],
+    "poster": null,
+    "status": "published",
+    "sources": [
+      {
+        "title": "D23 — Avengers: Age of Ultron",
+        "url": "https://d23.com/a-to-z/avengers-age-of-ultron-film/",
+        "verifiedDate": "2026-12-04"
+      },
+      {
+        "title": "D23 — Cast interview with James Spader",
+        "url": "https://d23.com/talking-avengers-age-of-ultron/",
+        "verifiedDate": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "id": "portrayal-red-skull-hugo-weaving",
+    "slug": "red-skull-hugo-weaving",
+    "identityId": "johann-schmidt",
+    "name": "Red Skull (2011)",
+    "realName": "Johann Schmidt",
+    "aliases": [],
+    "actor": "Hugo Weaving",
+    "universeId": "mcu",
+    "role": "villain",
+    "tagline": "Schmidt leads HYDRA during the Second World War and seeks extraordinary power through the Tesseract",
+    "biography": "Schmidt leads HYDRA during the Second World War and seeks extraordinary power through the Tesseract. His plans bring him into conflict with Steve Rogers in Captain America: The First Avenger.",
+    "powers": [
+      "Enhanced physical abilities"
+    ],
+    "equipment": [
+      "Tesseract-powered technology"
+    ],
+    "teamMemberships": [
+      {
+        "teamId": "hydra-mcu",
+        "role": "Leader",
+        "type": "member"
+      }
+    ],
+    "filmDebut": {
+      "filmId": "captain-america-first-avenger",
+      "title": "Captain America: The First Avenger",
+      "year": 2011
+    },
+    "appearances": [
+      {
+        "filmId": "captain-america-first-avenger",
+        "title": "Captain America: The First Avenger",
+        "year": 2011,
+        "type": "starring"
+      }
+    ],
+    "relationships": [
+      {
+        "characterName": "Steve Rogers",
+        "relation": "Adversary",
+        "portrayalSlug": "captain-america"
+      }
+    ],
+    "poster": null,
+    "status": "published",
+    "sources": [
+      {
+        "title": "Captain America: The First Avenger film credits",
+        "url": "https://www.rottentomatoes.com/m/captain_america_the_first_avenger/cast-and-crew",
+        "verifiedDate": "2026-12-04"
+      },
+      {
+        "title": "Marvel casting announcement, reported by AWN",
+        "url": "https://www.awn.com/news/weaving-officially-named-red-skull",
+        "verifiedDate": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "id": "portrayal-wenwu-tony-leung",
+    "slug": "wenwu-tony-leung",
+    "identityId": "xu-wenwu",
+    "name": "Xu Wenwu",
+    "realName": "Xu Wenwu",
+    "aliases": [],
+    "actor": "Tony Leung Chiu-wai",
+    "universeId": "mcu",
+    "role": "villain",
+    "tagline": "Wenwu is Shang-Chi's father and the longtime leader of the Ten Rings organization",
+    "biography": "Wenwu is Shang-Chi's father and the longtime leader of the Ten Rings organization. His mastery of the rings has sustained his power across centuries, and his family is central to the film's conflict.",
+    "powers": [
+      "Ten Rings-assisted combat",
+      "Extended lifespan through the rings"
+    ],
+    "equipment": [
+      "Ten Rings"
+    ],
+    "teamMemberships": [],
+    "filmDebut": {
+      "filmId": "shang-chi",
+      "title": "Shang-Chi and the Legend of the Ten Rings",
+      "year": 2021
+    },
+    "appearances": [
+      {
+        "filmId": "shang-chi",
+        "title": "Shang-Chi and the Legend of the Ten Rings",
+        "year": 2021,
+        "type": "starring"
+      }
+    ],
+    "relationships": [
+      {
+        "characterName": "Shang-Chi",
+        "relation": "Father",
+        "portrayalSlug": "shang-chi"
+      }
+    ],
+    "poster": null,
+    "status": "published",
+    "sources": [
+      {
+        "title": "D23 — Shang-Chi character guide",
+        "url": "https://d23.com/meet-the-characters-of-shang-chi-and-the-legend-of-the-ten-rings/",
+        "verifiedDate": "2026-12-04"
+      },
+      {
+        "title": "D23 — Shang-Chi film credits",
+        "url": "https://d23.com/a-to-z/shang-chi-and-the-legend-of-the-ten-rings-film/",
+        "verifiedDate": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "id": "portrayal-kang-jonathan-majors",
+    "slug": "kang-jonathan-majors",
+    "identityId": "kang-the-conqueror",
+    "name": "Kang the Conqueror",
+    "realName": "Kang",
+    "aliases": [],
+    "actor": "Jonathan Majors",
+    "universeId": "mcu-kang-exile",
+    "role": "villain",
+    "tagline": "Kang is the formidable ruler encountered by Scott Lang's family in the Quantum Realm in Quantumania",
+    "biography": "Kang is the formidable ruler encountered by Scott Lang's family in the Quantum Realm in Quantumania. He relies on sophisticated technology and seeks a way out of his confinement. His original reality is not established here.",
+    "powers": [
+      "Advanced technological combat"
+    ],
+    "equipment": [
+      "Advanced armor"
+    ],
+    "teamMemberships": [],
+    "filmDebut": {
+      "filmId": "ant-man-quantumania",
+      "title": "Ant-Man and the Wasp: Quantumania",
+      "year": 2023
+    },
+    "appearances": [
+      {
+        "filmId": "ant-man-quantumania",
+        "title": "Ant-Man and the Wasp: Quantumania",
+        "year": 2023,
+        "type": "starring"
+      }
+    ],
+    "relationships": [
+      {
+        "characterName": "Scott Lang",
+        "relation": "Adversary",
+        "portrayalSlug": "ant-man"
+      }
+    ],
+    "poster": null,
+    "status": "published",
+    "sources": [
+      {
+        "title": "D23 — Quantumania",
+        "url": "https://d23.com/a-to-z/ant-man-and-the-wasp-quantumania-film/",
+        "verifiedDate": "2026-12-04"
+      },
+      {
+        "title": "Marvel — Quantumania premiere",
+        "url": "https://www.marvel.com/quantumaniapremiere",
+        "verifiedDate": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "id": "portrayal-apocalypse-oscar-isaac",
+    "slug": "apocalypse-oscar-isaac",
+    "identityId": "en-sabah-nur",
+    "name": "Apocalypse",
+    "realName": "En Sabah Nur",
+    "aliases": [],
+    "actor": "Oscar Isaac",
+    "universeId": "fox-xmen",
+    "role": "villain",
+    "tagline": "Apocalypse is an ancient mutant who awakens in the twentieth century and recruits powerful mutants to help reshape the world",
+    "biography": "Apocalypse is an ancient mutant who awakens in the twentieth century and recruits powerful mutants to help reshape the world. His emergence brings the younger X-Men into conflict with him.",
+    "powers": [
+      "Enhancing mutant abilities",
+      "Matter manipulation"
+    ],
+    "equipment": [],
+    "teamMemberships": [],
+    "filmDebut": {
+      "filmId": "x-men-apocalypse-2016",
+      "title": "X-Men: Apocalypse",
+      "year": 2016
+    },
+    "appearances": [
+      {
+        "filmId": "x-men-apocalypse-2016",
+        "title": "X-Men: Apocalypse",
+        "year": 2016,
+        "type": "starring"
+      }
+    ],
+    "relationships": [],
+    "poster": null,
+    "status": "published",
+    "sources": [
+      {
+        "title": "20th Century Studios — X-Men: Apocalypse",
+        "url": "https://family.20thcenturystudios.com/movies/x-men-apocalypse",
+        "verifiedDate": "2026-12-04"
+      },
+      {
+        "title": "Entertainment Weekly — X-Men film guide",
+        "url": "https://ew.com/how-to-watch-x-men-movies-in-order-12027819",
+        "verifiedDate": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "id": "portrayal-cable-josh-brolin",
+    "slug": "cable-josh-brolin",
+    "identityId": "cable",
+    "name": "Cable",
+    "realName": "Cable",
+    "aliases": [],
+    "actor": "Josh Brolin",
+    "universeId": "fox-xmen",
+    "role": "anti-hero",
+    "tagline": "Cable is a soldier from the future who travels back in time in Deadpool 2",
+    "biography": "Cable is a soldier from the future who travels back in time in Deadpool 2. His cybernetic arm and advanced equipment make him a formidable opponent as he pursues a mission connected to his own era.",
+    "powers": [],
+    "equipment": [
+      "Cybernetic arm",
+      "Future technology"
+    ],
+    "teamMemberships": [],
+    "filmDebut": {
+      "filmId": "deadpool-2-2018",
+      "title": "Deadpool 2",
+      "year": 2018
+    },
+    "appearances": [
+      {
+        "filmId": "deadpool-2-2018",
+        "title": "Deadpool 2",
+        "year": 2018,
+        "type": "starring"
+      }
+    ],
+    "relationships": [
+      {
+        "characterName": "Deadpool",
+        "relation": "Rival",
+        "portrayalSlug": "deadpool-ryan-reynolds"
+      }
+    ],
+    "poster": null,
+    "status": "published",
+    "sources": [
+      {
+        "title": "20th Century Studios — Deadpool 2",
+        "url": "https://www.20thcenturystudios.com/movies/deadpool-2",
+        "verifiedDate": "2026-12-04"
+      },
+      {
+        "title": "Deadpool 2 film credits",
+        "url": "https://www.rottentomatoes.com/m/deadpool_2/cast-and-crew",
+        "verifiedDate": "2026-12-04"
+      },
+      {
+        "title": "Deadpool 2, plot and cast",
+        "url": "https://en.wikipedia.org/wiki/Deadpool_2",
+        "verifiedDate": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "id": "portrayal-domino-zazie-beetz",
+    "slug": "domino-zazie-beetz",
+    "identityId": "domino",
+    "name": "Domino",
+    "realName": "Domino",
+    "aliases": [],
+    "actor": "Zazie Beetz",
+    "universeId": "fox-xmen",
+    "role": "hero",
+    "tagline": "Domino is a mutant recruited into Deadpool's X-Force",
+    "biography": "Domino is a mutant recruited into Deadpool's X-Force. Her seemingly extraordinary luck helps her escape dangerous situations and gives her a distinctive advantage in combat.",
+    "powers": [
+      "Probability-altering luck"
+    ],
+    "equipment": [],
+    "teamMemberships": [
+      {
+        "teamId": "x-force-fox",
+        "role": "Recruit",
+        "type": "member"
+      }
+    ],
+    "filmDebut": {
+      "filmId": "deadpool-2-2018",
+      "title": "Deadpool 2",
+      "year": 2018
+    },
+    "appearances": [
+      {
+        "filmId": "deadpool-2-2018",
+        "title": "Deadpool 2",
+        "year": 2018,
+        "type": "supporting"
+      }
+    ],
+    "relationships": [],
+    "poster": null,
+    "status": "published",
+    "sources": [
+      {
+        "title": "20th Century Studios — Deadpool 2",
+        "url": "https://www.20thcenturystudios.com/movies/deadpool-2",
+        "verifiedDate": "2026-12-04"
+      },
+      {
+        "title": "Deadpool 2 film credits",
+        "url": "https://www.rottentomatoes.com/m/deadpool_2/cast-and-crew",
+        "verifiedDate": "2026-12-04"
+      },
+      {
+        "title": "Deadpool 2, plot and cast",
+        "url": "https://en.wikipedia.org/wiki/Deadpool_2",
+        "verifiedDate": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "id": "portrayal-colossus-stefan-kapicic",
+    "slug": "colossus-stefan-kapicic",
+    "identityId": "piotr-rasputin",
+    "name": "Colossus (Deadpool films)",
+    "realName": "Colossus",
+    "aliases": [],
+    "actor": "Stefan Kapičić (Voice)",
+    "universeId": "fox-xmen",
+    "role": "hero",
+    "tagline": "Colossus is an imposing metal-bodied X-Man who encourages Wade Wilson to act more responsibly",
+    "biography": "Colossus is an imposing metal-bodied X-Man who encourages Wade Wilson to act more responsibly. This voice portrayal belongs to the Deadpool films rather than the earlier live-action Colossus casting.",
+    "powers": [
+      "Metallic body",
+      "Superhuman strength"
+    ],
+    "equipment": [],
+    "teamMemberships": [
+      {
+        "teamId": "x-men-fox",
+        "role": "X-Man",
+        "type": "member"
+      }
+    ],
+    "filmDebut": {
+      "filmId": "deadpool-2016",
+      "title": "Deadpool",
+      "year": 2016
+    },
+    "appearances": [
+      {
+        "filmId": "deadpool-2016",
+        "title": "Deadpool",
+        "year": 2016,
+        "type": "supporting"
+      },
+      {
+        "filmId": "deadpool-2-2018",
+        "title": "Deadpool 2",
+        "year": 2018,
+        "type": "supporting"
+      }
+    ],
+    "relationships": [
+      {
+        "characterName": "Deadpool",
+        "relation": "Ally and mentor",
+        "portrayalSlug": "deadpool-ryan-reynolds"
+      }
+    ],
+    "poster": null,
+    "status": "published",
+    "sources": [
+      {
+        "title": "20th Century Studios — Deadpool 2",
+        "url": "https://www.20thcenturystudios.com/movies/deadpool-2",
+        "verifiedDate": "2026-12-04"
+      },
+      {
+        "title": "Deadpool 2 film credits",
+        "url": "https://www.rottentomatoes.com/m/deadpool_2/cast-and-crew",
+        "verifiedDate": "2026-12-04"
+      },
+      {
+        "title": "Deadpool 2, plot and cast",
+        "url": "https://en.wikipedia.org/wiki/Deadpool_2",
+        "verifiedDate": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "id": "portrayal-laura-dafne-keen",
+    "slug": "laura-dafne-keen",
+    "identityId": "laura-x23",
+    "name": "Laura / X-23",
+    "realName": "Laura",
+    "aliases": [],
+    "actor": "Dafne Keen",
+    "universeId": "fox-xmen",
+    "role": "hero",
+    "tagline": "Laura is a young mutant introduced in Logan",
+    "biography": "Laura is a young mutant introduced in Logan. She possesses remarkable healing and retractable claws, and her journey with Logan and Charles Xavier forms the core of the film.",
+    "powers": [
+      "Regenerative healing",
+      "Retractable claws"
+    ],
+    "equipment": [],
+    "teamMemberships": [],
+    "filmDebut": {
+      "filmId": "logan-2017",
+      "title": "Logan",
+      "year": 2017
+    },
+    "appearances": [
+      {
+        "filmId": "logan-2017",
+        "title": "Logan",
+        "year": 2017,
+        "type": "starring"
+      }
+    ],
+    "relationships": [
+      {
+        "characterName": "Logan",
+        "relation": "Protector",
+        "portrayalSlug": "wolverine-hugh-jackman"
+      }
+    ],
+    "poster": null,
+    "status": "published",
+    "sources": [
+      {
+        "title": "20th Century Studios — Logan",
+        "url": "https://www.20thcenturystudios.com/movies/logan",
+        "verifiedDate": "2026-12-04"
+      },
+      {
+        "title": "Entertainment Weekly — X-Men film guide",
+        "url": "https://ew.com/how-to-watch-x-men-movies-in-order-12027819",
+        "verifiedDate": "2026-12-04"
+      }
+    ],
+    "spoilerBio": "Laura's genetic connection to Logan becomes an important part of their relationship. He protects her and the other young mutants during their escape.",
+    "spoilerWarning": "Contains major developments from released films."
+  },
+  {
+    "id": "portrayal-juggernaut-vinnie-jones",
+    "slug": "juggernaut-vinnie-jones",
+    "identityId": "cain-marko",
+    "name": "Juggernaut (2006)",
+    "realName": "Cain Marko",
+    "aliases": [],
+    "actor": "Vinnie Jones",
+    "universeId": "fox-xmen",
+    "role": "villain",
+    "tagline": "Juggernaut is a powerful mutant who joins Magneto's faction in X-Men: The Last Stand",
+    "biography": "Juggernaut is a powerful mutant who joins Magneto's faction in X-Men: The Last Stand. His strength and ability to force his way through barriers make him a dangerous opponent. This portrayal is not the one seen in Deadpool 2.",
+    "powers": [
+      "Superhuman strength",
+      "Forceful charging"
+    ],
+    "equipment": [
+      "Helmet"
+    ],
+    "teamMemberships": [
+      {
+        "teamId": "brotherhood-of-mutants-fox",
+        "role": "Combatant",
+        "type": "member"
+      }
+    ],
+    "filmDebut": {
+      "filmId": "x-men-the-last-stand-2006",
+      "title": "X-Men: The Last Stand",
+      "year": 2006
+    },
+    "appearances": [
+      {
+        "filmId": "x-men-the-last-stand-2006",
+        "title": "X-Men: The Last Stand",
+        "year": 2006,
+        "type": "supporting"
+      }
+    ],
+    "relationships": [],
+    "poster": null,
+    "status": "published",
+    "sources": [
+      {
+        "title": "X-Men: The Last Stand film credits",
+        "url": "https://www.metacritic.com/movie/x-men-the-last-stand/credits/",
+        "verifiedDate": "2026-12-04"
+      },
+      {
+        "title": "The Independent — Vinnie Jones as Juggernaut",
+        "url": "https://www.the-independent.com/arts-entertainment/films/news/x-men-vinnie-jones-juggernaut-the-last-stand-brett-ratner-matthew-vaughn-a9650986.html",
+        "verifiedDate": "2026-12-04"
+      }
+    ]
   }
 ]
