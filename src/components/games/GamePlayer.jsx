@@ -32,14 +32,14 @@ export default function GamePlayer({mode,bank}){
  const [guess,setGuess]=useState("");
  const [setupError,setSetupError]=useState("");
  const [copyState,setCopyState]=useState("");
- const heading=useRef(null),next=useRef(null),input=useRef(null),resultCopy=useRef(null),lastCompleted=useRef(null);
+ const heading=useRef(null),next=useRef(null),input=useRef(null),resultCopy=useRef(null),lastCompleted=useRef(null),hasStarted=useRef(false);
  const required=mode==="quiz"?DIFFICULTIES[difficulty].count:10;
  const available=eligible(bank,year,mode==="quiz"?difficulty:null).length;
  const start=()=>{
   try{
     const id=globalThis.crypto?.randomUUID?.()??Date.now().toString(36)+"-"+Math.random().toString(36).slice(2);
     dispatch({type:"start",round:makeRound({mode,bank,year,difficulty,recent:mode==="quiz"?stats.recentQuiz:stats.recentGuess,id})});
-    setSetupError("");setGuess("");setCopyState("");
+    hasStarted.current=true;setSetupError("");setGuess("");setCopyState("");
   }catch{setSetupError("Not enough questions or characters for that year. Choose a later year.");}
  };
  useEffect(()=>{
@@ -49,7 +49,7 @@ export default function GamePlayer({mode,bank}){
  },[round,complete]);
  useEffect(()=>{
   if(round?.status==="revealed")next.current?.focus();
-  else if(round)heading.current?.focus();
+  else if(round||hasStarted.current)heading.current?.focus();
  },[round?.id,round?.index,round?.status]);
  const action=(type,more={})=>dispatch({type,roundId:round.id,index:round.index,...more});
  const quit=()=>{if(!round||round.status==="done"||window.confirm("Leave this round? Only completed rounds earn XP.")){dispatch({type:"reset"});setGuess("");setCopyState("");}};
@@ -59,7 +59,7 @@ export default function GamePlayer({mode,bank}){
  const statsNote=!storageAvailable?<p role="status" className="text-xs text-amber-200">Storage unavailable. Scores work in this session only.</p>:null;
  if(!round)return <section className={panel}>
   <p className={eyebrow}>Mission briefing</p>
-  <h2 className="font-display text-4xl mt-1">{gameTitle(mode)}</h2>
+  <h2 ref={heading} tabIndex={-1} className="font-display text-4xl mt-1 outline-none">{gameTitle(mode)}</h2>
   <p className="mt-2 text-sm text-muted leading-relaxed">{mode==="quiz"?"Choose your challenge. Four choices, one answer. Earn 100 XP per correct answer and 25 extra XP from your third consecutive correct answer onward.":"Identify ten distinct film characters. Five progressive clues and three wrong attempts per character. Earlier solves earn more XP."}</p>
   <div className="mt-5 rounded-xl border border-amber-400/25 bg-amber-950/20 p-3 text-sm text-amber-100"><strong>Spoiler notice.</strong> Questions and clues may reveal details from released movies. Choose the latest release year you are comfortable with. Year filtering does not check your watched list.</div>
   {mode==="quiz"&&<fieldset className="mt-5"><legend className="font-bold text-sm mb-3">Difficulty</legend><div className="grid gap-2 sm:grid-cols-3">
@@ -85,7 +85,7 @@ export default function GamePlayer({mode,bank}){
    <p role="status" className="mt-2 text-xs text-muted">{copyState==="copied"?"Results copied — no answers included.":copyState==="fallback"?"Select and copy the spoiler-free text below.":""}</p>
    {copyState==="fallback"&&<textarea ref={resultCopy} aria-label="Shareable results" readOnly value={resultsText(round)} rows={4} className="mt-2 w-full rounded-lg border border-white/20 bg-black p-3 text-sm"/>}
    {statsNote}
-   <details className="mt-6 border-t border-white/10 pt-4"><summary className="cursor-pointer text-sm font-bold">Review answers (contains spoilers)</summary><div className="mt-3 space-y-3">{round.items.map((item,i)=>{const answer=round.review[i];return <article key={item.id} className="rounded-xl border border-white/10 bg-black/30 p-3"><p className={answer.correct?"text-green-300 text-xs font-bold":"text-amber-200 text-xs font-bold"}>{i+1}. {answer.correct?"Correct":"Not solved"} · +{answer.points} XP</p><p className="mt-1 text-sm font-bold">{mode==="quiz"?item.question:item.displayName+" · "+item.actor}</p>{mode==="quiz"&&<p className="mt-1 text-sm text-muted">Your answer: {item.options.find(o=>o.id===answer.optionId)?.label} · Correct: {item.options.find(o=>o.id===item.correctOptionId)?.label}</p>}<p className="mt-1 text-sm text-muted">{item.explanation}</p><p className="mt-2 text-xs text-muted">{item.sourceNotes}</p></article>})}</div></details>
+   <details className="mt-6 border-t border-white/10 pt-4"><summary className="cursor-pointer text-sm font-bold">Review answers (contains spoilers)</summary><div className="mt-3 space-y-3">{round.items.map((item,i)=>{const answer=round.review[i];return <article key={item.id} className="rounded-xl border border-white/10 bg-black/30 p-3"><p className={answer.correct?"text-green-300 text-xs font-bold":"text-amber-200 text-xs font-bold"}>{i+1}. {answer.correct?"Correct":"Not solved"} · +{answer.points} XP</p><p className="mt-1 text-sm font-bold">{mode==="quiz"?item.question:item.displayName+" · "+item.actor}</p>{mode==="quiz"&&<p className="mt-1 text-sm text-muted">Your answer: {item.options.find(o=>o.id===answer.optionId)?.label} · Correct: {item.options.find(o=>o.id===item.correctOptionId)?.label}</p>}<p className="mt-1 text-sm text-muted">{item.explanation}</p><p className="mt-2 text-xs text-muted">{item.sourceNotes}</p><a href={item.profile} target="_blank" rel="noopener noreferrer" className="inline-block mt-2 underline text-xs text-green-300">View referenced character profile</a></article>})}</div></details>
   </section>
  }
  const item=round.items[round.index],revealed=round.status==="revealed",latest=round.review.at(-1);
@@ -112,7 +112,7 @@ export default function GamePlayer({mode,bank}){
    {mode==="guess"&&<p className="font-display text-3xl mt-2">{item.displayName} · {item.actor}</p>}
    <p className="text-sm mt-2 leading-relaxed">{item.explanation}</p></div>
    <p className="mt-2 text-xs text-muted">{item.sourceNotes}</p>
-   {mode==="guess"&&<a href={item.profile} target="_blank" rel="noopener noreferrer" className="inline-block mt-2 underline text-sm text-green-300">View character profile</a>}
+   <a href={item.profile} target="_blank" rel="noopener noreferrer" className="inline-block mt-2 underline text-sm text-green-300">View referenced character profile</a>
    <button ref={next} type="button" onClick={()=>{setGuess("");action("next");}} className={primary+" w-full mt-4"}>{round.index===round.items.length-1?"See results":mode==="quiz"?"Next question":"Next character"}</button>
   </div>}
  </section>

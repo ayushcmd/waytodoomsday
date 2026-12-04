@@ -17,7 +17,7 @@ test("starter banks have valid unique IDs, source references, scope and answers"
   for(const item of bank){
    const p=canonical.get(item.portrayalId);assert.ok(p&&p.status==="published",item.id);
    assert.equal(item.universe,p.universeId);
-   assert.ok(item.filmIds.length&&item.sourceNotes);
+   assert.ok(item.filmIds.length&&item.sourceNotes);assert.equal(item.profile,"/character/"+p.slug);
    for(const id of item.filmIds){assert.ok(p.appearances.some(a=>a.filmId===id),item.id);assert.ok(filmMap.has(id));}
    assert.equal(item.spoilerYear,Math.max(...item.filmIds.map(id=>filmMap.get(id).releaseYear)));
   }
@@ -49,4 +49,18 @@ test("completed rounds persist once; malformed storage and share text",()=>{
  let s=start("quiz");while(s.status!=="done"){s=act(s,"answer",{optionId:s.items[s.index].correctOptionId});s=act(s,"next");}
  assert.equal(s.score,1200);const stats=recordRound(defaultStats(),s);assert.equal(stats.totalXP,1200);assert.equal(stats.roundsPlayed,1);assert.deepEqual(recordRound(stats,s),stats);assert.equal(stats.quizBest.recruit,1200);assert.ok(!resultsText(s).includes(s.items[0].question));
  assert.equal(recordRound(defaultStats(),start("guess")).roundsPlayed,0);
+});
+
+test("replay prioritizes older entries when every item has been seen",()=>{
+ const recent=characters.map(x=>x.id);
+ const round=sampleRound(characters,10,recent,rng);
+ assert.ok(round.every(x=>recent.slice(-10).includes(x.id)));
+ assert.deepEqual([1,2,3,4,5].map(guessPoints),[500,400,300,200,100]);
+});
+test("a full guessing round awards XP once and has a spoiler-free share",()=>{
+ let s=start("guess");
+ while(s.status!=="done"){s=act(s,"guess",{value:s.items[s.index].acceptedAnswers[0]});s=act(s,"next");}
+ assert.equal(s.score,5000);assert.equal(s.correct,10);
+ const stats=recordRound(defaultStats(),s);assert.equal(stats.guessBest,5000);assert.equal(stats.totalXP,5000);assert.equal(stats.roundsPlayed,1);assert.deepEqual(recordRound(stats,s),stats);
+ assert.ok(!resultsText(s).includes(s.items[0].actor));
 });

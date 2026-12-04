@@ -29,7 +29,8 @@
     ],
     "universe": "mcu",
     "spoilerYear": 2008,
-    "sourceNotes": "Iron Man (2008); film and cast reference; encyclopedia iron-man"
+    "sourceNotes": "Iron Man (2008); film and cast reference; encyclopedia iron-man",
+    "profile": "/character/iron-man"
   },
   {
     "id": "recruit-02",
@@ -61,7 +62,8 @@
     ],
     "universe": "mcu",
     "spoilerYear": 2011,
-    "sourceNotes": "Captain America: The First Avenger (2011); film and cast reference; encyclopedia captain-america"
+    "sourceNotes": "Captain America: The First Avenger (2011); film and cast reference; encyclopedia captain-america",
+    "profile": "/character/captain-america"
   },
   {
     "id": "recruit-03",
@@ -93,7 +95,8 @@
     ],
     "universe": "mcu",
     "spoilerYear": 2011,
-    "sourceNotes": "Thor (2011); film and cast reference; encyclopedia thor"
+    "sourceNotes": "Thor (2011); film and cast reference; encyclopedia thor",
+    "profile": "/character/thor"
   },
   {
     "id": "recruit-04",
@@ -125,7 +128,8 @@
     ],
     "universe": "mcu",
     "spoilerYear": 2014,
-    "sourceNotes": "Guardians of the Galaxy (2014); film and cast reference; encyclopedia star-lord"
+    "sourceNotes": "Guardians of the Galaxy (2014); film and cast reference; encyclopedia star-lord",
+    "profile": "/character/star-lord"
   },
   {
     "id": "recruit-05",
@@ -157,7 +161,8 @@
     ],
     "universe": "mcu",
     "spoilerYear": 2014,
-    "sourceNotes": "Guardians of the Galaxy (2014); film and cast reference; encyclopedia rocket-raccoon"
+    "sourceNotes": "Guardians of the Galaxy (2014); film and cast reference; encyclopedia rocket-raccoon",
+    "profile": "/character/rocket-raccoon"
   },
   {
     "id": "recruit-06",
@@ -189,7 +194,8 @@
     ],
     "universe": "mcu",
     "spoilerYear": 2014,
-    "sourceNotes": "Guardians of the Galaxy (2014); film and cast reference; encyclopedia groot"
+    "sourceNotes": "Guardians of the Galaxy (2014); film and cast reference; encyclopedia groot",
+    "profile": "/character/groot"
   },
   {
     "id": "recruit-07",
@@ -221,7 +227,8 @@
     ],
     "universe": "mcu",
     "spoilerYear": 2010,
-    "sourceNotes": "Iron Man 2 (2010); film and cast reference; encyclopedia black-widow"
+    "sourceNotes": "Iron Man 2 (2010); film and cast reference; encyclopedia black-widow",
+    "profile": "/character/black-widow"
   },
   {
     "id": "recruit-08",
@@ -253,7 +260,8 @@
     ],
     "universe": "mcu",
     "spoilerYear": 2018,
-    "sourceNotes": "Black Panther (2018); film and cast reference; encyclopedia black-panther"
+    "sourceNotes": "Black Panther (2018); film and cast reference; encyclopedia black-panther",
+    "profile": "/character/black-panther"
   },
   {
     "id": "recruit-09",
@@ -285,7 +293,8 @@
     ],
     "universe": "mcu",
     "spoilerYear": 2015,
-    "sourceNotes": "Ant-Man (2015); film and cast reference; encyclopedia ant-man"
+    "sourceNotes": "Ant-Man (2015); film and cast reference; encyclopedia ant-man",
+    "profile": "/character/ant-man"
   },
   {
     "id": "recruit-10",
@@ -317,7 +326,8 @@
     ],
     "universe": "mcu",
     "spoilerYear": 2016,
-    "sourceNotes": "Doctor Strange (2016); film and cast reference; encyclopedia doctor-strange"
+    "sourceNotes": "Doctor Strange (2016); film and cast reference; encyclopedia doctor-strange",
+    "profile": "/character/doctor-strange"
   },
   {
     "id": "recruit-11",
@@ -349,7 +359,8 @@
     ],
     "universe": "raimi-spiderman",
     "spoilerYear": 2002,
-    "sourceNotes": "Spider-Man (2002); film and cast reference; encyclopedia spider-man-tobey-maguire"
+    "sourceNotes": "Spider-Man (2002); film and cast reference; encyclopedia spider-man-tobey-maguire",
+    "profile": "/character/spider-man-tobey-maguire"
   },
   {
     "id": "recruit-12",
@@ -381,7 +392,8 @@
     ],
     "universe": "webb-spiderman",
     "spoilerYear": 2012,
-    "sourceNotes": "The Amazing Spider-Man (2012); film and cast reference; encyclopedia spider-man-andrew-garfield"
+    "sourceNotes": "The Amazing Spider-Man (2012); film and cast reference; encyclopedia spider-man-andrew-garfield",
+    "profile": "/character/spider-man-andrew-garfield"
   },
   {
     "id": "recruit-13",
@@ -413,7 +425,8 @@
     ],
     "universe": "sony-spiderverse",
     "spoilerYear": 2018,
-    "sourceNotes": "Spider-Man: Into the Spider-Verse (2018); film and cast reference; encyclopedia miles-morales-spider-verse"
+    "sourceNotes": "Spider-Man: Into the Spider-Verse (2018); film and cast reference; encyclopedia miles-morales-spider-verse",
+    "profile": "/character/miles-morales-spider-verse"
   },
   {
     "id": "recruit-14",
@@ -445,7 +458,8 @@
     ],
     "universe": "fox-xmen",
     "spoilerYear": 2000,
-    "sourceNotes": "X-Men (2000); film and cast reference; encyclopedia wolverine-hugh-jackman"
+    "sourceNotes": "X-Men (2000); film and cast reference; encyclopedia wolverine-hugh-jackman",
+    "profile": "/character/wolverine-hugh-jackman"
   },
   {
     "id": "recruit-15",
@@ -477,7 +491,8 @@
     ],
     "universe": "fox-xmen",
     "spoilerYear": 2000,
-    "sourceNotes": "X-Men (2000); film and cast reference; encyclopedia magneto-ian-mckellen"
+    "sourceNotes": "X-Men (2000); film and cast reference; encyclopedia magneto-ian-mckellen",
+    "profile": "/character/magneto-ian-mckellen"
   },
   {
     "id": "recruit-16",
@@ -509,7 +524,8 @@
     ],
     "universe": "fox-xmen",
     "spoilerYear": 2000,
-    "sourceNotes": "X-Men (2000); film and cast reference; encyclopedia storm-halle-berry"
+    "sourceNotes": "X-Men (2000); film and cast reference; encyclopedia storm-halle-berry",
+    "profile": "/character/storm-halle-berry"
   },
   {
     "id": "recruit-17",
@@ -541,7 +557,8 @@
     ],
     "universe": "story-fantastic-four",
     "spoilerYear": 2005,
-    "sourceNotes": "Fantastic Four (2005); film and cast reference; encyclopedia reed-richards-ioan-gruffudd"
+    "sourceNotes": "Fantastic Four (2005); film and cast reference; encyclopedia reed-richards-ioan-gruffudd",
+    "profile": "/character/reed-richards-ioan-gruffudd"
   },
   {
     "id": "recruit-18",
@@ -573,7 +590,8 @@
     ],
     "universe": "story-fantastic-four",
     "spoilerYear": 2005,
-    "sourceNotes": "Fantastic Four (2005); film and cast reference; encyclopedia human-torch-chris-evans"
+    "sourceNotes": "Fantastic Four (2005); film and cast reference; encyclopedia human-torch-chris-evans",
+    "profile": "/character/human-torch-chris-evans"
   },
   {
     "id": "recruit-19",
@@ -605,7 +623,8 @@
     ],
     "universe": "sony-ssu",
     "spoilerYear": 2018,
-    "sourceNotes": "Venom (2018); film and cast reference; encyclopedia venom-tom-hardy"
+    "sourceNotes": "Venom (2018); film and cast reference; encyclopedia venom-tom-hardy",
+    "profile": "/character/venom-tom-hardy"
   },
   {
     "id": "recruit-20",
@@ -637,7 +656,8 @@
     ],
     "universe": "trill-blade",
     "spoilerYear": 1998,
-    "sourceNotes": "Blade (1998); film and cast reference; encyclopedia blade-wesley-snipes"
+    "sourceNotes": "Blade (1998); film and cast reference; encyclopedia blade-wesley-snipes",
+    "profile": "/character/blade-wesley-snipes"
   },
   {
     "id": "recruit-21",
@@ -669,7 +689,8 @@
     ],
     "universe": "sony-ghost-rider",
     "spoilerYear": 2007,
-    "sourceNotes": "Ghost Rider (2007); film and cast reference; encyclopedia ghost-rider-nicolas-cage"
+    "sourceNotes": "Ghost Rider (2007); film and cast reference; encyclopedia ghost-rider-nicolas-cage",
+    "profile": "/character/ghost-rider-nicolas-cage"
   },
   {
     "id": "recruit-22",
@@ -701,7 +722,8 @@
     ],
     "universe": "fox-daredevil",
     "spoilerYear": 2003,
-    "sourceNotes": "Daredevil (2003); film and cast reference; encyclopedia daredevil-ben-affleck"
+    "sourceNotes": "Daredevil (2003); film and cast reference; encyclopedia daredevil-ben-affleck",
+    "profile": "/character/daredevil-ben-affleck"
   },
   {
     "id": "recruit-23",
@@ -733,7 +755,8 @@
     ],
     "universe": "punisher-2004",
     "spoilerYear": 2004,
-    "sourceNotes": "The Punisher (2004); film and cast reference; encyclopedia punisher-thomas-jane"
+    "sourceNotes": "The Punisher (2004); film and cast reference; encyclopedia punisher-thomas-jane",
+    "profile": "/character/punisher-thomas-jane"
   },
   {
     "id": "recruit-24",
@@ -765,7 +788,8 @@
     ],
     "universe": "mcu",
     "spoilerYear": 2021,
-    "sourceNotes": "Shang-Chi and the Legend of the Ten Rings (2021); film and cast reference; encyclopedia shang-chi"
+    "sourceNotes": "Shang-Chi and the Legend of the Ten Rings (2021); film and cast reference; encyclopedia shang-chi",
+    "profile": "/character/shang-chi"
   },
   {
     "id": "avenger-01",
@@ -797,7 +821,8 @@
     ],
     "universe": "mcu",
     "spoilerYear": 2017,
-    "sourceNotes": "Spider-Man: Homecoming (2017); film and cast reference; encyclopedia vulture-michael-keaton"
+    "sourceNotes": "Spider-Man: Homecoming (2017); film and cast reference; encyclopedia vulture-michael-keaton",
+    "profile": "/character/vulture-michael-keaton"
   },
   {
     "id": "avenger-02",
@@ -829,7 +854,8 @@
     ],
     "universe": "mcu",
     "spoilerYear": 2019,
-    "sourceNotes": "Spider-Man: Far From Home (2019); film and cast reference; encyclopedia mysterio-jake-gyllenhaal"
+    "sourceNotes": "Spider-Man: Far From Home (2019); film and cast reference; encyclopedia mysterio-jake-gyllenhaal",
+    "profile": "/character/mysterio-jake-gyllenhaal"
   },
   {
     "id": "avenger-03",
@@ -861,7 +887,8 @@
     ],
     "universe": "mcu",
     "spoilerYear": 2015,
-    "sourceNotes": "Avengers: Age of Ultron (2015); film and cast reference; encyclopedia vision"
+    "sourceNotes": "Avengers: Age of Ultron (2015); film and cast reference; encyclopedia vision",
+    "profile": "/character/vision"
   },
   {
     "id": "avenger-04",
@@ -893,7 +920,8 @@
     ],
     "universe": "mcu",
     "spoilerYear": 2017,
-    "sourceNotes": "Thor: Ragnarok (2017); film and cast reference; encyclopedia hela"
+    "sourceNotes": "Thor: Ragnarok (2017); film and cast reference; encyclopedia hela",
+    "profile": "/character/hela"
   },
   {
     "id": "avenger-05",
@@ -925,7 +953,8 @@
     ],
     "universe": "mcu",
     "spoilerYear": 2018,
-    "sourceNotes": "Black Panther (2018); film and cast reference; encyclopedia killmonger"
+    "sourceNotes": "Black Panther (2018); film and cast reference; encyclopedia killmonger",
+    "profile": "/character/killmonger"
   },
   {
     "id": "avenger-06",
@@ -957,7 +986,8 @@
     ],
     "universe": "mcu",
     "spoilerYear": 2014,
-    "sourceNotes": "Guardians of the Galaxy (2014); film and cast reference; encyclopedia yondu-udonta"
+    "sourceNotes": "Guardians of the Galaxy (2014); film and cast reference; encyclopedia yondu-udonta",
+    "profile": "/character/yondu-udonta"
   },
   {
     "id": "avenger-07",
@@ -989,7 +1019,8 @@
     ],
     "universe": "mcu",
     "spoilerYear": 2017,
-    "sourceNotes": "Guardians of the Galaxy Vol. 2 (2017); film and cast reference; encyclopedia mantis"
+    "sourceNotes": "Guardians of the Galaxy Vol. 2 (2017); film and cast reference; encyclopedia mantis",
+    "profile": "/character/mantis"
   },
   {
     "id": "avenger-08",
@@ -1021,7 +1052,8 @@
     ],
     "universe": "mcu",
     "spoilerYear": 2018,
-    "sourceNotes": "Ant-Man and the Wasp (2018); film and cast reference; encyclopedia ghost-hannah-john-kamen"
+    "sourceNotes": "Ant-Man and the Wasp (2018); film and cast reference; encyclopedia ghost-hannah-john-kamen",
+    "profile": "/character/ghost-hannah-john-kamen"
   },
   {
     "id": "avenger-09",
@@ -1053,7 +1085,8 @@
     ],
     "universe": "mcu",
     "spoilerYear": 2021,
-    "sourceNotes": "Black Widow (2021); film and cast reference; encyclopedia red-guardian-david-harbour"
+    "sourceNotes": "Black Widow (2021); film and cast reference; encyclopedia red-guardian-david-harbour",
+    "profile": "/character/red-guardian-david-harbour"
   },
   {
     "id": "avenger-10",
@@ -1085,7 +1118,8 @@
     ],
     "universe": "mcu",
     "spoilerYear": 2022,
-    "sourceNotes": "Black Panther: Wakanda Forever (2022); film and cast reference; encyclopedia namor"
+    "sourceNotes": "Black Panther: Wakanda Forever (2022); film and cast reference; encyclopedia namor",
+    "profile": "/character/namor"
   },
   {
     "id": "avenger-11",
@@ -1117,7 +1151,8 @@
     ],
     "universe": "raimi-spiderman",
     "spoilerYear": 2002,
-    "sourceNotes": "Spider-Man (2002); film and cast reference; encyclopedia green-goblin-willem-dafoe"
+    "sourceNotes": "Spider-Man (2002); film and cast reference; encyclopedia green-goblin-willem-dafoe",
+    "profile": "/character/green-goblin-willem-dafoe"
   },
   {
     "id": "avenger-12",
@@ -1149,7 +1184,8 @@
     ],
     "universe": "raimi-spiderman",
     "spoilerYear": 2004,
-    "sourceNotes": "Spider-Man 2 (2004); film and cast reference; encyclopedia doctor-octopus-alfred-molina"
+    "sourceNotes": "Spider-Man 2 (2004); film and cast reference; encyclopedia doctor-octopus-alfred-molina",
+    "profile": "/character/doctor-octopus-alfred-molina"
   },
   {
     "id": "avenger-13",
@@ -1181,7 +1217,8 @@
     ],
     "universe": "webb-spiderman",
     "spoilerYear": 2014,
-    "sourceNotes": "The Amazing Spider-Man 2 (2014); film and cast reference; encyclopedia electro-jamie-foxx"
+    "sourceNotes": "The Amazing Spider-Man 2 (2014); film and cast reference; encyclopedia electro-jamie-foxx",
+    "profile": "/character/electro-jamie-foxx"
   },
   {
     "id": "avenger-14",
@@ -1213,7 +1250,8 @@
     ],
     "universe": "webb-spiderman",
     "spoilerYear": 2012,
-    "sourceNotes": "The Amazing Spider-Man (2012); film and cast reference; encyclopedia lizard-rhys-ifans"
+    "sourceNotes": "The Amazing Spider-Man (2012); film and cast reference; encyclopedia lizard-rhys-ifans",
+    "profile": "/character/lizard-rhys-ifans"
   },
   {
     "id": "avenger-15",
@@ -1245,7 +1283,8 @@
     ],
     "universe": "sony-spiderverse",
     "spoilerYear": 2018,
-    "sourceNotes": "Spider-Man: Into the Spider-Verse (2018); film and cast reference; encyclopedia spider-gwen-hailee-steinfeld"
+    "sourceNotes": "Spider-Man: Into the Spider-Verse (2018); film and cast reference; encyclopedia spider-gwen-hailee-steinfeld",
+    "profile": "/character/spider-gwen-hailee-steinfeld"
   },
   {
     "id": "avenger-16",
@@ -1277,7 +1316,8 @@
     ],
     "universe": "sony-spiderverse",
     "spoilerYear": 2023,
-    "sourceNotes": "Spider-Man: Across the Spider-Verse (2023); film and cast reference; encyclopedia spider-man-india-karan-soni"
+    "sourceNotes": "Spider-Man: Across the Spider-Verse (2023); film and cast reference; encyclopedia spider-man-india-karan-soni",
+    "profile": "/character/spider-man-india-karan-soni"
   },
   {
     "id": "avenger-17",
@@ -1309,7 +1349,8 @@
     ],
     "universe": "fox-xmen",
     "spoilerYear": 2003,
-    "sourceNotes": "X2: X-Men United (2003); film and cast reference; encyclopedia nightcrawler-alan-cumming"
+    "sourceNotes": "X2: X-Men United (2003); film and cast reference; encyclopedia nightcrawler-alan-cumming",
+    "profile": "/character/nightcrawler-alan-cumming"
   },
   {
     "id": "avenger-18",
@@ -1341,7 +1382,8 @@
     ],
     "universe": "fox-xmen",
     "spoilerYear": 2014,
-    "sourceNotes": "X-Men: Days of Future Past (2014); film and cast reference; encyclopedia quicksilver-evan-peters"
+    "sourceNotes": "X-Men: Days of Future Past (2014); film and cast reference; encyclopedia quicksilver-evan-peters",
+    "profile": "/character/quicksilver-evan-peters"
   },
   {
     "id": "avenger-19",
@@ -1373,7 +1415,8 @@
     ],
     "universe": "fox-xmen",
     "spoilerYear": 2000,
-    "sourceNotes": "X-Men (2000); film and cast reference; encyclopedia mystique-rebecca-romijn"
+    "sourceNotes": "X-Men (2000); film and cast reference; encyclopedia mystique-rebecca-romijn",
+    "profile": "/character/mystique-rebecca-romijn"
   },
   {
     "id": "avenger-20",
@@ -1405,7 +1448,8 @@
     ],
     "universe": "story-fantastic-four",
     "spoilerYear": 2005,
-    "sourceNotes": "Fantastic Four (2005); film and cast reference; encyclopedia doctor-doom-julian-mcmahon"
+    "sourceNotes": "Fantastic Four (2005); film and cast reference; encyclopedia doctor-doom-julian-mcmahon",
+    "profile": "/character/doctor-doom-julian-mcmahon"
   },
   {
     "id": "avenger-21",
@@ -1437,7 +1481,8 @@
     ],
     "universe": "mcu-828",
     "spoilerYear": 2025,
-    "sourceNotes": "The Fantastic Four: First Steps (2025); film and cast reference; encyclopedia reed-richards-pedro-pascal"
+    "sourceNotes": "The Fantastic Four: First Steps (2025); film and cast reference; encyclopedia reed-richards-pedro-pascal",
+    "profile": "/character/reed-richards-pedro-pascal"
   },
   {
     "id": "avenger-22",
@@ -1469,7 +1514,8 @@
     ],
     "universe": "trill-blade",
     "spoilerYear": 1998,
-    "sourceNotes": "Blade (1998); film and cast reference; encyclopedia deacon-frost-stephen-dorff"
+    "sourceNotes": "Blade (1998); film and cast reference; encyclopedia deacon-frost-stephen-dorff",
+    "profile": "/character/deacon-frost-stephen-dorff"
   },
   {
     "id": "avenger-23",
@@ -1501,7 +1547,8 @@
     ],
     "universe": "fox-daredevil",
     "spoilerYear": 2003,
-    "sourceNotes": "Daredevil (2003); film and cast reference; encyclopedia elektra-jennifer-garner"
+    "sourceNotes": "Daredevil (2003); film and cast reference; encyclopedia elektra-jennifer-garner",
+    "profile": "/character/elektra-jennifer-garner"
   },
   {
     "id": "avenger-24",
@@ -1533,7 +1580,8 @@
     ],
     "universe": "sony-ssu",
     "spoilerYear": 2021,
-    "sourceNotes": "Venom: Let There Be Carnage (2021); film and cast reference; encyclopedia carnage-woody-harrelson"
+    "sourceNotes": "Venom: Let There Be Carnage (2021); film and cast reference; encyclopedia carnage-woody-harrelson",
+    "profile": "/character/carnage-woody-harrelson"
   },
   {
     "id": "legend-01",
@@ -1565,7 +1613,8 @@
     ],
     "universe": "mcu",
     "spoilerYear": 2021,
-    "sourceNotes": "Eternals (2021); film and cast reference; encyclopedia sersi-gemma-chan"
+    "sourceNotes": "Eternals (2021); film and cast reference; encyclopedia sersi-gemma-chan",
+    "profile": "/character/sersi-gemma-chan"
   },
   {
     "id": "legend-02",
@@ -1597,7 +1646,8 @@
     ],
     "universe": "mcu",
     "spoilerYear": 2021,
-    "sourceNotes": "Eternals (2021); film and cast reference; encyclopedia makkari-lauren-ridloff"
+    "sourceNotes": "Eternals (2021); film and cast reference; encyclopedia makkari-lauren-ridloff",
+    "profile": "/character/makkari-lauren-ridloff"
   },
   {
     "id": "legend-03",
@@ -1629,7 +1679,8 @@
     ],
     "universe": "mcu",
     "spoilerYear": 2021,
-    "sourceNotes": "Eternals (2021); film and cast reference; encyclopedia phastos-brian-tyree-henry"
+    "sourceNotes": "Eternals (2021); film and cast reference; encyclopedia phastos-brian-tyree-henry",
+    "profile": "/character/phastos-brian-tyree-henry"
   },
   {
     "id": "legend-04",
@@ -1661,7 +1712,8 @@
     ],
     "universe": "mcu",
     "spoilerYear": 2021,
-    "sourceNotes": "Eternals (2021); film and cast reference; encyclopedia druig-barry-keoghan"
+    "sourceNotes": "Eternals (2021); film and cast reference; encyclopedia druig-barry-keoghan",
+    "profile": "/character/druig-barry-keoghan"
   },
   {
     "id": "legend-05",
@@ -1693,7 +1745,8 @@
     ],
     "universe": "mcu",
     "spoilerYear": 2015,
-    "sourceNotes": "Avengers: Age of Ultron (2015); film and cast reference; encyclopedia ultron-james-spader"
+    "sourceNotes": "Avengers: Age of Ultron (2015); film and cast reference; encyclopedia ultron-james-spader",
+    "profile": "/character/ultron-james-spader"
   },
   {
     "id": "legend-06",
@@ -1725,7 +1778,8 @@
     ],
     "universe": "mcu",
     "spoilerYear": 2011,
-    "sourceNotes": "Captain America: The First Avenger (2011); film and cast reference; encyclopedia red-skull-hugo-weaving"
+    "sourceNotes": "Captain America: The First Avenger (2011); film and cast reference; encyclopedia red-skull-hugo-weaving",
+    "profile": "/character/red-skull-hugo-weaving"
   },
   {
     "id": "legend-07",
@@ -1757,7 +1811,8 @@
     ],
     "universe": "mcu",
     "spoilerYear": 2021,
-    "sourceNotes": "Shang-Chi and the Legend of the Ten Rings (2021); film and cast reference; encyclopedia wenwu-tony-leung"
+    "sourceNotes": "Shang-Chi and the Legend of the Ten Rings (2021); film and cast reference; encyclopedia wenwu-tony-leung",
+    "profile": "/character/wenwu-tony-leung"
   },
   {
     "id": "legend-08",
@@ -1789,7 +1844,8 @@
     ],
     "universe": "mcu",
     "spoilerYear": 2025,
-    "sourceNotes": "Thunderbolts* (2025); film and cast reference; encyclopedia us-agent-wyatt-russell"
+    "sourceNotes": "Thunderbolts* (2025); film and cast reference; encyclopedia us-agent-wyatt-russell",
+    "profile": "/character/us-agent-wyatt-russell"
   },
   {
     "id": "legend-09",
@@ -1821,7 +1877,8 @@
     ],
     "universe": "mcu",
     "spoilerYear": 2010,
-    "sourceNotes": "Iron Man 2 (2010); film and cast reference; encyclopedia war-machine-don-cheadle"
+    "sourceNotes": "Iron Man 2 (2010); film and cast reference; encyclopedia war-machine-don-cheadle",
+    "profile": "/character/war-machine-don-cheadle"
   },
   {
     "id": "legend-10",
@@ -1853,7 +1910,8 @@
     ],
     "universe": "mcu",
     "spoilerYear": 2018,
-    "sourceNotes": "Ant-Man and the Wasp (2018); film and cast reference; encyclopedia wasp-evangeline-lilly"
+    "sourceNotes": "Ant-Man and the Wasp (2018); film and cast reference; encyclopedia wasp-evangeline-lilly",
+    "profile": "/character/wasp-evangeline-lilly"
   },
   {
     "id": "legend-11",
@@ -1885,7 +1943,8 @@
     ],
     "universe": "sony-spiderverse",
     "spoilerYear": 2023,
-    "sourceNotes": "Spider-Man: Across the Spider-Verse (2023); film and cast reference; encyclopedia spider-punk-daniel-kaluuya"
+    "sourceNotes": "Spider-Man: Across the Spider-Verse (2023); film and cast reference; encyclopedia spider-punk-daniel-kaluuya",
+    "profile": "/character/spider-punk-daniel-kaluuya"
   },
   {
     "id": "legend-12",
@@ -1917,7 +1976,8 @@
     ],
     "universe": "sony-spiderverse",
     "spoilerYear": 2018,
-    "sourceNotes": "Spider-Man: Into the Spider-Verse (2018); film and cast reference; encyclopedia spider-man-noir-nicolas-cage"
+    "sourceNotes": "Spider-Man: Into the Spider-Verse (2018); film and cast reference; encyclopedia spider-man-noir-nicolas-cage",
+    "profile": "/character/spider-man-noir-nicolas-cage"
   },
   {
     "id": "legend-13",
@@ -1949,7 +2009,8 @@
     ],
     "universe": "sony-spiderverse",
     "spoilerYear": 2023,
-    "sourceNotes": "Spider-Man: Across the Spider-Verse (2023); film and cast reference; encyclopedia spot-jason-schwartzman"
+    "sourceNotes": "Spider-Man: Across the Spider-Verse (2023); film and cast reference; encyclopedia spot-jason-schwartzman",
+    "profile": "/character/spot-jason-schwartzman"
   },
   {
     "id": "legend-14",
@@ -1981,7 +2042,8 @@
     ],
     "universe": "fox-xmen",
     "spoilerYear": 2006,
-    "sourceNotes": "X-Men: The Last Stand (2006); film and cast reference; encyclopedia beast-kelsey-grammer"
+    "sourceNotes": "X-Men: The Last Stand (2006); film and cast reference; encyclopedia beast-kelsey-grammer",
+    "profile": "/character/beast-kelsey-grammer"
   },
   {
     "id": "legend-15",
@@ -2013,7 +2075,8 @@
     ],
     "universe": "fox-xmen",
     "spoilerYear": 2016,
-    "sourceNotes": "X-Men: Apocalypse (2016); film and cast reference; encyclopedia apocalypse-oscar-isaac"
+    "sourceNotes": "X-Men: Apocalypse (2016); film and cast reference; encyclopedia apocalypse-oscar-isaac",
+    "profile": "/character/apocalypse-oscar-isaac"
   },
   {
     "id": "legend-16",
@@ -2045,7 +2108,8 @@
     ],
     "universe": "fox-xmen",
     "spoilerYear": 2018,
-    "sourceNotes": "Deadpool 2 (2018); film and cast reference; encyclopedia domino-zazie-beetz"
+    "sourceNotes": "Deadpool 2 (2018); film and cast reference; encyclopedia domino-zazie-beetz",
+    "profile": "/character/domino-zazie-beetz"
   },
   {
     "id": "legend-17",
@@ -2077,7 +2141,8 @@
     ],
     "universe": "fox-xmen",
     "spoilerYear": 2018,
-    "sourceNotes": "Deadpool 2 (2018); film and cast reference; encyclopedia cable-josh-brolin"
+    "sourceNotes": "Deadpool 2 (2018); film and cast reference; encyclopedia cable-josh-brolin",
+    "profile": "/character/cable-josh-brolin"
   },
   {
     "id": "legend-18",
@@ -2109,7 +2174,8 @@
     ],
     "universe": "fox-fantastic-four-2015",
     "spoilerYear": 2015,
-    "sourceNotes": "Fantastic Four (2015); film and cast reference; encyclopedia johnny-storm-michael-b-jordan"
+    "sourceNotes": "Fantastic Four (2015); film and cast reference; encyclopedia johnny-storm-michael-b-jordan",
+    "profile": "/character/johnny-storm-michael-b-jordan"
   },
   {
     "id": "legend-19",
@@ -2141,7 +2207,8 @@
     ],
     "universe": "mcu-828",
     "spoilerYear": 2025,
-    "sourceNotes": "The Fantastic Four: First Steps (2025); film and cast reference; encyclopedia silver-surfer-shalla-bal"
+    "sourceNotes": "The Fantastic Four: First Steps (2025); film and cast reference; encyclopedia silver-surfer-shalla-bal",
+    "profile": "/character/silver-surfer-shalla-bal"
   },
   {
     "id": "legend-20",
@@ -2173,7 +2240,8 @@
     ],
     "universe": "trill-blade",
     "spoilerYear": 2002,
-    "sourceNotes": "Blade II (2002); film and cast reference; encyclopedia nomak-luke-goss"
+    "sourceNotes": "Blade II (2002); film and cast reference; encyclopedia nomak-luke-goss",
+    "profile": "/character/nomak-luke-goss"
   },
   {
     "id": "legend-21",
@@ -2205,7 +2273,8 @@
     ],
     "universe": "trill-blade",
     "spoilerYear": 2004,
-    "sourceNotes": "Blade: Trinity (2004); film and cast reference; encyclopedia hannibal-king-ryan-reynolds"
+    "sourceNotes": "Blade: Trinity (2004); film and cast reference; encyclopedia hannibal-king-ryan-reynolds",
+    "profile": "/character/hannibal-king-ryan-reynolds"
   },
   {
     "id": "legend-22",
@@ -2237,7 +2306,8 @@
     ],
     "universe": "fox-daredevil",
     "spoilerYear": 2005,
-    "sourceNotes": "Elektra (2005); film and cast reference; encyclopedia stick-terence-stamp"
+    "sourceNotes": "Elektra (2005); film and cast reference; encyclopedia stick-terence-stamp",
+    "profile": "/character/stick-terence-stamp"
   },
   {
     "id": "legend-23",
@@ -2269,7 +2339,8 @@
     ],
     "universe": "punisher-war-zone-2008",
     "spoilerYear": 2008,
-    "sourceNotes": "Punisher: War Zone (2008); film and cast reference; encyclopedia punisher-ray-stevenson"
+    "sourceNotes": "Punisher: War Zone (2008); film and cast reference; encyclopedia punisher-ray-stevenson",
+    "profile": "/character/punisher-ray-stevenson"
   },
   {
     "id": "legend-24",
@@ -2301,6 +2372,7 @@
     ],
     "universe": "sony-ssu",
     "spoilerYear": 2022,
-    "sourceNotes": "Morbius (2022); film and cast reference; encyclopedia morbius-jared-leto"
+    "sourceNotes": "Morbius (2022); film and cast reference; encyclopedia morbius-jared-leto",
+    "profile": "/character/morbius-jared-leto"
   }
 ]

@@ -19,8 +19,12 @@ export const eligible = (bank, year, difficulty) => bank.filter(item => item.spo
 export function sampleRound(bank, count, recent = [], rng = Math.random) {
   const unique = [...new Map(bank.map(item => [item.id, item])).values()];
   if (unique.length < count) throw new RangeError("Not enough eligible entries");
-  const previous = new Set(recent);
-  return [...shuffled(unique.filter(x => !previous.has(x.id)),rng),...shuffled(unique.filter(x => previous.has(x.id)),rng)].slice(0,count);
+  // Recent IDs are newest-first. Prefer unseen entries, then the oldest
+  // previously seen ones, and randomize the selected round's order.
+  const previous = new Map(recent.map((id,index)=>[id,index]));
+  const unseen = shuffled(unique.filter(x=>!previous.has(x.id)),rng);
+  const oldest = unique.filter(x=>previous.has(x.id)).sort((a,b)=>previous.get(b.id)-previous.get(a.id));
+  return shuffled([...unseen,...oldest].slice(0,count),rng);
 }
 export function makeRound({mode,bank,year,difficulty="recruit",recent=[],id,rng=Math.random}) {
   if (!["quiz","guess"].includes(mode) || (mode === "quiz" && !DIFFICULTIES[difficulty])) throw new Error("Invalid mode");
