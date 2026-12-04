@@ -165,7 +165,8 @@
   {
     "actorName": "Oscar Isaac",
     "portrayalSlugs": [
-      "spider-man-2099-oscar-isaac"
+      "spider-man-2099-oscar-isaac",
+      "apocalypse-oscar-isaac"
     ],
     "tmdb": {
       "personId": 25072,
@@ -276,7 +277,8 @@
     "actorName": "Ryan Reynolds",
     "portrayalSlugs": [
       "deadpool-ryan-reynolds",
-      "weapon-xi-wade-wilson"
+      "weapon-xi-wade-wilson",
+      "hannibal-king-ryan-reynolds"
     ],
     "tmdb": {
       "personId": 10859,
@@ -892,7 +894,8 @@
     "actorName": "Josh Brolin",
     "portrayalSlugs": [
       "thanos",
-      "thanos-2014-variant"
+      "thanos-2014-variant",
+      "cable-josh-brolin"
     ],
     "tmdb": {
       "personId": 16851,
@@ -1415,7 +1418,8 @@
   {
     "actorName": "Nicolas Cage",
     "portrayalSlugs": [
-      "ghost-rider-nicolas-cage"
+      "ghost-rider-nicolas-cage",
+      "spider-man-noir-nicolas-cage"
     ],
     "tmdb": {
       "personId": 2963,
@@ -2110,6 +2114,366 @@
         "title": "Venom: Let There Be Carnage",
         "year": 2021,
         "character": "Cletus Kasady",
+        "mediaType": "movie"
+      }
+    }
+  },
+  {
+    "actorName": "Kris Kristofferson",
+    "portrayalSlugs": [
+      "whistler-kris-kristofferson"
+    ],
+    "tmdb": {
+      "personId": null,
+      "profilePath": null,
+      "verifiedAt": null,
+      "creditId": null,
+      "matchCredit": {
+        "title": "Blade",
+        "year": 1998,
+        "character": "Whistler",
+        "mediaType": "movie"
+      }
+    }
+  },
+  {
+    "actorName": "Stephen Dorff",
+    "portrayalSlugs": [
+      "deacon-frost-stephen-dorff"
+    ],
+    "tmdb": {
+      "personId": null,
+      "profilePath": null,
+      "verifiedAt": null,
+      "creditId": null,
+      "matchCredit": {
+        "title": "Blade",
+        "year": 1998,
+        "character": "Deacon Frost",
+        "mediaType": "movie"
+      }
+    }
+  },
+  {
+    "actorName": "Luke Goss",
+    "portrayalSlugs": [
+      "nomak-luke-goss"
+    ],
+    "tmdb": {
+      "personId": null,
+      "profilePath": null,
+      "verifiedAt": null,
+      "creditId": null,
+      "matchCredit": {
+        "title": "Blade II",
+        "year": 2002,
+        "character": "Nomak",
+        "mediaType": "movie"
+      }
+    }
+  },
+  {
+    "actorName": "Daniel Kaluuya",
+    "portrayalSlugs": [
+      "spider-punk-daniel-kaluuya"
+    ],
+    "tmdb": {
+      "personId": null,
+      "profilePath": null,
+      "verifiedAt": null,
+      "creditId": null,
+      "matchCredit": {
+        "title": "Spider-Man: Across the Spider-Verse",
+        "year": 2023,
+        "character": "Hobie Brown",
+        "mediaType": "movie"
+      }
+    }
+  },
+  {
+    "actorName": "Karan Soni",
+    "portrayalSlugs": [
+      "spider-man-india-karan-soni"
+    ],
+    "tmdb": {
+      "personId": null,
+      "profilePath": null,
+      "verifiedAt": null,
+      "creditId": null,
+      "matchCredit": {
+        "title": "Spider-Man: Across the Spider-Verse",
+        "year": 2023,
+        "character": "Pavitr Prabhakar",
+        "mediaType": "movie"
+      }
+    }
+  },
+  {
+    "actorName": "Jake Johnson",
+    "portrayalSlugs": [
+      "spider-man-peter-b-parker"
+    ],
+    "tmdb": {
+      "personId": null,
+      "profilePath": null,
+      "verifiedAt": null,
+      "creditId": null,
+      "matchCredit": {
+        "title": "Spider-Man: Into the Spider-Verse",
+        "year": 2018,
+        "character": "Peter B. Parker",
+        "mediaType": "movie"
+      }
+    }
+  },
+  {
+    "actorName": "Jason Schwartzman",
+    "portrayalSlugs": [
+      "spot-jason-schwartzman"
+    ],
+    "tmdb": {
+      "personId": null,
+      "profilePath": null,
+      "verifiedAt": null,
+      "creditId": null,
+      "matchCredit": {
+        "title": "Spider-Man: Across the Spider-Verse",
+        "year": 2023,
+        "character": "Spot",
+        "mediaType": "movie"
+      }
+    }
+  },
+  {
+    "actorName": "Jared Leto",
+    "portrayalSlugs": [
+      "morbius-jared-leto"
+    ],
+    "tmdb": {
+      "personId": null,
+      "profilePath": null,
+      "verifiedAt": null,
+      "creditId": null,
+      "matchCredit": {
+        "title": "Morbius",
+        "year": 2022,
+        "character": "Michael Morbius",
+        "mediaType": "movie"
+      }
+    }
+  },
+  {
+    "actorName": "Aaron Taylor-Johnson",
+    "portrayalSlugs": [
+      "kraven-aaron-taylor-johnson"
+    ],
+    "tmdb": {
+      "personId": null,
+      "profilePath": null,
+      "verifiedAt": null,
+      "creditId": null,
+      "matchCredit": {
+        "title": "Kraven the Hunter",
+        "year": 2024,
+        "character": "Kraven",
+        "mediaType": "movie"
+      }
+    }
+  },
+  {
+    "actorName": "Dakota Johnson",
+    "portrayalSlugs": [
+      "madame-web-dakota-johnson"
+    ],
+    "tmdb": {
+      "personId": null,
+      "profilePath": null,
+      "verifiedAt": null,
+      "creditId": null,
+      "matchCredit": {
+        "title": "Madame Web",
+        "year": 2024,
+        "character": "Cassandra Webb",
+        "mediaType": "movie"
+      }
+    }
+  },
+  {
+    "actorName": "Don Cheadle",
+    "portrayalSlugs": [
+      "war-machine-don-cheadle"
+    ],
+    "tmdb": {
+      "personId": null,
+      "profilePath": null,
+      "verifiedAt": null,
+      "creditId": null,
+      "matchCredit": {
+        "title": "Iron Man 2",
+        "year": 2010,
+        "character": "James Rhodes",
+        "mediaType": "movie"
+      }
+    }
+  },
+  {
+    "actorName": "Evangeline Lilly",
+    "portrayalSlugs": [
+      "wasp-evangeline-lilly"
+    ],
+    "tmdb": {
+      "personId": null,
+      "profilePath": null,
+      "verifiedAt": null,
+      "creditId": null,
+      "matchCredit": {
+        "title": "Ant-Man",
+        "year": 2015,
+        "character": "Hope",
+        "mediaType": "movie"
+      }
+    }
+  },
+  {
+    "actorName": "James Spader",
+    "portrayalSlugs": [
+      "ultron-james-spader"
+    ],
+    "tmdb": {
+      "personId": null,
+      "profilePath": null,
+      "verifiedAt": null,
+      "creditId": null,
+      "matchCredit": {
+        "title": "Avengers: Age of Ultron",
+        "year": 2015,
+        "character": "Ultron",
+        "mediaType": "movie"
+      }
+    }
+  },
+  {
+    "actorName": "Hugo Weaving",
+    "portrayalSlugs": [
+      "red-skull-hugo-weaving"
+    ],
+    "tmdb": {
+      "personId": null,
+      "profilePath": null,
+      "verifiedAt": null,
+      "creditId": null,
+      "matchCredit": {
+        "title": "Captain America: The First Avenger",
+        "year": 2011,
+        "character": "Red Skull",
+        "mediaType": "movie"
+      }
+    }
+  },
+  {
+    "actorName": "Tony Leung Chiu-wai",
+    "portrayalSlugs": [
+      "wenwu-tony-leung"
+    ],
+    "tmdb": {
+      "personId": null,
+      "profilePath": null,
+      "verifiedAt": null,
+      "creditId": null,
+      "matchCredit": {
+        "title": "Shang-Chi and the Legend of the Ten Rings",
+        "year": 2021,
+        "character": "Wenwu",
+        "mediaType": "movie"
+      }
+    }
+  },
+  {
+    "actorName": "Jonathan Majors",
+    "portrayalSlugs": [
+      "kang-jonathan-majors"
+    ],
+    "tmdb": {
+      "personId": null,
+      "profilePath": null,
+      "verifiedAt": null,
+      "creditId": null,
+      "matchCredit": {
+        "title": "Ant-Man and the Wasp: Quantumania",
+        "year": 2023,
+        "character": "Kang",
+        "mediaType": "movie"
+      }
+    }
+  },
+  {
+    "actorName": "Zazie Beetz",
+    "portrayalSlugs": [
+      "domino-zazie-beetz"
+    ],
+    "tmdb": {
+      "personId": null,
+      "profilePath": null,
+      "verifiedAt": null,
+      "creditId": null,
+      "matchCredit": {
+        "title": "Deadpool 2",
+        "year": 2018,
+        "character": "Domino",
+        "mediaType": "movie"
+      }
+    }
+  },
+  {
+    "actorName": "Stefan Kapičić",
+    "portrayalSlugs": [
+      "colossus-stefan-kapicic"
+    ],
+    "tmdb": {
+      "personId": null,
+      "profilePath": null,
+      "verifiedAt": null,
+      "creditId": null,
+      "matchCredit": {
+        "title": "Deadpool 2",
+        "year": 2018,
+        "character": "Colossus",
+        "mediaType": "movie"
+      }
+    }
+  },
+  {
+    "actorName": "Dafne Keen",
+    "portrayalSlugs": [
+      "laura-dafne-keen"
+    ],
+    "tmdb": {
+      "personId": null,
+      "profilePath": null,
+      "verifiedAt": null,
+      "creditId": null,
+      "matchCredit": {
+        "title": "Logan",
+        "year": 2017,
+        "character": "Laura",
+        "mediaType": "movie"
+      }
+    }
+  },
+  {
+    "actorName": "Vinnie Jones",
+    "portrayalSlugs": [
+      "juggernaut-vinnie-jones"
+    ],
+    "tmdb": {
+      "personId": null,
+      "profilePath": null,
+      "verifiedAt": null,
+      "creditId": null,
+      "matchCredit": {
+        "title": "X-Men: The Last Stand",
+        "year": 2006,
+        "character": "Juggernaut",
         "mediaType": "movie"
       }
     }

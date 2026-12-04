@@ -604,5 +604,137 @@
     "name": "Cletus Kasady",
     "heroName": "Carnage",
     "description": "Cinematic character identity for Cletus Kasady; specific film incarnations are recorded separately."
+  },
+  {
+    "id": "abraham-whistler",
+    "name": "Abraham Whistler",
+    "heroName": "Whistler",
+    "description": "Shared film-character identity for Abraham Whistler; actor and continuity details belong to individual portrayals."
+  },
+  {
+    "id": "deacon-frost",
+    "name": "Deacon Frost",
+    "heroName": "Deacon Frost",
+    "description": "Shared film-character identity for Deacon Frost; actor and continuity details belong to individual portrayals."
+  },
+  {
+    "id": "jared-nomak",
+    "name": "Jared Nomak",
+    "heroName": "Nomak",
+    "description": "Shared film-character identity for Jared Nomak; actor and continuity details belong to individual portrayals."
+  },
+  {
+    "id": "hannibal-king",
+    "name": "Hannibal King",
+    "heroName": "Hannibal King",
+    "description": "Shared film-character identity for Hannibal King; actor and continuity details belong to individual portrayals."
+  },
+  {
+    "id": "hobie-brown",
+    "name": "Hobie Brown",
+    "heroName": "Spider-Punk",
+    "description": "Shared film-character identity for Hobie Brown; actor and continuity details belong to individual portrayals."
+  },
+  {
+    "id": "pavitr-prabhakar",
+    "name": "Pavitr Prabhakar",
+    "heroName": "Spider-Man India",
+    "description": "Shared film-character identity for Pavitr Prabhakar; actor and continuity details belong to individual portrayals."
+  },
+  {
+    "id": "jonathan-ohnn",
+    "name": "Jonathan Ohnn",
+    "heroName": "The Spot",
+    "description": "Shared film-character identity for Jonathan Ohnn; actor and continuity details belong to individual portrayals."
+  },
+  {
+    "id": "michael-morbius",
+    "name": "Michael Morbius",
+    "heroName": "Morbius",
+    "description": "Shared film-character identity for Michael Morbius; actor and continuity details belong to individual portrayals."
+  },
+  {
+    "id": "sergei-kravinoff",
+    "name": "Sergei Kravinoff",
+    "heroName": "Kraven the Hunter",
+    "description": "Shared film-character identity for Sergei Kravinoff; actor and continuity details belong to individual portrayals."
+  },
+  {
+    "id": "cassandra-webb",
+    "name": "Cassandra Webb",
+    "heroName": "Madame Web",
+    "description": "Shared film-character identity for Cassandra Webb; actor and continuity details belong to individual portrayals."
+  },
+  {
+    "id": "james-rhodes",
+    "name": "James Rhodes",
+    "heroName": "War Machine",
+    "description": "Shared film-character identity for James Rhodes; actor and continuity details belong to individual portrayals."
+  },
+  {
+    "id": "hope-van-dyne",
+    "name": "Hope van Dyne",
+    "heroName": "Wasp",
+    "description": "Shared film-character identity for Hope van Dyne; actor and continuity details belong to individual portrayals."
+  },
+  {
+    "id": "ultron",
+    "name": "Ultron",
+    "heroName": "Ultron",
+    "description": "Shared film-character identity for Ultron; actor and continuity details belong to individual portrayals."
+  },
+  {
+    "id": "johann-schmidt",
+    "name": "Johann Schmidt",
+    "heroName": "Red Skull (2011)",
+    "description": "Shared film-character identity for Johann Schmidt; actor and continuity details belong to individual portrayals."
+  },
+  {
+    "id": "xu-wenwu",
+    "name": "Xu Wenwu",
+    "heroName": "Xu Wenwu",
+    "description": "Shared film-character identity for Xu Wenwu; actor and continuity details belong to individual portrayals."
+  },
+  {
+    "id": "kang-the-conqueror",
+    "name": "Kang",
+    "heroName": "Kang the Conqueror",
+    "description": "Shared film-character identity for Kang; actor and continuity details belong to individual portrayals."
+  },
+  {
+    "id": "en-sabah-nur",
+    "name": "En Sabah Nur",
+    "heroName": "Apocalypse",
+    "description": "Shared film-character identity for En Sabah Nur; actor and continuity details belong to individual portrayals."
+  },
+  {
+    "id": "cable",
+    "name": "Cable",
+    "heroName": "Cable",
+    "description": "Shared film-character identity for Cable; actor and continuity details belong to individual portrayals."
+  },
+  {
+    "id": "domino",
+    "name": "Domino",
+    "heroName": "Domino",
+    "description": "Shared film-character identity for Domino; actor and continuity details belong to individual portrayals."
+  },
+  {
+    "id": "piotr-rasputin",
+    "name": "Colossus",
+    "heroName": "Colossus (Deadpool films)",
+    "description": "Shared film-character identity for Colossus; actor and continuity details belong to individual portrayals."
+  },
+  {
+    "id": "laura-x23",
+    "name": "Laura",
+    "heroName": "Laura / X-23",
+    "description": "Shared film-character identity for Laura; actor and continuity details belong to individual portrayals."
+  },
+  {
+    "id": "cain-marko",
+    "name": "Cain Marko",
+    "heroName": "Juggernaut (2006)",
+    "description": "Shared film-character identity for Cain Marko; actor and continuity details belong to individual portrayals."
   }
 ]
