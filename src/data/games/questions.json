@@ -1,0 +1,2306 @@
+[
+  {
+    "id": "recruit-01",
+    "difficulty": "recruit",
+    "question": "Which character builds the first Iron Man suit?",
+    "options": [
+      {
+        "id": "option-0",
+        "label": "Tony Stark"
+      },
+      {
+        "id": "option-1",
+        "label": "Bruce Banner"
+      },
+      {
+        "id": "option-2",
+        "label": "Steve Rogers"
+      },
+      {
+        "id": "option-3",
+        "label": "Hank Pym"
+      }
+    ],
+    "correctOptionId": "option-0",
+    "explanation": "Tony builds a powered suit to escape captivity.",
+    "portrayalId": "portrayal-iron-man-mcu",
+    "filmIds": [
+      "iron-man"
+    ],
+    "universe": "mcu",
+    "spoilerYear": 2008,
+    "sourceNotes": "Iron Man (2008); film and cast reference; encyclopedia iron-man"
+  },
+  {
+    "id": "recruit-02",
+    "difficulty": "recruit",
+    "question": "Who volunteers for the super-soldier experiment?",
+    "options": [
+      {
+        "id": "option-0",
+        "label": "Steve Rogers"
+      },
+      {
+        "id": "option-1",
+        "label": "Bucky Barnes"
+      },
+      {
+        "id": "option-2",
+        "label": "Sam Wilson"
+      },
+      {
+        "id": "option-3",
+        "label": "Clint Barton"
+      }
+    ],
+    "correctOptionId": "option-0",
+    "explanation": "Steve Rogers becomes Captain America through the experiment.",
+    "portrayalId": "portrayal-captain-america-mcu",
+    "filmIds": [
+      "captain-america-first-avenger"
+    ],
+    "universe": "mcu",
+    "spoilerYear": 2011,
+    "sourceNotes": "Captain America: The First Avenger (2011); film and cast reference; encyclopedia captain-america"
+  },
+  {
+    "id": "recruit-03",
+    "difficulty": "recruit",
+    "question": "What is Thor's hammer called in Thor (2011)?",
+    "options": [
+      {
+        "id": "option-0",
+        "label": "Mjolnir"
+      },
+      {
+        "id": "option-1",
+        "label": "Stormbreaker"
+      },
+      {
+        "id": "option-2",
+        "label": "Gungnir"
+      },
+      {
+        "id": "option-3",
+        "label": "The Tesseract"
+      }
+    ],
+    "correctOptionId": "option-0",
+    "explanation": "Mjolnir is the enchanted hammer Thor must prove worthy to wield.",
+    "portrayalId": "portrayal-thor-mcu",
+    "filmIds": [
+      "thor"
+    ],
+    "universe": "mcu",
+    "spoilerYear": 2011,
+    "sourceNotes": "Thor (2011); film and cast reference; encyclopedia thor"
+  },
+  {
+    "id": "recruit-04",
+    "difficulty": "recruit",
+    "question": "What is Star-Lord's real name?",
+    "options": [
+      {
+        "id": "option-0",
+        "label": "Peter Quill"
+      },
+      {
+        "id": "option-1",
+        "label": "Peter Parker"
+      },
+      {
+        "id": "option-2",
+        "label": "Scott Lang"
+      },
+      {
+        "id": "option-3",
+        "label": "Matt Murdock"
+      }
+    ],
+    "correctOptionId": "option-0",
+    "explanation": "Peter Quill uses the nickname Star-Lord.",
+    "portrayalId": "portrayal-star-lord-mcu",
+    "filmIds": [
+      "guardians-vol-1"
+    ],
+    "universe": "mcu",
+    "spoilerYear": 2014,
+    "sourceNotes": "Guardians of the Galaxy (2014); film and cast reference; encyclopedia star-lord"
+  },
+  {
+    "id": "recruit-05",
+    "difficulty": "recruit",
+    "question": "Which Guardian resembles a raccoon?",
+    "options": [
+      {
+        "id": "option-0",
+        "label": "Rocket"
+      },
+      {
+        "id": "option-1",
+        "label": "Groot"
+      },
+      {
+        "id": "option-2",
+        "label": "Drax"
+      },
+      {
+        "id": "option-3",
+        "label": "Yondu"
+      }
+    ],
+    "correctOptionId": "option-0",
+    "explanation": "Rocket is the genetically altered, raccoon-like member of the group.",
+    "portrayalId": "portrayal-rocket-raccoon",
+    "filmIds": [
+      "guardians-vol-1"
+    ],
+    "universe": "mcu",
+    "spoilerYear": 2014,
+    "sourceNotes": "Guardians of the Galaxy (2014); film and cast reference; encyclopedia rocket-raccoon"
+  },
+  {
+    "id": "recruit-06",
+    "difficulty": "recruit",
+    "question": "Which Guardian has a tree-like body?",
+    "options": [
+      {
+        "id": "option-0",
+        "label": "Groot"
+      },
+      {
+        "id": "option-1",
+        "label": "Rocket"
+      },
+      {
+        "id": "option-2",
+        "label": "Gamora"
+      },
+      {
+        "id": "option-3",
+        "label": "Nebula"
+      }
+    ],
+    "correctOptionId": "option-0",
+    "explanation": "Groot is the group's plant-like companion.",
+    "portrayalId": "portrayal-groot",
+    "filmIds": [
+      "guardians-vol-1"
+    ],
+    "universe": "mcu",
+    "spoilerYear": 2014,
+    "sourceNotes": "Guardians of the Galaxy (2014); film and cast reference; encyclopedia groot"
+  },
+  {
+    "id": "recruit-07",
+    "difficulty": "recruit",
+    "question": "Who plays Natasha Romanoff in Iron Man 2?",
+    "options": [
+      {
+        "id": "option-0",
+        "label": "Scarlett Johansson"
+      },
+      {
+        "id": "option-1",
+        "label": "Elizabeth Olsen"
+      },
+      {
+        "id": "option-2",
+        "label": "Natalie Portman"
+      },
+      {
+        "id": "option-3",
+        "label": "Brie Larson"
+      }
+    ],
+    "correctOptionId": "option-0",
+    "explanation": "Scarlett Johansson portrays Natasha Romanoff.",
+    "portrayalId": "portrayal-black-widow-mcu",
+    "filmIds": [
+      "iron-man-2"
+    ],
+    "universe": "mcu",
+    "spoilerYear": 2010,
+    "sourceNotes": "Iron Man 2 (2010); film and cast reference; encyclopedia black-widow"
+  },
+  {
+    "id": "recruit-08",
+    "difficulty": "recruit",
+    "question": "Which nation is T'Challa associated with?",
+    "options": [
+      {
+        "id": "option-0",
+        "label": "Wakanda"
+      },
+      {
+        "id": "option-1",
+        "label": "Talokan"
+      },
+      {
+        "id": "option-2",
+        "label": "Asgard"
+      },
+      {
+        "id": "option-3",
+        "label": "Sokovia"
+      }
+    ],
+    "correctOptionId": "option-0",
+    "explanation": "T'Challa is the king and protector of Wakanda.",
+    "portrayalId": "portrayal-black-panther-mcu",
+    "filmIds": [
+      "black-panther"
+    ],
+    "universe": "mcu",
+    "spoilerYear": 2018,
+    "sourceNotes": "Black Panther (2018); film and cast reference; encyclopedia black-panther"
+  },
+  {
+    "id": "recruit-09",
+    "difficulty": "recruit",
+    "question": "Which hero uses a suit to shrink?",
+    "options": [
+      {
+        "id": "option-0",
+        "label": "Ant-Man"
+      },
+      {
+        "id": "option-1",
+        "label": "Hawkeye"
+      },
+      {
+        "id": "option-2",
+        "label": "Doctor Strange"
+      },
+      {
+        "id": "option-3",
+        "label": "Falcon"
+      }
+    ],
+    "correctOptionId": "option-0",
+    "explanation": "Scott Lang uses Pym technology to change size.",
+    "portrayalId": "portrayal-ant-man-mcu",
+    "filmIds": [
+      "ant-man"
+    ],
+    "universe": "mcu",
+    "spoilerYear": 2015,
+    "sourceNotes": "Ant-Man (2015); film and cast reference; encyclopedia ant-man"
+  },
+  {
+    "id": "recruit-10",
+    "difficulty": "recruit",
+    "question": "What was Stephen Strange's profession before studying magic?",
+    "options": [
+      {
+        "id": "option-0",
+        "label": "Neurosurgeon"
+      },
+      {
+        "id": "option-1",
+        "label": "Pilot"
+      },
+      {
+        "id": "option-2",
+        "label": "Lawyer"
+      },
+      {
+        "id": "option-3",
+        "label": "Journalist"
+      }
+    ],
+    "correctOptionId": "option-0",
+    "explanation": "Strange was a celebrated neurosurgeon before his accident.",
+    "portrayalId": "portrayal-doctor-strange-mcu",
+    "filmIds": [
+      "doctor-strange"
+    ],
+    "universe": "mcu",
+    "spoilerYear": 2016,
+    "sourceNotes": "Doctor Strange (2016); film and cast reference; encyclopedia doctor-strange"
+  },
+  {
+    "id": "recruit-11",
+    "difficulty": "recruit",
+    "question": "Who plays Peter Parker in Sam Raimi's Spider-Man (2002)?",
+    "options": [
+      {
+        "id": "option-0",
+        "label": "Tobey Maguire"
+      },
+      {
+        "id": "option-1",
+        "label": "Andrew Garfield"
+      },
+      {
+        "id": "option-2",
+        "label": "Tom Holland"
+      },
+      {
+        "id": "option-3",
+        "label": "Jake Johnson"
+      }
+    ],
+    "correctOptionId": "option-0",
+    "explanation": "Tobey Maguire stars in the 2002 film.",
+    "portrayalId": "portrayal-spider-man-raimi",
+    "filmIds": [
+      "spider-man-2002"
+    ],
+    "universe": "raimi-spiderman",
+    "spoilerYear": 2002,
+    "sourceNotes": "Spider-Man (2002); film and cast reference; encyclopedia spider-man-tobey-maguire"
+  },
+  {
+    "id": "recruit-12",
+    "difficulty": "recruit",
+    "question": "Who plays Peter Parker in The Amazing Spider-Man (2012)?",
+    "options": [
+      {
+        "id": "option-0",
+        "label": "Andrew Garfield"
+      },
+      {
+        "id": "option-1",
+        "label": "Tobey Maguire"
+      },
+      {
+        "id": "option-2",
+        "label": "Tom Holland"
+      },
+      {
+        "id": "option-3",
+        "label": "James Franco"
+      }
+    ],
+    "correctOptionId": "option-0",
+    "explanation": "Andrew Garfield leads the 2012 adaptation.",
+    "portrayalId": "portrayal-spider-man-webb",
+    "filmIds": [
+      "the-amazing-spider-man-2012"
+    ],
+    "universe": "webb-spiderman",
+    "spoilerYear": 2012,
+    "sourceNotes": "The Amazing Spider-Man (2012); film and cast reference; encyclopedia spider-man-andrew-garfield"
+  },
+  {
+    "id": "recruit-13",
+    "difficulty": "recruit",
+    "question": "Who is the teenage protagonist of Into the Spider-Verse?",
+    "options": [
+      {
+        "id": "option-0",
+        "label": "Miles Morales"
+      },
+      {
+        "id": "option-1",
+        "label": "Miguel O'Hara"
+      },
+      {
+        "id": "option-2",
+        "label": "Peter Quill"
+      },
+      {
+        "id": "option-3",
+        "label": "Hobie Brown"
+      }
+    ],
+    "correctOptionId": "option-0",
+    "explanation": "Miles discovers his Spider-powers in the animated film.",
+    "portrayalId": "portrayal-miles-morales-spiderverse",
+    "filmIds": [
+      "into-the-spider-verse-2018"
+    ],
+    "universe": "sony-spiderverse",
+    "spoilerYear": 2018,
+    "sourceNotes": "Spider-Man: Into the Spider-Verse (2018); film and cast reference; encyclopedia miles-morales-spider-verse"
+  },
+  {
+    "id": "recruit-14",
+    "difficulty": "recruit",
+    "question": "Who portrays Wolverine in X-Men (2000)?",
+    "options": [
+      {
+        "id": "option-0",
+        "label": "Hugh Jackman"
+      },
+      {
+        "id": "option-1",
+        "label": "Patrick Stewart"
+      },
+      {
+        "id": "option-2",
+        "label": "James Marsden"
+      },
+      {
+        "id": "option-3",
+        "label": "Ian McKellen"
+      }
+    ],
+    "correctOptionId": "option-0",
+    "explanation": "Hugh Jackman plays Logan in the original ensemble film.",
+    "portrayalId": "portrayal-wolverine-fox",
+    "filmIds": [
+      "x-men-2000"
+    ],
+    "universe": "fox-xmen",
+    "spoilerYear": 2000,
+    "sourceNotes": "X-Men (2000); film and cast reference; encyclopedia wolverine-hugh-jackman"
+  },
+  {
+    "id": "recruit-15",
+    "difficulty": "recruit",
+    "question": "Which X-Men adversary controls metal?",
+    "options": [
+      {
+        "id": "option-0",
+        "label": "Magneto"
+      },
+      {
+        "id": "option-1",
+        "label": "Sabretooth"
+      },
+      {
+        "id": "option-2",
+        "label": "Mystique"
+      },
+      {
+        "id": "option-3",
+        "label": "Toad"
+      }
+    ],
+    "correctOptionId": "option-0",
+    "explanation": "Magneto manipulates metal through his mutant power.",
+    "portrayalId": "portrayal-magneto-mckellen",
+    "filmIds": [
+      "x-men-2000"
+    ],
+    "universe": "fox-xmen",
+    "spoilerYear": 2000,
+    "sourceNotes": "X-Men (2000); film and cast reference; encyclopedia magneto-ian-mckellen"
+  },
+  {
+    "id": "recruit-16",
+    "difficulty": "recruit",
+    "question": "Which X-Man manipulates the weather?",
+    "options": [
+      {
+        "id": "option-0",
+        "label": "Storm"
+      },
+      {
+        "id": "option-1",
+        "label": "Rogue"
+      },
+      {
+        "id": "option-2",
+        "label": "Jean Grey"
+      },
+      {
+        "id": "option-3",
+        "label": "Cyclops"
+      }
+    ],
+    "correctOptionId": "option-0",
+    "explanation": "Storm summons wind, lightning and other weather effects.",
+    "portrayalId": "portrayal-storm-fox",
+    "filmIds": [
+      "x-men-2000"
+    ],
+    "universe": "fox-xmen",
+    "spoilerYear": 2000,
+    "sourceNotes": "X-Men (2000); film and cast reference; encyclopedia storm-halle-berry"
+  },
+  {
+    "id": "recruit-17",
+    "difficulty": "recruit",
+    "question": "Which member of the 2005 Fantastic Four can stretch his body?",
+    "options": [
+      {
+        "id": "option-0",
+        "label": "Mister Fantastic"
+      },
+      {
+        "id": "option-1",
+        "label": "Human Torch"
+      },
+      {
+        "id": "option-2",
+        "label": "The Thing"
+      },
+      {
+        "id": "option-3",
+        "label": "Invisible Woman"
+      }
+    ],
+    "correctOptionId": "option-0",
+    "explanation": "Reed Richards gains an elastic body.",
+    "portrayalId": "portrayal-reed-richards-story",
+    "filmIds": [
+      "fantastic-four-2005"
+    ],
+    "universe": "story-fantastic-four",
+    "spoilerYear": 2005,
+    "sourceNotes": "Fantastic Four (2005); film and cast reference; encyclopedia reed-richards-ioan-gruffudd"
+  },
+  {
+    "id": "recruit-18",
+    "difficulty": "recruit",
+    "question": "Which hero can engulf himself in flame in Fantastic Four (2005)?",
+    "options": [
+      {
+        "id": "option-0",
+        "label": "Human Torch"
+      },
+      {
+        "id": "option-1",
+        "label": "The Thing"
+      },
+      {
+        "id": "option-2",
+        "label": "Mister Fantastic"
+      },
+      {
+        "id": "option-3",
+        "label": "Doctor Doom"
+      }
+    ],
+    "correctOptionId": "option-0",
+    "explanation": "Johnny Storm becomes the Human Torch.",
+    "portrayalId": "portrayal-human-torch-story",
+    "filmIds": [
+      "fantastic-four-2005"
+    ],
+    "universe": "story-fantastic-four",
+    "spoilerYear": 2005,
+    "sourceNotes": "Fantastic Four (2005); film and cast reference; encyclopedia human-torch-chris-evans"
+  },
+  {
+    "id": "recruit-19",
+    "difficulty": "recruit",
+    "question": "Who hosts Venom in the 2018 film?",
+    "options": [
+      {
+        "id": "option-0",
+        "label": "Eddie Brock"
+      },
+      {
+        "id": "option-1",
+        "label": "Peter Parker"
+      },
+      {
+        "id": "option-2",
+        "label": "Harry Osborn"
+      },
+      {
+        "id": "option-3",
+        "label": "Curt Connors"
+      }
+    ],
+    "correctOptionId": "option-0",
+    "explanation": "The symbiote bonds with journalist Eddie Brock.",
+    "portrayalId": "portrayal-venom-sony",
+    "filmIds": [
+      "venom-2018"
+    ],
+    "universe": "sony-ssu",
+    "spoilerYear": 2018,
+    "sourceNotes": "Venom (2018); film and cast reference; encyclopedia venom-tom-hardy"
+  },
+  {
+    "id": "recruit-20",
+    "difficulty": "recruit",
+    "question": "Who plays the vampire hunter Blade in the 1998 film?",
+    "options": [
+      {
+        "id": "option-0",
+        "label": "Wesley Snipes"
+      },
+      {
+        "id": "option-1",
+        "label": "Nicolas Cage"
+      },
+      {
+        "id": "option-2",
+        "label": "Ben Affleck"
+      },
+      {
+        "id": "option-3",
+        "label": "Thomas Jane"
+      }
+    ],
+    "correctOptionId": "option-0",
+    "explanation": "Wesley Snipes stars as Blade.",
+    "portrayalId": "portrayal-blade-snipes",
+    "filmIds": [
+      "blade-1998"
+    ],
+    "universe": "trill-blade",
+    "spoilerYear": 1998,
+    "sourceNotes": "Blade (1998); film and cast reference; encyclopedia blade-wesley-snipes"
+  },
+  {
+    "id": "recruit-21",
+    "difficulty": "recruit",
+    "question": "Which stunt performer becomes Ghost Rider in the 2007 film?",
+    "options": [
+      {
+        "id": "option-0",
+        "label": "Johnny Blaze"
+      },
+      {
+        "id": "option-1",
+        "label": "Frank Castle"
+      },
+      {
+        "id": "option-2",
+        "label": "Matt Murdock"
+      },
+      {
+        "id": "option-3",
+        "label": "Eric Brooks"
+      }
+    ],
+    "correctOptionId": "option-0",
+    "explanation": "Johnny Blaze is the stunt rider at the center of the film.",
+    "portrayalId": "portrayal-ghost-rider-nicolas-cage",
+    "filmIds": [
+      "ghost-rider-2007"
+    ],
+    "universe": "sony-ghost-rider",
+    "spoilerYear": 2007,
+    "sourceNotes": "Ghost Rider (2007); film and cast reference; encyclopedia ghost-rider-nicolas-cage"
+  },
+  {
+    "id": "recruit-22",
+    "difficulty": "recruit",
+    "question": "What is Matt Murdock's profession in Daredevil (2003)?",
+    "options": [
+      {
+        "id": "option-0",
+        "label": "Lawyer"
+      },
+      {
+        "id": "option-1",
+        "label": "Doctor"
+      },
+      {
+        "id": "option-2",
+        "label": "Photographer"
+      },
+      {
+        "id": "option-3",
+        "label": "Mechanic"
+      }
+    ],
+    "correctOptionId": "option-0",
+    "explanation": "Matt works as a lawyer while fighting crime as Daredevil.",
+    "portrayalId": "portrayal-daredevil-ben-affleck",
+    "filmIds": [
+      "daredevil-2003"
+    ],
+    "universe": "fox-daredevil",
+    "spoilerYear": 2003,
+    "sourceNotes": "Daredevil (2003); film and cast reference; encyclopedia daredevil-ben-affleck"
+  },
+  {
+    "id": "recruit-23",
+    "difficulty": "recruit",
+    "question": "Who portrays Frank Castle in The Punisher (2004)?",
+    "options": [
+      {
+        "id": "option-0",
+        "label": "Thomas Jane"
+      },
+      {
+        "id": "option-1",
+        "label": "Ray Stevenson"
+      },
+      {
+        "id": "option-2",
+        "label": "Dolph Lundgren"
+      },
+      {
+        "id": "option-3",
+        "label": "Wesley Snipes"
+      }
+    ],
+    "correctOptionId": "option-0",
+    "explanation": "Thomas Jane plays this adaptation of Frank Castle.",
+    "portrayalId": "portrayal-punisher-thomas-jane",
+    "filmIds": [
+      "the-punisher-2004"
+    ],
+    "universe": "punisher-2004",
+    "spoilerYear": 2004,
+    "sourceNotes": "The Punisher (2004); film and cast reference; encyclopedia punisher-thomas-jane"
+  },
+  {
+    "id": "recruit-24",
+    "difficulty": "recruit",
+    "question": "Which film hero is played by Simu Liu?",
+    "options": [
+      {
+        "id": "option-0",
+        "label": "Shang-Chi"
+      },
+      {
+        "id": "option-1",
+        "label": "Wong"
+      },
+      {
+        "id": "option-2",
+        "label": "Namor"
+      },
+      {
+        "id": "option-3",
+        "label": "Falcon"
+      }
+    ],
+    "correctOptionId": "option-0",
+    "explanation": "Simu Liu stars as Shang-Chi.",
+    "portrayalId": "portrayal-shang-chi",
+    "filmIds": [
+      "shang-chi"
+    ],
+    "universe": "mcu",
+    "spoilerYear": 2021,
+    "sourceNotes": "Shang-Chi and the Legend of the Ten Rings (2021); film and cast reference; encyclopedia shang-chi"
+  },
+  {
+    "id": "avenger-01",
+    "difficulty": "avenger",
+    "question": "Who is the Vulture in Spider-Man: Homecoming?",
+    "options": [
+      {
+        "id": "option-0",
+        "label": "Adrian Toomes"
+      },
+      {
+        "id": "option-1",
+        "label": "Quentin Beck"
+      },
+      {
+        "id": "option-2",
+        "label": "Otto Octavius"
+      },
+      {
+        "id": "option-3",
+        "label": "Max Dillon"
+      }
+    ],
+    "correctOptionId": "option-0",
+    "explanation": "Adrian Toomes operates the winged Vulture equipment.",
+    "portrayalId": "portrayal-vulture-michael-keaton",
+    "filmIds": [
+      "spider-man-homecoming"
+    ],
+    "universe": "mcu",
+    "spoilerYear": 2017,
+    "sourceNotes": "Spider-Man: Homecoming (2017); film and cast reference; encyclopedia vulture-michael-keaton"
+  },
+  {
+    "id": "avenger-02",
+    "difficulty": "avenger",
+    "question": "What is Mysterio's name in Far From Home?",
+    "options": [
+      {
+        "id": "option-0",
+        "label": "Quentin Beck"
+      },
+      {
+        "id": "option-1",
+        "label": "Adrian Toomes"
+      },
+      {
+        "id": "option-2",
+        "label": "Norman Osborn"
+      },
+      {
+        "id": "option-3",
+        "label": "Flint Marko"
+      }
+    ],
+    "correctOptionId": "option-0",
+    "explanation": "Quentin Beck presents himself as Mysterio.",
+    "portrayalId": "portrayal-mysterio-jake-gyllenhaal",
+    "filmIds": [
+      "spider-man-far-from-home"
+    ],
+    "universe": "mcu",
+    "spoilerYear": 2019,
+    "sourceNotes": "Spider-Man: Far From Home (2019); film and cast reference; encyclopedia mysterio-jake-gyllenhaal"
+  },
+  {
+    "id": "avenger-03",
+    "difficulty": "avenger",
+    "question": "Which Infinity Stone is embedded in Vision's forehead?",
+    "options": [
+      {
+        "id": "option-0",
+        "label": "Mind Stone"
+      },
+      {
+        "id": "option-1",
+        "label": "Space Stone"
+      },
+      {
+        "id": "option-2",
+        "label": "Time Stone"
+      },
+      {
+        "id": "option-3",
+        "label": "Power Stone"
+      }
+    ],
+    "correctOptionId": "option-0",
+    "explanation": "The Mind Stone is part of Vision's creation.",
+    "portrayalId": "portrayal-vision",
+    "filmIds": [
+      "avengers-age-of-ultron"
+    ],
+    "universe": "mcu",
+    "spoilerYear": 2015,
+    "sourceNotes": "Avengers: Age of Ultron (2015); film and cast reference; encyclopedia vision"
+  },
+  {
+    "id": "avenger-04",
+    "difficulty": "avenger",
+    "question": "Who plays Hela in Thor: Ragnarok?",
+    "options": [
+      {
+        "id": "option-0",
+        "label": "Cate Blanchett"
+      },
+      {
+        "id": "option-1",
+        "label": "Tilda Swinton"
+      },
+      {
+        "id": "option-2",
+        "label": "Elizabeth Olsen"
+      },
+      {
+        "id": "option-3",
+        "label": "Rachel Weisz"
+      }
+    ],
+    "correctOptionId": "option-0",
+    "explanation": "Cate Blanchett portrays the goddess of death.",
+    "portrayalId": "portrayal-hela",
+    "filmIds": [
+      "thor-ragnarok"
+    ],
+    "universe": "mcu",
+    "spoilerYear": 2017,
+    "sourceNotes": "Thor: Ragnarok (2017); film and cast reference; encyclopedia hela"
+  },
+  {
+    "id": "avenger-05",
+    "difficulty": "avenger",
+    "question": "Who plays Erik Killmonger in Black Panther (2018)?",
+    "options": [
+      {
+        "id": "option-0",
+        "label": "Michael B. Jordan"
+      },
+      {
+        "id": "option-1",
+        "label": "Winston Duke"
+      },
+      {
+        "id": "option-2",
+        "label": "Chadwick Boseman"
+      },
+      {
+        "id": "option-3",
+        "label": "Daniel Kaluuya"
+      }
+    ],
+    "correctOptionId": "option-0",
+    "explanation": "Michael B. Jordan portrays T'Challa's rival.",
+    "portrayalId": "portrayal-killmonger",
+    "filmIds": [
+      "black-panther"
+    ],
+    "universe": "mcu",
+    "spoilerYear": 2018,
+    "sourceNotes": "Black Panther (2018); film and cast reference; encyclopedia killmonger"
+  },
+  {
+    "id": "avenger-06",
+    "difficulty": "avenger",
+    "question": "How does Yondu control his distinctive arrow?",
+    "options": [
+      {
+        "id": "option-0",
+        "label": "By whistling"
+      },
+      {
+        "id": "option-1",
+        "label": "By clapping"
+      },
+      {
+        "id": "option-2",
+        "label": "By telepathy alone"
+      },
+      {
+        "id": "option-3",
+        "label": "By speaking a spell"
+      }
+    ],
+    "correctOptionId": "option-0",
+    "explanation": "Yondu uses whistled commands to direct his arrow.",
+    "portrayalId": "portrayal-yondu-udonta",
+    "filmIds": [
+      "guardians-vol-1"
+    ],
+    "universe": "mcu",
+    "spoilerYear": 2014,
+    "sourceNotes": "Guardians of the Galaxy (2014); film and cast reference; encyclopedia yondu-udonta"
+  },
+  {
+    "id": "avenger-07",
+    "difficulty": "avenger",
+    "question": "What ability does Mantis demonstrate through touch?",
+    "options": [
+      {
+        "id": "option-0",
+        "label": "Sensing and influencing emotions"
+      },
+      {
+        "id": "option-1",
+        "label": "Controlling metal"
+      },
+      {
+        "id": "option-2",
+        "label": "Creating portals"
+      },
+      {
+        "id": "option-3",
+        "label": "Changing size"
+      }
+    ],
+    "correctOptionId": "option-0",
+    "explanation": "Mantis can perceive and influence feelings through physical contact.",
+    "portrayalId": "portrayal-mantis",
+    "filmIds": [
+      "guardians-vol-2"
+    ],
+    "universe": "mcu",
+    "spoilerYear": 2017,
+    "sourceNotes": "Guardians of the Galaxy Vol. 2 (2017); film and cast reference; encyclopedia mantis"
+  },
+  {
+    "id": "avenger-08",
+    "difficulty": "avenger",
+    "question": "What is Ghost's distinctive ability in Ant-Man and The Wasp?",
+    "options": [
+      {
+        "id": "option-0",
+        "label": "Phasing through matter"
+      },
+      {
+        "id": "option-1",
+        "label": "Controlling electricity"
+      },
+      {
+        "id": "option-2",
+        "label": "Weather manipulation"
+      },
+      {
+        "id": "option-3",
+        "label": "Creating illusions"
+      }
+    ],
+    "correctOptionId": "option-0",
+    "explanation": "Ava's unstable quantum condition allows her to phase.",
+    "portrayalId": "portrayal-ghost-hannah-john-kamen",
+    "filmIds": [
+      "ant-man-wasp"
+    ],
+    "universe": "mcu",
+    "spoilerYear": 2018,
+    "sourceNotes": "Ant-Man and the Wasp (2018); film and cast reference; encyclopedia ghost-hannah-john-kamen"
+  },
+  {
+    "id": "avenger-09",
+    "difficulty": "avenger",
+    "question": "What is Red Guardian's civilian name?",
+    "options": [
+      {
+        "id": "option-0",
+        "label": "Alexei Shostakov"
+      },
+      {
+        "id": "option-1",
+        "label": "Ivan Vanko"
+      },
+      {
+        "id": "option-2",
+        "label": "John Walker"
+      },
+      {
+        "id": "option-3",
+        "label": "Yuri Petrov"
+      }
+    ],
+    "correctOptionId": "option-0",
+    "explanation": "Alexei Shostakov is the Red Guardian.",
+    "portrayalId": "portrayal-red-guardian-david-harbour",
+    "filmIds": [
+      "black-widow"
+    ],
+    "universe": "mcu",
+    "spoilerYear": 2021,
+    "sourceNotes": "Black Widow (2021); film and cast reference; encyclopedia red-guardian-david-harbour"
+  },
+  {
+    "id": "avenger-10",
+    "difficulty": "avenger",
+    "question": "Which underwater civilization does Namor lead in Wakanda Forever?",
+    "options": [
+      {
+        "id": "option-0",
+        "label": "Talokan"
+      },
+      {
+        "id": "option-1",
+        "label": "Wakanda"
+      },
+      {
+        "id": "option-2",
+        "label": "Xandar"
+      },
+      {
+        "id": "option-3",
+        "label": "Sakaar"
+      }
+    ],
+    "correctOptionId": "option-0",
+    "explanation": "The film places Namor at the head of Talokan.",
+    "portrayalId": "portrayal-namor",
+    "filmIds": [
+      "black-panther-wakanda-forever"
+    ],
+    "universe": "mcu",
+    "spoilerYear": 2022,
+    "sourceNotes": "Black Panther: Wakanda Forever (2022); film and cast reference; encyclopedia namor"
+  },
+  {
+    "id": "avenger-11",
+    "difficulty": "avenger",
+    "question": "Who is Harry Osborn's father in Spider-Man (2002)?",
+    "options": [
+      {
+        "id": "option-0",
+        "label": "Norman Osborn"
+      },
+      {
+        "id": "option-1",
+        "label": "Curt Connors"
+      },
+      {
+        "id": "option-2",
+        "label": "Otto Octavius"
+      },
+      {
+        "id": "option-3",
+        "label": "J. Jonah Jameson"
+      }
+    ],
+    "correctOptionId": "option-0",
+    "explanation": "Norman Osborn is Harry's father and becomes the Green Goblin.",
+    "portrayalId": "portrayal-green-goblin-raimi",
+    "filmIds": [
+      "spider-man-2002"
+    ],
+    "universe": "raimi-spiderman",
+    "spoilerYear": 2002,
+    "sourceNotes": "Spider-Man (2002); film and cast reference; encyclopedia green-goblin-willem-dafoe"
+  },
+  {
+    "id": "avenger-12",
+    "difficulty": "avenger",
+    "question": "Which scientist uses four mechanical arms in Spider-Man 2?",
+    "options": [
+      {
+        "id": "option-0",
+        "label": "Otto Octavius"
+      },
+      {
+        "id": "option-1",
+        "label": "Curt Connors"
+      },
+      {
+        "id": "option-2",
+        "label": "Norman Osborn"
+      },
+      {
+        "id": "option-3",
+        "label": "Max Dillon"
+      }
+    ],
+    "correctOptionId": "option-0",
+    "explanation": "Otto's mechanical arms are central to the film.",
+    "portrayalId": "portrayal-doctor-octopus-raimi",
+    "filmIds": [
+      "spider-man-2-2004"
+    ],
+    "universe": "raimi-spiderman",
+    "spoilerYear": 2004,
+    "sourceNotes": "Spider-Man 2 (2004); film and cast reference; encyclopedia doctor-octopus-alfred-molina"
+  },
+  {
+    "id": "avenger-13",
+    "difficulty": "avenger",
+    "question": "Who portrays Electro in The Amazing Spider-Man 2?",
+    "options": [
+      {
+        "id": "option-0",
+        "label": "Jamie Foxx"
+      },
+      {
+        "id": "option-1",
+        "label": "Rhys Ifans"
+      },
+      {
+        "id": "option-2",
+        "label": "Willem Dafoe"
+      },
+      {
+        "id": "option-3",
+        "label": "Alfred Molina"
+      }
+    ],
+    "correctOptionId": "option-0",
+    "explanation": "Jamie Foxx plays Max Dillon.",
+    "portrayalId": "portrayal-electro-webb",
+    "filmIds": [
+      "the-amazing-spider-man-2-2014"
+    ],
+    "universe": "webb-spiderman",
+    "spoilerYear": 2014,
+    "sourceNotes": "The Amazing Spider-Man 2 (2014); film and cast reference; encyclopedia electro-jamie-foxx"
+  },
+  {
+    "id": "avenger-14",
+    "difficulty": "avenger",
+    "question": "Which researcher transforms into the Lizard?",
+    "options": [
+      {
+        "id": "option-0",
+        "label": "Curt Connors"
+      },
+      {
+        "id": "option-1",
+        "label": "Otto Octavius"
+      },
+      {
+        "id": "option-2",
+        "label": "Max Dillon"
+      },
+      {
+        "id": "option-3",
+        "label": "Norman Osborn"
+      }
+    ],
+    "correctOptionId": "option-0",
+    "explanation": "Connors experiments with regenerative reptile biology.",
+    "portrayalId": "portrayal-lizard-rhys-ifans",
+    "filmIds": [
+      "the-amazing-spider-man-2012"
+    ],
+    "universe": "webb-spiderman",
+    "spoilerYear": 2012,
+    "sourceNotes": "The Amazing Spider-Man (2012); film and cast reference; encyclopedia lizard-rhys-ifans"
+  },
+  {
+    "id": "avenger-15",
+    "difficulty": "avenger",
+    "question": "Who voices Gwen Stacy in Into the Spider-Verse?",
+    "options": [
+      {
+        "id": "option-0",
+        "label": "Hailee Steinfeld"
+      },
+      {
+        "id": "option-1",
+        "label": "Shameik Moore"
+      },
+      {
+        "id": "option-2",
+        "label": "Issa Rae"
+      },
+      {
+        "id": "option-3",
+        "label": "Luna Lauren Vélez"
+      }
+    ],
+    "correctOptionId": "option-0",
+    "explanation": "Hailee Steinfeld voices Gwen Stacy.",
+    "portrayalId": "portrayal-spider-gwen-spiderverse",
+    "filmIds": [
+      "into-the-spider-verse-2018"
+    ],
+    "universe": "sony-spiderverse",
+    "spoilerYear": 2018,
+    "sourceNotes": "Spider-Man: Into the Spider-Verse (2018); film and cast reference; encyclopedia spider-gwen-hailee-steinfeld"
+  },
+  {
+    "id": "avenger-16",
+    "difficulty": "avenger",
+    "question": "Which Spider-hero protects Mumbattan?",
+    "options": [
+      {
+        "id": "option-0",
+        "label": "Pavitr Prabhakar"
+      },
+      {
+        "id": "option-1",
+        "label": "Hobie Brown"
+      },
+      {
+        "id": "option-2",
+        "label": "Miguel O'Hara"
+      },
+      {
+        "id": "option-3",
+        "label": "Peter B. Parker"
+      }
+    ],
+    "correctOptionId": "option-0",
+    "explanation": "Pavitr is the Spider-Man of Mumbattan.",
+    "portrayalId": "portrayal-spider-man-india-karan-soni",
+    "filmIds": [
+      "across-the-spider-verse-2023"
+    ],
+    "universe": "sony-spiderverse",
+    "spoilerYear": 2023,
+    "sourceNotes": "Spider-Man: Across the Spider-Verse (2023); film and cast reference; encyclopedia spider-man-india-karan-soni"
+  },
+  {
+    "id": "avenger-17",
+    "difficulty": "avenger",
+    "question": "Which mutant can teleport in X2?",
+    "options": [
+      {
+        "id": "option-0",
+        "label": "Nightcrawler"
+      },
+      {
+        "id": "option-1",
+        "label": "Iceman"
+      },
+      {
+        "id": "option-2",
+        "label": "Cyclops"
+      },
+      {
+        "id": "option-3",
+        "label": "Colossus"
+      }
+    ],
+    "correctOptionId": "option-0",
+    "explanation": "Kurt Wagner moves rapidly between locations by teleporting.",
+    "portrayalId": "portrayal-nightcrawler-alan-cumming",
+    "filmIds": [
+      "x2-2003"
+    ],
+    "universe": "fox-xmen",
+    "spoilerYear": 2003,
+    "sourceNotes": "X2: X-Men United (2003); film and cast reference; encyclopedia nightcrawler-alan-cumming"
+  },
+  {
+    "id": "avenger-18",
+    "difficulty": "avenger",
+    "question": "Who plays the super-fast Peter Maximoff in Days of Future Past?",
+    "options": [
+      {
+        "id": "option-0",
+        "label": "Evan Peters"
+      },
+      {
+        "id": "option-1",
+        "label": "Aaron Taylor-Johnson"
+      },
+      {
+        "id": "option-2",
+        "label": "Nicholas Hoult"
+      },
+      {
+        "id": "option-3",
+        "label": "Lucas Till"
+      }
+    ],
+    "correctOptionId": "option-0",
+    "explanation": "Evan Peters portrays the Fox film incarnation.",
+    "portrayalId": "portrayal-quicksilver-evan-peters",
+    "filmIds": [
+      "x-men-days-of-future-past-2014"
+    ],
+    "universe": "fox-xmen",
+    "spoilerYear": 2014,
+    "sourceNotes": "X-Men: Days of Future Past (2014); film and cast reference; encyclopedia quicksilver-evan-peters"
+  },
+  {
+    "id": "avenger-19",
+    "difficulty": "avenger",
+    "question": "Which character changes her physical appearance in X-Men (2000)?",
+    "options": [
+      {
+        "id": "option-0",
+        "label": "Mystique"
+      },
+      {
+        "id": "option-1",
+        "label": "Rogue"
+      },
+      {
+        "id": "option-2",
+        "label": "Storm"
+      },
+      {
+        "id": "option-3",
+        "label": "Jean Grey"
+      }
+    ],
+    "correctOptionId": "option-0",
+    "explanation": "Mystique is a shapeshifter.",
+    "portrayalId": "portrayal-mystique-rebecca-romijn",
+    "filmIds": [
+      "x-men-2000"
+    ],
+    "universe": "fox-xmen",
+    "spoilerYear": 2000,
+    "sourceNotes": "X-Men (2000); film and cast reference; encyclopedia mystique-rebecca-romijn"
+  },
+  {
+    "id": "avenger-20",
+    "difficulty": "avenger",
+    "question": "Who plays Victor von Doom in Fantastic Four (2005)?",
+    "options": [
+      {
+        "id": "option-0",
+        "label": "Julian McMahon"
+      },
+      {
+        "id": "option-1",
+        "label": "Toby Kebbell"
+      },
+      {
+        "id": "option-2",
+        "label": "Ralph Ineson"
+      },
+      {
+        "id": "option-3",
+        "label": "Ioan Gruffudd"
+      }
+    ],
+    "correctOptionId": "option-0",
+    "explanation": "Julian McMahon plays the 2005 incarnation.",
+    "portrayalId": "portrayal-doctor-doom-story",
+    "filmIds": [
+      "fantastic-four-2005"
+    ],
+    "universe": "story-fantastic-four",
+    "spoilerYear": 2005,
+    "sourceNotes": "Fantastic Four (2005); film and cast reference; encyclopedia doctor-doom-julian-mcmahon"
+  },
+  {
+    "id": "avenger-21",
+    "difficulty": "avenger",
+    "question": "Who plays Reed Richards in The Fantastic Four: First Steps?",
+    "options": [
+      {
+        "id": "option-0",
+        "label": "Pedro Pascal"
+      },
+      {
+        "id": "option-1",
+        "label": "Miles Teller"
+      },
+      {
+        "id": "option-2",
+        "label": "Ioan Gruffudd"
+      },
+      {
+        "id": "option-3",
+        "label": "John Krasinski"
+      }
+    ],
+    "correctOptionId": "option-0",
+    "explanation": "Pedro Pascal plays Reed in the 2025 film.",
+    "portrayalId": "portrayal-reed-richards-pedro-pascal",
+    "filmIds": [
+      "fantastic-four-first-steps"
+    ],
+    "universe": "mcu-828",
+    "spoilerYear": 2025,
+    "sourceNotes": "The Fantastic Four: First Steps (2025); film and cast reference; encyclopedia reed-richards-pedro-pascal"
+  },
+  {
+    "id": "avenger-22",
+    "difficulty": "avenger",
+    "question": "Who portrays vampire antagonist Deacon Frost in Blade?",
+    "options": [
+      {
+        "id": "option-0",
+        "label": "Stephen Dorff"
+      },
+      {
+        "id": "option-1",
+        "label": "Luke Goss"
+      },
+      {
+        "id": "option-2",
+        "label": "Kris Kristofferson"
+      },
+      {
+        "id": "option-3",
+        "label": "Ryan Reynolds"
+      }
+    ],
+    "correctOptionId": "option-0",
+    "explanation": "Stephen Dorff plays Frost in the 1998 film.",
+    "portrayalId": "portrayal-deacon-frost-stephen-dorff",
+    "filmIds": [
+      "blade-1998"
+    ],
+    "universe": "trill-blade",
+    "spoilerYear": 1998,
+    "sourceNotes": "Blade (1998); film and cast reference; encyclopedia deacon-frost-stephen-dorff"
+  },
+  {
+    "id": "avenger-23",
+    "difficulty": "avenger",
+    "question": "Who plays Elektra Natchios in Daredevil (2003)?",
+    "options": [
+      {
+        "id": "option-0",
+        "label": "Jennifer Garner"
+      },
+      {
+        "id": "option-1",
+        "label": "Jessica Alba"
+      },
+      {
+        "id": "option-2",
+        "label": "Halle Berry"
+      },
+      {
+        "id": "option-3",
+        "label": "Rebecca Romijn"
+      }
+    ],
+    "correctOptionId": "option-0",
+    "explanation": "Jennifer Garner portrays Elektra.",
+    "portrayalId": "portrayal-elektra-jennifer-garner",
+    "filmIds": [
+      "daredevil-2003"
+    ],
+    "universe": "fox-daredevil",
+    "spoilerYear": 2003,
+    "sourceNotes": "Daredevil (2003); film and cast reference; encyclopedia elektra-jennifer-garner"
+  },
+  {
+    "id": "avenger-24",
+    "difficulty": "avenger",
+    "question": "Which character becomes Carnage in Let There Be Carnage?",
+    "options": [
+      {
+        "id": "option-0",
+        "label": "Cletus Kasady"
+      },
+      {
+        "id": "option-1",
+        "label": "Eddie Brock"
+      },
+      {
+        "id": "option-2",
+        "label": "Carlton Drake"
+      },
+      {
+        "id": "option-3",
+        "label": "Michael Morbius"
+      }
+    ],
+    "correctOptionId": "option-0",
+    "explanation": "Cletus Kasady bonds with Carnage.",
+    "portrayalId": "portrayal-carnage-woody-harrelson",
+    "filmIds": [
+      "venom-let-there-be-carnage-2021"
+    ],
+    "universe": "sony-ssu",
+    "spoilerYear": 2021,
+    "sourceNotes": "Venom: Let There Be Carnage (2021); film and cast reference; encyclopedia carnage-woody-harrelson"
+  },
+  {
+    "id": "legend-01",
+    "difficulty": "legend",
+    "question": "Which Eternal can transform matter by touch?",
+    "options": [
+      {
+        "id": "option-0",
+        "label": "Sersi"
+      },
+      {
+        "id": "option-1",
+        "label": "Thena"
+      },
+      {
+        "id": "option-2",
+        "label": "Ajak"
+      },
+      {
+        "id": "option-3",
+        "label": "Makkari"
+      }
+    ],
+    "correctOptionId": "option-0",
+    "explanation": "Sersi uses matter transmutation.",
+    "portrayalId": "portrayal-sersi-gemma-chan",
+    "filmIds": [
+      "eternals"
+    ],
+    "universe": "mcu",
+    "spoilerYear": 2021,
+    "sourceNotes": "Eternals (2021); film and cast reference; encyclopedia sersi-gemma-chan"
+  },
+  {
+    "id": "legend-02",
+    "difficulty": "legend",
+    "question": "Which Eternal is known for extraordinary speed?",
+    "options": [
+      {
+        "id": "option-0",
+        "label": "Makkari"
+      },
+      {
+        "id": "option-1",
+        "label": "Sprite"
+      },
+      {
+        "id": "option-2",
+        "label": "Phastos"
+      },
+      {
+        "id": "option-3",
+        "label": "Druig"
+      }
+    ],
+    "correctOptionId": "option-0",
+    "explanation": "Makkari is the team's super-fast member.",
+    "portrayalId": "portrayal-makkari-lauren-ridloff",
+    "filmIds": [
+      "eternals"
+    ],
+    "universe": "mcu",
+    "spoilerYear": 2021,
+    "sourceNotes": "Eternals (2021); film and cast reference; encyclopedia makkari-lauren-ridloff"
+  },
+  {
+    "id": "legend-03",
+    "difficulty": "legend",
+    "question": "Which Eternal specializes in inventing technology?",
+    "options": [
+      {
+        "id": "option-0",
+        "label": "Phastos"
+      },
+      {
+        "id": "option-1",
+        "label": "Ikaris"
+      },
+      {
+        "id": "option-2",
+        "label": "Kingo"
+      },
+      {
+        "id": "option-3",
+        "label": "Gilgamesh"
+      }
+    ],
+    "correctOptionId": "option-0",
+    "explanation": "Phastos creates technological devices using cosmic energy.",
+    "portrayalId": "portrayal-phastos-brian-tyree-henry",
+    "filmIds": [
+      "eternals"
+    ],
+    "universe": "mcu",
+    "spoilerYear": 2021,
+    "sourceNotes": "Eternals (2021); film and cast reference; encyclopedia phastos-brian-tyree-henry"
+  },
+  {
+    "id": "legend-04",
+    "difficulty": "legend",
+    "question": "Which Eternal can influence other people's minds?",
+    "options": [
+      {
+        "id": "option-0",
+        "label": "Druig"
+      },
+      {
+        "id": "option-1",
+        "label": "Kingo"
+      },
+      {
+        "id": "option-2",
+        "label": "Sersi"
+      },
+      {
+        "id": "option-3",
+        "label": "Thena"
+      }
+    ],
+    "correctOptionId": "option-0",
+    "explanation": "Druig's abilities involve mind control.",
+    "portrayalId": "portrayal-druig-barry-keoghan",
+    "filmIds": [
+      "eternals"
+    ],
+    "universe": "mcu",
+    "spoilerYear": 2021,
+    "sourceNotes": "Eternals (2021); film and cast reference; encyclopedia druig-barry-keoghan"
+  },
+  {
+    "id": "legend-05",
+    "difficulty": "legend",
+    "question": "Who provides Ultron's voice in Avengers: Age of Ultron?",
+    "options": [
+      {
+        "id": "option-0",
+        "label": "James Spader"
+      },
+      {
+        "id": "option-1",
+        "label": "Paul Bettany"
+      },
+      {
+        "id": "option-2",
+        "label": "Josh Brolin"
+      },
+      {
+        "id": "option-3",
+        "label": "Vin Diesel"
+      }
+    ],
+    "correctOptionId": "option-0",
+    "explanation": "James Spader performs Ultron.",
+    "portrayalId": "portrayal-ultron-james-spader",
+    "filmIds": [
+      "avengers-age-of-ultron"
+    ],
+    "universe": "mcu",
+    "spoilerYear": 2015,
+    "sourceNotes": "Avengers: Age of Ultron (2015); film and cast reference; encyclopedia ultron-james-spader"
+  },
+  {
+    "id": "legend-06",
+    "difficulty": "legend",
+    "question": "Who plays Johann Schmidt in The First Avenger?",
+    "options": [
+      {
+        "id": "option-0",
+        "label": "Hugo Weaving"
+      },
+      {
+        "id": "option-1",
+        "label": "Ross Marquand"
+      },
+      {
+        "id": "option-2",
+        "label": "Toby Jones"
+      },
+      {
+        "id": "option-3",
+        "label": "Dominic Cooper"
+      }
+    ],
+    "correctOptionId": "option-0",
+    "explanation": "Hugo Weaving plays the wartime Red Skull.",
+    "portrayalId": "portrayal-red-skull-hugo-weaving",
+    "filmIds": [
+      "captain-america-first-avenger"
+    ],
+    "universe": "mcu",
+    "spoilerYear": 2011,
+    "sourceNotes": "Captain America: The First Avenger (2011); film and cast reference; encyclopedia red-skull-hugo-weaving"
+  },
+  {
+    "id": "legend-07",
+    "difficulty": "legend",
+    "question": "Who portrays Shang-Chi's father Wenwu?",
+    "options": [
+      {
+        "id": "option-0",
+        "label": "Tony Leung Chiu-wai"
+      },
+      {
+        "id": "option-1",
+        "label": "Benedict Wong"
+      },
+      {
+        "id": "option-2",
+        "label": "Simu Liu"
+      },
+      {
+        "id": "option-3",
+        "label": "Don Lee"
+      }
+    ],
+    "correctOptionId": "option-0",
+    "explanation": "Tony Leung plays Wenwu.",
+    "portrayalId": "portrayal-wenwu-tony-leung",
+    "filmIds": [
+      "shang-chi"
+    ],
+    "universe": "mcu",
+    "spoilerYear": 2021,
+    "sourceNotes": "Shang-Chi and the Legend of the Ten Rings (2021); film and cast reference; encyclopedia wenwu-tony-leung"
+  },
+  {
+    "id": "legend-08",
+    "difficulty": "legend",
+    "question": "Who portrays John Walker in Thunderbolts*?",
+    "options": [
+      {
+        "id": "option-0",
+        "label": "Wyatt Russell"
+      },
+      {
+        "id": "option-1",
+        "label": "David Harbour"
+      },
+      {
+        "id": "option-2",
+        "label": "Sebastian Stan"
+      },
+      {
+        "id": "option-3",
+        "label": "Lewis Pullman"
+      }
+    ],
+    "correctOptionId": "option-0",
+    "explanation": "Wyatt Russell plays Walker.",
+    "portrayalId": "portrayal-us-agent-wyatt-russell",
+    "filmIds": [
+      "thunderbolts"
+    ],
+    "universe": "mcu",
+    "spoilerYear": 2025,
+    "sourceNotes": "Thunderbolts* (2025); film and cast reference; encyclopedia us-agent-wyatt-russell"
+  },
+  {
+    "id": "legend-09",
+    "difficulty": "legend",
+    "question": "Who plays James Rhodes in Iron Man 2?",
+    "options": [
+      {
+        "id": "option-0",
+        "label": "Don Cheadle"
+      },
+      {
+        "id": "option-1",
+        "label": "Terrence Howard"
+      },
+      {
+        "id": "option-2",
+        "label": "Anthony Mackie"
+      },
+      {
+        "id": "option-3",
+        "label": "Samuel L. Jackson"
+      }
+    ],
+    "correctOptionId": "option-0",
+    "explanation": "Don Cheadle takes over the role in Iron Man 2.",
+    "portrayalId": "portrayal-war-machine-don-cheadle",
+    "filmIds": [
+      "iron-man-2"
+    ],
+    "universe": "mcu",
+    "spoilerYear": 2010,
+    "sourceNotes": "Iron Man 2 (2010); film and cast reference; encyclopedia war-machine-don-cheadle"
+  },
+  {
+    "id": "legend-10",
+    "difficulty": "legend",
+    "question": "Who portrays Hope van Dyne in Ant-Man and The Wasp?",
+    "options": [
+      {
+        "id": "option-0",
+        "label": "Evangeline Lilly"
+      },
+      {
+        "id": "option-1",
+        "label": "Michelle Pfeiffer"
+      },
+      {
+        "id": "option-2",
+        "label": "Kathryn Newton"
+      },
+      {
+        "id": "option-3",
+        "label": "Hannah John-Kamen"
+      }
+    ],
+    "correctOptionId": "option-0",
+    "explanation": "Evangeline Lilly plays Hope.",
+    "portrayalId": "portrayal-wasp-evangeline-lilly",
+    "filmIds": [
+      "ant-man-wasp"
+    ],
+    "universe": "mcu",
+    "spoilerYear": 2018,
+    "sourceNotes": "Ant-Man and the Wasp (2018); film and cast reference; encyclopedia wasp-evangeline-lilly"
+  },
+  {
+    "id": "legend-11",
+    "difficulty": "legend",
+    "question": "What is Spider-Punk's name in Across the Spider-Verse?",
+    "options": [
+      {
+        "id": "option-0",
+        "label": "Hobie Brown"
+      },
+      {
+        "id": "option-1",
+        "label": "Pavitr Prabhakar"
+      },
+      {
+        "id": "option-2",
+        "label": "Miguel O'Hara"
+      },
+      {
+        "id": "option-3",
+        "label": "Miles Morales"
+      }
+    ],
+    "correctOptionId": "option-0",
+    "explanation": "Hobie Brown is Spider-Punk.",
+    "portrayalId": "portrayal-spider-punk-daniel-kaluuya",
+    "filmIds": [
+      "across-the-spider-verse-2023"
+    ],
+    "universe": "sony-spiderverse",
+    "spoilerYear": 2023,
+    "sourceNotes": "Spider-Man: Across the Spider-Verse (2023); film and cast reference; encyclopedia spider-punk-daniel-kaluuya"
+  },
+  {
+    "id": "legend-12",
+    "difficulty": "legend",
+    "question": "Who voices Spider-Man Noir in Into the Spider-Verse?",
+    "options": [
+      {
+        "id": "option-0",
+        "label": "Nicolas Cage"
+      },
+      {
+        "id": "option-1",
+        "label": "Jake Johnson"
+      },
+      {
+        "id": "option-2",
+        "label": "Oscar Isaac"
+      },
+      {
+        "id": "option-3",
+        "label": "Chris Pine"
+      }
+    ],
+    "correctOptionId": "option-0",
+    "explanation": "Nicolas Cage provides the noir hero's voice.",
+    "portrayalId": "portrayal-spider-man-noir-nicolas-cage",
+    "filmIds": [
+      "into-the-spider-verse-2018"
+    ],
+    "universe": "sony-spiderverse",
+    "spoilerYear": 2018,
+    "sourceNotes": "Spider-Man: Into the Spider-Verse (2018); film and cast reference; encyclopedia spider-man-noir-nicolas-cage"
+  },
+  {
+    "id": "legend-13",
+    "difficulty": "legend",
+    "question": "Who voices the Spot in Across the Spider-Verse?",
+    "options": [
+      {
+        "id": "option-0",
+        "label": "Jason Schwartzman"
+      },
+      {
+        "id": "option-1",
+        "label": "Daniel Kaluuya"
+      },
+      {
+        "id": "option-2",
+        "label": "Karan Soni"
+      },
+      {
+        "id": "option-3",
+        "label": "Jake Johnson"
+      }
+    ],
+    "correctOptionId": "option-0",
+    "explanation": "Jason Schwartzman voices the portal-using antagonist.",
+    "portrayalId": "portrayal-spot-jason-schwartzman",
+    "filmIds": [
+      "across-the-spider-verse-2023"
+    ],
+    "universe": "sony-spiderverse",
+    "spoilerYear": 2023,
+    "sourceNotes": "Spider-Man: Across the Spider-Verse (2023); film and cast reference; encyclopedia spot-jason-schwartzman"
+  },
+  {
+    "id": "legend-14",
+    "difficulty": "legend",
+    "question": "Who portrays Hank McCoy in X-Men: The Last Stand?",
+    "options": [
+      {
+        "id": "option-0",
+        "label": "Kelsey Grammer"
+      },
+      {
+        "id": "option-1",
+        "label": "Nicholas Hoult"
+      },
+      {
+        "id": "option-2",
+        "label": "Alan Cumming"
+      },
+      {
+        "id": "option-3",
+        "label": "James McAvoy"
+      }
+    ],
+    "correctOptionId": "option-0",
+    "explanation": "Kelsey Grammer plays Beast in this film.",
+    "portrayalId": "portrayal-beast-kelsey-grammer",
+    "filmIds": [
+      "x-men-the-last-stand-2006"
+    ],
+    "universe": "fox-xmen",
+    "spoilerYear": 2006,
+    "sourceNotes": "X-Men: The Last Stand (2006); film and cast reference; encyclopedia beast-kelsey-grammer"
+  },
+  {
+    "id": "legend-15",
+    "difficulty": "legend",
+    "question": "Who portrays Apocalypse in X-Men: Apocalypse?",
+    "options": [
+      {
+        "id": "option-0",
+        "label": "Oscar Isaac"
+      },
+      {
+        "id": "option-1",
+        "label": "Michael Fassbender"
+      },
+      {
+        "id": "option-2",
+        "label": "Josh Brolin"
+      },
+      {
+        "id": "option-3",
+        "label": "James McAvoy"
+      }
+    ],
+    "correctOptionId": "option-0",
+    "explanation": "Oscar Isaac plays the ancient mutant.",
+    "portrayalId": "portrayal-apocalypse-oscar-isaac",
+    "filmIds": [
+      "x-men-apocalypse-2016"
+    ],
+    "universe": "fox-xmen",
+    "spoilerYear": 2016,
+    "sourceNotes": "X-Men: Apocalypse (2016); film and cast reference; encyclopedia apocalypse-oscar-isaac"
+  },
+  {
+    "id": "legend-16",
+    "difficulty": "legend",
+    "question": "Which X-Force recruit in Deadpool 2 has extraordinary luck?",
+    "options": [
+      {
+        "id": "option-0",
+        "label": "Domino"
+      },
+      {
+        "id": "option-1",
+        "label": "Bedlam"
+      },
+      {
+        "id": "option-2",
+        "label": "Shatterstar"
+      },
+      {
+        "id": "option-3",
+        "label": "Vanisher"
+      }
+    ],
+    "correctOptionId": "option-0",
+    "explanation": "Domino's luck is demonstrated throughout the mission.",
+    "portrayalId": "portrayal-domino-zazie-beetz",
+    "filmIds": [
+      "deadpool-2-2018"
+    ],
+    "universe": "fox-xmen",
+    "spoilerYear": 2018,
+    "sourceNotes": "Deadpool 2 (2018); film and cast reference; encyclopedia domino-zazie-beetz"
+  },
+  {
+    "id": "legend-17",
+    "difficulty": "legend",
+    "question": "Who plays the time-traveling soldier Cable in Deadpool 2?",
+    "options": [
+      {
+        "id": "option-0",
+        "label": "Josh Brolin"
+      },
+      {
+        "id": "option-1",
+        "label": "Ryan Reynolds"
+      },
+      {
+        "id": "option-2",
+        "label": "Terry Crews"
+      },
+      {
+        "id": "option-3",
+        "label": "Hugh Jackman"
+      }
+    ],
+    "correctOptionId": "option-0",
+    "explanation": "Josh Brolin portrays Cable.",
+    "portrayalId": "portrayal-cable-josh-brolin",
+    "filmIds": [
+      "deadpool-2-2018"
+    ],
+    "universe": "fox-xmen",
+    "spoilerYear": 2018,
+    "sourceNotes": "Deadpool 2 (2018); film and cast reference; encyclopedia cable-josh-brolin"
+  },
+  {
+    "id": "legend-18",
+    "difficulty": "legend",
+    "question": "Who plays Johnny Storm in Fantastic Four (2015)?",
+    "options": [
+      {
+        "id": "option-0",
+        "label": "Michael B. Jordan"
+      },
+      {
+        "id": "option-1",
+        "label": "Chris Evans"
+      },
+      {
+        "id": "option-2",
+        "label": "Joseph Quinn"
+      },
+      {
+        "id": "option-3",
+        "label": "Miles Teller"
+      }
+    ],
+    "correctOptionId": "option-0",
+    "explanation": "Michael B. Jordan plays the 2015 Human Torch.",
+    "portrayalId": "portrayal-johnny-storm-michael-b-jordan",
+    "filmIds": [
+      "fantastic-four-2015"
+    ],
+    "universe": "fox-fantastic-four-2015",
+    "spoilerYear": 2015,
+    "sourceNotes": "Fantastic Four (2015); film and cast reference; encyclopedia johnny-storm-michael-b-jordan"
+  },
+  {
+    "id": "legend-19",
+    "difficulty": "legend",
+    "question": "Who plays the Silver Surfer in The Fantastic Four: First Steps?",
+    "options": [
+      {
+        "id": "option-0",
+        "label": "Julia Garner"
+      },
+      {
+        "id": "option-1",
+        "label": "Vanessa Kirby"
+      },
+      {
+        "id": "option-2",
+        "label": "Jessica Alba"
+      },
+      {
+        "id": "option-3",
+        "label": "Kate Mara"
+      }
+    ],
+    "correctOptionId": "option-0",
+    "explanation": "Julia Garner plays the film's Silver Surfer.",
+    "portrayalId": "portrayal-silver-surfer-shalla-bal",
+    "filmIds": [
+      "fantastic-four-first-steps"
+    ],
+    "universe": "mcu-828",
+    "spoilerYear": 2025,
+    "sourceNotes": "The Fantastic Four: First Steps (2025); film and cast reference; encyclopedia silver-surfer-shalla-bal"
+  },
+  {
+    "id": "legend-20",
+    "difficulty": "legend",
+    "question": "Who portrays the Reaper Nomak in Blade II?",
+    "options": [
+      {
+        "id": "option-0",
+        "label": "Luke Goss"
+      },
+      {
+        "id": "option-1",
+        "label": "Stephen Dorff"
+      },
+      {
+        "id": "option-2",
+        "label": "Kris Kristofferson"
+      },
+      {
+        "id": "option-3",
+        "label": "Ron Perlman"
+      }
+    ],
+    "correctOptionId": "option-0",
+    "explanation": "Luke Goss plays Nomak.",
+    "portrayalId": "portrayal-nomak-luke-goss",
+    "filmIds": [
+      "blade-2-2002"
+    ],
+    "universe": "trill-blade",
+    "spoilerYear": 2002,
+    "sourceNotes": "Blade II (2002); film and cast reference; encyclopedia nomak-luke-goss"
+  },
+  {
+    "id": "legend-21",
+    "difficulty": "legend",
+    "question": "Who portrays Hannibal King in Blade: Trinity?",
+    "options": [
+      {
+        "id": "option-0",
+        "label": "Ryan Reynolds"
+      },
+      {
+        "id": "option-1",
+        "label": "Wesley Snipes"
+      },
+      {
+        "id": "option-2",
+        "label": "Hugh Jackman"
+      },
+      {
+        "id": "option-3",
+        "label": "Dominic Purcell"
+      }
+    ],
+    "correctOptionId": "option-0",
+    "explanation": "Ryan Reynolds plays the Nightstalkers member.",
+    "portrayalId": "portrayal-hannibal-king-ryan-reynolds",
+    "filmIds": [
+      "blade-trinity-2004"
+    ],
+    "universe": "trill-blade",
+    "spoilerYear": 2004,
+    "sourceNotes": "Blade: Trinity (2004); film and cast reference; encyclopedia hannibal-king-ryan-reynolds"
+  },
+  {
+    "id": "legend-22",
+    "difficulty": "legend",
+    "question": "Who portrays Stick in Elektra (2005)?",
+    "options": [
+      {
+        "id": "option-0",
+        "label": "Terence Stamp"
+      },
+      {
+        "id": "option-1",
+        "label": "Scott Glenn"
+      },
+      {
+        "id": "option-2",
+        "label": "Colin Farrell"
+      },
+      {
+        "id": "option-3",
+        "label": "Ben Affleck"
+      }
+    ],
+    "correctOptionId": "option-0",
+    "explanation": "Terence Stamp plays Elektra's mentor in this adaptation.",
+    "portrayalId": "portrayal-stick-terence-stamp",
+    "filmIds": [
+      "elektra-2005"
+    ],
+    "universe": "fox-daredevil",
+    "spoilerYear": 2005,
+    "sourceNotes": "Elektra (2005); film and cast reference; encyclopedia stick-terence-stamp"
+  },
+  {
+    "id": "legend-23",
+    "difficulty": "legend",
+    "question": "Who portrays Frank Castle in Punisher: War Zone?",
+    "options": [
+      {
+        "id": "option-0",
+        "label": "Ray Stevenson"
+      },
+      {
+        "id": "option-1",
+        "label": "Thomas Jane"
+      },
+      {
+        "id": "option-2",
+        "label": "Dolph Lundgren"
+      },
+      {
+        "id": "option-3",
+        "label": "Nicolas Cage"
+      }
+    ],
+    "correctOptionId": "option-0",
+    "explanation": "Ray Stevenson leads this independent Punisher adaptation.",
+    "portrayalId": "portrayal-punisher-ray-stevenson",
+    "filmIds": [
+      "punisher-war-zone-2008"
+    ],
+    "universe": "punisher-war-zone-2008",
+    "spoilerYear": 2008,
+    "sourceNotes": "Punisher: War Zone (2008); film and cast reference; encyclopedia punisher-ray-stevenson"
+  },
+  {
+    "id": "legend-24",
+    "difficulty": "legend",
+    "question": "What is Michael Morbius's profession in Morbius (2022)?",
+    "options": [
+      {
+        "id": "option-0",
+        "label": "Physician"
+      },
+      {
+        "id": "option-1",
+        "label": "Lawyer"
+      },
+      {
+        "id": "option-2",
+        "label": "Pilot"
+      },
+      {
+        "id": "option-3",
+        "label": "Photographer"
+      }
+    ],
+    "correctOptionId": "option-0",
+    "explanation": "Morbius is a physician investigating a blood disorder.",
+    "portrayalId": "portrayal-morbius-jared-leto",
+    "filmIds": [
+      "morbius-2022"
+    ],
+    "universe": "sony-ssu",
+    "spoilerYear": 2022,
+    "sourceNotes": "Morbius (2022); film and cast reference; encyclopedia morbius-jared-leto"
+  }
+]

@@ -1,0 +1,881 @@
+[
+  {
+    "id": "guess-iron-man",
+    "portrayalId": "portrayal-iron-man-mcu",
+    "displayName": "Iron Man",
+    "actor": "Robert Downey Jr.",
+    "universe": "mcu",
+    "scope": "MCU",
+    "acceptedAnswers": [
+      "iron man",
+      "tony stark"
+    ],
+    "ambiguousAnswers": [],
+    "filmIds": [
+      "iron-man"
+    ],
+    "spoilerYear": 2008,
+    "clues": [
+      "I develop an alternative to conventional weapons.",
+      "My captivity leads to an engineering breakthrough.",
+      "A small reactor powers my equipment.",
+      "I fight in powered armor.",
+      "My name is Tony Stark."
+    ],
+    "explanation": "Iron Man — Robert Downey Jr. in Iron Man (2008).",
+    "sourceNotes": "Iron Man (2008); film and cast reference; encyclopedia iron-man",
+    "profile": "/character/iron-man"
+  },
+  {
+    "id": "guess-thor",
+    "portrayalId": "portrayal-thor-mcu",
+    "displayName": "Thor",
+    "actor": "Chris Hemsworth",
+    "universe": "mcu",
+    "scope": "MCU",
+    "acceptedAnswers": [
+      "thor",
+      "thor odinson"
+    ],
+    "ambiguousAnswers": [],
+    "filmIds": [
+      "thor"
+    ],
+    "spoilerYear": 2011,
+    "clues": [
+      "I am banished to Earth.",
+      "I must learn humility.",
+      "I come from Asgard.",
+      "I wield Mjolnir.",
+      "I am the god of thunder."
+    ],
+    "explanation": "Thor — Chris Hemsworth in Thor (2011).",
+    "sourceNotes": "Thor (2011); film and cast reference; encyclopedia thor",
+    "profile": "/character/thor"
+  },
+  {
+    "id": "guess-captain-america",
+    "portrayalId": "portrayal-captain-america-mcu",
+    "displayName": "Captain America",
+    "actor": "Chris Evans",
+    "universe": "mcu",
+    "scope": "MCU",
+    "acceptedAnswers": [
+      "captain america",
+      "steve rogers",
+      "captain america steve rogers"
+    ],
+    "ambiguousAnswers": [],
+    "filmIds": [
+      "captain-america-first-avenger"
+    ],
+    "spoilerYear": 2011,
+    "clues": [
+      "I originally have difficulty enlisting.",
+      "A wartime experiment changes my life.",
+      "I fight HYDRA.",
+      "My shield is my signature equipment.",
+      "My name is Steve Rogers."
+    ],
+    "explanation": "Captain America — Chris Evans in Captain America: The First Avenger (2011).",
+    "sourceNotes": "Captain America: The First Avenger (2011); film and cast reference; encyclopedia captain-america",
+    "profile": "/character/captain-america"
+  },
+  {
+    "id": "guess-star-lord",
+    "portrayalId": "portrayal-star-lord-mcu",
+    "displayName": "Star-Lord",
+    "actor": "Chris Pratt",
+    "universe": "mcu",
+    "scope": "MCU",
+    "acceptedAnswers": [
+      "star lord",
+      "peter quill",
+      "starlord"
+    ],
+    "ambiguousAnswers": [],
+    "filmIds": [
+      "guardians-vol-1"
+    ],
+    "spoilerYear": 2014,
+    "clues": [
+      "I carry music from my childhood.",
+      "I was raised among Ravagers.",
+      "I search for a mysterious orb.",
+      "I lead an unlikely spacefaring group.",
+      "My name is Peter Quill."
+    ],
+    "explanation": "Star-Lord — Chris Pratt in Guardians of the Galaxy (2014).",
+    "sourceNotes": "Guardians of the Galaxy (2014); film and cast reference; encyclopedia star-lord",
+    "profile": "/character/star-lord"
+  },
+  {
+    "id": "guess-doctor-strange",
+    "portrayalId": "portrayal-doctor-strange-mcu",
+    "displayName": "Doctor Strange",
+    "actor": "Benedict Cumberbatch",
+    "universe": "mcu",
+    "scope": "MCU",
+    "acceptedAnswers": [
+      "doctor strange",
+      "dr strange",
+      "stephen strange"
+    ],
+    "ambiguousAnswers": [],
+    "filmIds": [
+      "doctor-strange"
+    ],
+    "spoilerYear": 2016,
+    "clues": [
+      "I travel to Nepal after a career-ending accident.",
+      "I train at Kamar-Taj.",
+      "I study the mystic arts.",
+      "A magical cloak assists me.",
+      "My name is Stephen Strange."
+    ],
+    "explanation": "Doctor Strange — Benedict Cumberbatch in Doctor Strange (2016).",
+    "sourceNotes": "Doctor Strange (2016); film and cast reference; encyclopedia doctor-strange",
+    "profile": "/character/doctor-strange"
+  },
+  {
+    "id": "guess-black-panther",
+    "portrayalId": "portrayal-black-panther-mcu",
+    "displayName": "Black Panther",
+    "actor": "Chadwick Boseman",
+    "universe": "mcu",
+    "scope": "MCU",
+    "acceptedAnswers": [
+      "black panther",
+      "tchalla",
+      "t challa"
+    ],
+    "ambiguousAnswers": [],
+    "filmIds": [
+      "black-panther"
+    ],
+    "spoilerYear": 2018,
+    "clues": [
+      "I face a challenge to my throne.",
+      "My home has advanced technology.",
+      "I use a suit made with vibranium technology.",
+      "I am Wakanda's protector.",
+      "My name is T'Challa."
+    ],
+    "explanation": "Black Panther — Chadwick Boseman in Black Panther (2018).",
+    "sourceNotes": "Black Panther (2018); film and cast reference; encyclopedia black-panther",
+    "profile": "/character/black-panther"
+  },
+  {
+    "id": "guess-shang-chi",
+    "portrayalId": "portrayal-shang-chi",
+    "displayName": "Shang-Chi",
+    "actor": "Simu Liu",
+    "universe": "mcu",
+    "scope": "MCU",
+    "acceptedAnswers": [
+      "shang chi",
+      "xu shang chi",
+      "shaun"
+    ],
+    "ambiguousAnswers": [],
+    "filmIds": [
+      "shang-chi"
+    ],
+    "spoilerYear": 2021,
+    "clues": [
+      "My childhood training is difficult to escape.",
+      "My family draws me back into a hidden world.",
+      "My father leads an organization associated with ten powerful objects.",
+      "I am a skilled martial artist.",
+      "I am portrayed by Simu Liu."
+    ],
+    "explanation": "Shang-Chi — Simu Liu in Shang-Chi and the Legend of the Ten Rings (2021).",
+    "sourceNotes": "Shang-Chi and the Legend of the Ten Rings (2021); film and cast reference; encyclopedia shang-chi",
+    "profile": "/character/shang-chi"
+  },
+  {
+    "id": "guess-spider-man",
+    "portrayalId": "portrayal-spider-man-mcu",
+    "displayName": "Spider-Man",
+    "actor": "Tom Holland",
+    "universe": "mcu",
+    "scope": "MCU",
+    "acceptedAnswers": [
+      "mcu spider man",
+      "tom holland spider man",
+      "spider man tom holland",
+      "mcu peter parker",
+      "peter parker mcu"
+    ],
+    "ambiguousAnswers": [
+      "spider man",
+      "peter parker"
+    ],
+    "filmIds": [
+      "captain-america-civil-war"
+    ],
+    "spoilerYear": 2016,
+    "clues": [
+      "I receive help from a billionaire inventor.",
+      "My first film appearance in this continuity involves a disagreement among heroes.",
+      "I join the airport confrontation in Civil War.",
+      "My suit has Stark technology.",
+      "Tom Holland portrays me."
+    ],
+    "explanation": "Spider-Man — Tom Holland in Captain America: Civil War (2016).",
+    "sourceNotes": "Captain America: Civil War (2016); film and cast reference; encyclopedia spider-man",
+    "profile": "/character/spider-man"
+  },
+  {
+    "id": "guess-spider-man-tobey-maguire",
+    "portrayalId": "portrayal-spider-man-raimi",
+    "displayName": "Spider-Man",
+    "actor": "Tobey Maguire",
+    "universe": "raimi-spiderman",
+    "scope": "Raimi-Verse",
+    "acceptedAnswers": [
+      "raimi spider man",
+      "tobey maguire spider man",
+      "spider man tobey maguire",
+      "raimi peter parker"
+    ],
+    "ambiguousAnswers": [
+      "spider man",
+      "peter parker"
+    ],
+    "filmIds": [
+      "spider-man-2002"
+    ],
+    "spoilerYear": 2002,
+    "clues": [
+      "I take photographs for a newspaper.",
+      "I produce webbing without mechanical web-shooters.",
+      "My best friend is Harry Osborn.",
+      "I face Norman Osborn's alter ego.",
+      "Tobey Maguire portrays me."
+    ],
+    "explanation": "Spider-Man — Tobey Maguire in Spider-Man (2002).",
+    "sourceNotes": "Spider-Man (2002); film and cast reference; encyclopedia spider-man-tobey-maguire",
+    "profile": "/character/spider-man-tobey-maguire"
+  },
+  {
+    "id": "guess-spider-man-andrew-garfield",
+    "portrayalId": "portrayal-spider-man-webb",
+    "displayName": "Spider-Man",
+    "actor": "Andrew Garfield",
+    "universe": "webb-spiderman",
+    "scope": "Webb-Verse",
+    "acceptedAnswers": [
+      "amazing spider man",
+      "andrew garfield spider man",
+      "spider man andrew garfield",
+      "webb spider man",
+      "webb peter parker"
+    ],
+    "ambiguousAnswers": [
+      "spider man",
+      "peter parker"
+    ],
+    "filmIds": [
+      "the-amazing-spider-man-2012"
+    ],
+    "spoilerYear": 2012,
+    "clues": [
+      "I investigate my parents' scientific past.",
+      "I build mechanical web-shooters.",
+      "I seek out Dr. Curt Connors.",
+      "I face the Lizard.",
+      "Andrew Garfield portrays me."
+    ],
+    "explanation": "Spider-Man — Andrew Garfield in The Amazing Spider-Man (2012).",
+    "sourceNotes": "The Amazing Spider-Man (2012); film and cast reference; encyclopedia spider-man-andrew-garfield",
+    "profile": "/character/spider-man-andrew-garfield"
+  },
+  {
+    "id": "guess-miles-morales-spider-verse",
+    "portrayalId": "portrayal-miles-morales-spiderverse",
+    "displayName": "Spider-Man",
+    "actor": "Shameik Moore (Voice)",
+    "universe": "sony-spiderverse",
+    "scope": "Spider-Verse",
+    "acceptedAnswers": [
+      "miles morales",
+      "miles spider man",
+      "spider man miles morales"
+    ],
+    "ambiguousAnswers": [
+      "spider man"
+    ],
+    "filmIds": [
+      "into-the-spider-verse-2018"
+    ],
+    "spoilerYear": 2018,
+    "clues": [
+      "I attend a new school in Brooklyn.",
+      "I have an uncle named Aaron.",
+      "I gain unusual abilities after a spider bite.",
+      "I can become invisible and produce a bioelectric strike.",
+      "I am the animated hero voiced by Shameik Moore."
+    ],
+    "explanation": "Spider-Man — Shameik Moore (Voice) in Spider-Man: Into the Spider-Verse (2018).",
+    "sourceNotes": "Spider-Man: Into the Spider-Verse (2018); film and cast reference; encyclopedia miles-morales-spider-verse",
+    "profile": "/character/miles-morales-spider-verse"
+  },
+  {
+    "id": "guess-spider-gwen-hailee-steinfeld",
+    "portrayalId": "portrayal-spider-gwen-spiderverse",
+    "displayName": "Spider-Gwen",
+    "actor": "Hailee Steinfeld (Voice)",
+    "universe": "sony-spiderverse",
+    "scope": "Spider-Verse",
+    "acceptedAnswers": [
+      "spider gwen",
+      "gwen stacy",
+      "spider woman gwen"
+    ],
+    "ambiguousAnswers": [],
+    "filmIds": [
+      "into-the-spider-verse-2018"
+    ],
+    "spoilerYear": 2018,
+    "clues": [
+      "I arrive from another animated reality.",
+      "Music is part of my life.",
+      "I wear a white hood as a Spider-hero.",
+      "My first name is Gwen.",
+      "Hailee Steinfeld voices me."
+    ],
+    "explanation": "Spider-Gwen — Hailee Steinfeld (Voice) in Spider-Man: Into the Spider-Verse (2018).",
+    "sourceNotes": "Spider-Man: Into the Spider-Verse (2018); film and cast reference; encyclopedia spider-gwen-hailee-steinfeld",
+    "profile": "/character/spider-gwen-hailee-steinfeld"
+  },
+  {
+    "id": "guess-spider-punk-daniel-kaluuya",
+    "portrayalId": "portrayal-spider-punk-daniel-kaluuya",
+    "displayName": "Spider-Punk",
+    "actor": "Daniel Kaluuya (Voice)",
+    "universe": "sony-spiderverse",
+    "scope": "Spider-Verse",
+    "acceptedAnswers": [
+      "spider punk",
+      "hobie brown"
+    ],
+    "ambiguousAnswers": [],
+    "filmIds": [
+      "across-the-spider-verse-2023"
+    ],
+    "spoilerYear": 2023,
+    "clues": [
+      "I resist the rules of powerful institutions.",
+      "My visual style resembles a collage.",
+      "A guitar accompanies my Spider-hero costume.",
+      "I am associated with punk music.",
+      "My name is Hobie Brown."
+    ],
+    "explanation": "Spider-Punk — Daniel Kaluuya (Voice) in Spider-Man: Across the Spider-Verse (2023).",
+    "sourceNotes": "Spider-Man: Across the Spider-Verse (2023); film and cast reference; encyclopedia spider-punk-daniel-kaluuya",
+    "profile": "/character/spider-punk-daniel-kaluuya"
+  },
+  {
+    "id": "guess-spot-jason-schwartzman",
+    "portrayalId": "portrayal-spot-jason-schwartzman",
+    "displayName": "The Spot",
+    "actor": "Jason Schwartzman (Voice)",
+    "universe": "sony-spiderverse",
+    "scope": "Spider-Verse",
+    "acceptedAnswers": [
+      "spot",
+      "the spot",
+      "jonathan ohnn",
+      "jonathan ohn"
+    ],
+    "ambiguousAnswers": [],
+    "filmIds": [
+      "across-the-spider-verse-2023"
+    ],
+    "spoilerYear": 2023,
+    "clues": [
+      "I used to work in a scientific facility.",
+      "An experiment changes my appearance.",
+      "My body is covered in unusual openings.",
+      "I use those openings as portals.",
+      "Jason Schwartzman voices me."
+    ],
+    "explanation": "The Spot — Jason Schwartzman (Voice) in Spider-Man: Across the Spider-Verse (2023).",
+    "sourceNotes": "Spider-Man: Across the Spider-Verse (2023); film and cast reference; encyclopedia spot-jason-schwartzman",
+    "profile": "/character/spot-jason-schwartzman"
+  },
+  {
+    "id": "guess-green-goblin-willem-dafoe",
+    "portrayalId": "portrayal-green-goblin-raimi",
+    "displayName": "Green Goblin",
+    "actor": "Willem Dafoe",
+    "universe": "raimi-spiderman",
+    "scope": "Raimi-Verse",
+    "acceptedAnswers": [
+      "green goblin",
+      "norman osborn",
+      "raimi green goblin"
+    ],
+    "ambiguousAnswers": [],
+    "filmIds": [
+      "spider-man-2002"
+    ],
+    "spoilerYear": 2002,
+    "clues": [
+      "I run a technology company.",
+      "I test an experimental enhancement on myself.",
+      "My son is Harry.",
+      "I use a glider and pumpkin-shaped weapons.",
+      "My name is Norman Osborn."
+    ],
+    "explanation": "Green Goblin — Willem Dafoe in Spider-Man (2002).",
+    "sourceNotes": "Spider-Man (2002); film and cast reference; encyclopedia green-goblin-willem-dafoe",
+    "profile": "/character/green-goblin-willem-dafoe"
+  },
+  {
+    "id": "guess-lizard-rhys-ifans",
+    "portrayalId": "portrayal-lizard-rhys-ifans",
+    "displayName": "The Lizard",
+    "actor": "Rhys Ifans",
+    "universe": "webb-spiderman",
+    "scope": "Webb-Verse",
+    "acceptedAnswers": [
+      "lizard",
+      "the lizard",
+      "curt connors",
+      "dr connors"
+    ],
+    "ambiguousAnswers": [],
+    "filmIds": [
+      "the-amazing-spider-man-2012"
+    ],
+    "spoilerYear": 2012,
+    "clues": [
+      "My research concerns regeneration.",
+      "I work at Oscorp.",
+      "I experiment with reptile biology.",
+      "My serum transforms my body.",
+      "My name is Curt Connors."
+    ],
+    "explanation": "The Lizard — Rhys Ifans in The Amazing Spider-Man (2012).",
+    "sourceNotes": "The Amazing Spider-Man (2012); film and cast reference; encyclopedia lizard-rhys-ifans",
+    "profile": "/character/lizard-rhys-ifans"
+  },
+  {
+    "id": "guess-wolverine-hugh-jackman",
+    "portrayalId": "portrayal-wolverine-fox",
+    "displayName": "Wolverine",
+    "actor": "Hugh Jackman",
+    "universe": "fox-xmen",
+    "scope": "X-Men (Fox)",
+    "acceptedAnswers": [
+      "wolverine",
+      "logan",
+      "fox wolverine",
+      "original wolverine"
+    ],
+    "ambiguousAnswers": [],
+    "filmIds": [
+      "x-men-2000"
+    ],
+    "spoilerYear": 2000,
+    "clues": [
+      "I am introduced as a wandering fighter.",
+      "I have gaps in my memory.",
+      "A metal coats my skeleton.",
+      "I heal rapidly and have retractable claws.",
+      "Hugh Jackman plays me in X-Men (2000)."
+    ],
+    "explanation": "Wolverine — Hugh Jackman in X-Men (2000).",
+    "sourceNotes": "X-Men (2000); film and cast reference; encyclopedia wolverine-hugh-jackman",
+    "profile": "/character/wolverine-hugh-jackman"
+  },
+  {
+    "id": "guess-magneto-ian-mckellen",
+    "portrayalId": "portrayal-magneto-mckellen",
+    "displayName": "Magneto",
+    "actor": "Ian McKellen",
+    "universe": "fox-xmen",
+    "scope": "X-Men (Fox)",
+    "acceptedAnswers": [
+      "magneto",
+      "erik lehnsherr",
+      "ian mckellen magneto"
+    ],
+    "ambiguousAnswers": [],
+    "filmIds": [
+      "x-men-2000"
+    ],
+    "spoilerYear": 2000,
+    "clues": [
+      "I experienced persecution as a child.",
+      "I disagree with Xavier's vision for mutants.",
+      "I lead a mutant faction.",
+      "I control metal.",
+      "Ian McKellen plays me in X-Men (2000)."
+    ],
+    "explanation": "Magneto — Ian McKellen in X-Men (2000).",
+    "sourceNotes": "X-Men (2000); film and cast reference; encyclopedia magneto-ian-mckellen",
+    "profile": "/character/magneto-ian-mckellen"
+  },
+  {
+    "id": "guess-nightcrawler-alan-cumming",
+    "portrayalId": "portrayal-nightcrawler-alan-cumming",
+    "displayName": "Nightcrawler",
+    "actor": "Alan Cumming",
+    "universe": "fox-xmen",
+    "scope": "X-Men (Fox)",
+    "acceptedAnswers": [
+      "nightcrawler",
+      "kurt wagner"
+    ],
+    "ambiguousAnswers": [],
+    "filmIds": [
+      "x2-2003"
+    ],
+    "spoilerYear": 2003,
+    "clues": [
+      "I have a striking blue appearance.",
+      "I am agile and have a tail.",
+      "I am encountered during a crisis involving mutant persecution.",
+      "I move between locations by teleportation.",
+      "My name is Kurt Wagner."
+    ],
+    "explanation": "Nightcrawler — Alan Cumming in X2: X-Men United (2003).",
+    "sourceNotes": "X2: X-Men United (2003); film and cast reference; encyclopedia nightcrawler-alan-cumming",
+    "profile": "/character/nightcrawler-alan-cumming"
+  },
+  {
+    "id": "guess-deadpool-ryan-reynolds",
+    "portrayalId": "portrayal-deadpool-fox",
+    "displayName": "Deadpool",
+    "actor": "Ryan Reynolds",
+    "universe": "fox-xmen",
+    "scope": "X-Men (Fox)",
+    "acceptedAnswers": [
+      "deadpool",
+      "wade wilson",
+      "2016 deadpool"
+    ],
+    "ambiguousAnswers": [],
+    "filmIds": [
+      "deadpool-2016"
+    ],
+    "spoilerYear": 2016,
+    "clues": [
+      "I work as a mercenary.",
+      "An experimental treatment transforms my body.",
+      "I heal rapidly.",
+      "I break the fourth wall.",
+      "My name is Wade Wilson."
+    ],
+    "explanation": "Deadpool — Ryan Reynolds in Deadpool (2016).",
+    "sourceNotes": "Deadpool (2016); film and cast reference; encyclopedia deadpool-ryan-reynolds",
+    "profile": "/character/deadpool-ryan-reynolds"
+  },
+  {
+    "id": "guess-domino-zazie-beetz",
+    "portrayalId": "portrayal-domino-zazie-beetz",
+    "displayName": "Domino",
+    "actor": "Zazie Beetz",
+    "universe": "fox-xmen",
+    "scope": "X-Men (Fox)",
+    "acceptedAnswers": [
+      "domino"
+    ],
+    "ambiguousAnswers": [],
+    "filmIds": [
+      "deadpool-2-2018"
+    ],
+    "spoilerYear": 2018,
+    "clues": [
+      "I apply to join an improvised team.",
+      "Dangerous situations often work in my favor.",
+      "I join X-Force.",
+      "My power is extraordinary luck.",
+      "Zazie Beetz portrays me."
+    ],
+    "explanation": "Domino — Zazie Beetz in Deadpool 2 (2018).",
+    "sourceNotes": "Deadpool 2 (2018); film and cast reference; encyclopedia domino-zazie-beetz",
+    "profile": "/character/domino-zazie-beetz"
+  },
+  {
+    "id": "guess-reed-richards-ioan-gruffudd",
+    "portrayalId": "portrayal-reed-richards-story",
+    "displayName": "Mister Fantastic",
+    "actor": "Ioan Gruffudd",
+    "universe": "story-fantastic-four",
+    "scope": "Story F4",
+    "acceptedAnswers": [
+      "mister fantastic 2005",
+      "mr fantastic 2005",
+      "2005 reed richards",
+      "reed richards 2005",
+      "ioan gruffudd mister fantastic"
+    ],
+    "ambiguousAnswers": [
+      "mister fantastic",
+      "mr fantastic",
+      "reed richards"
+    ],
+    "filmIds": [
+      "fantastic-four-2005"
+    ],
+    "spoilerYear": 2005,
+    "clues": [
+      "I lead a scientific project involving space.",
+      "Cosmic radiation changes my body.",
+      "My teammates include Ben Grimm and Sue Storm.",
+      "I stretch my limbs.",
+      "Ioan Gruffudd plays me in the 2005 film."
+    ],
+    "explanation": "Mister Fantastic — Ioan Gruffudd in Fantastic Four (2005).",
+    "sourceNotes": "Fantastic Four (2005); film and cast reference; encyclopedia reed-richards-ioan-gruffudd",
+    "profile": "/character/reed-richards-ioan-gruffudd"
+  },
+  {
+    "id": "guess-reed-richards-pedro-pascal",
+    "portrayalId": "portrayal-reed-richards-pedro-pascal",
+    "displayName": "Mister Fantastic (Earth-828)",
+    "actor": "Pedro Pascal",
+    "universe": "mcu-828",
+    "scope": "Earth-828",
+    "acceptedAnswers": [
+      "earth 828 reed richards",
+      "reed richards earth 828",
+      "mister fantastic 2025",
+      "2025 reed richards",
+      "reed richards 2025",
+      "pedro pascal mister fantastic",
+      "first steps reed richards"
+    ],
+    "ambiguousAnswers": [
+      "mister fantastic",
+      "mr fantastic",
+      "reed richards"
+    ],
+    "filmIds": [
+      "fantastic-four-first-steps"
+    ],
+    "spoilerYear": 2025,
+    "clues": [
+      "I am a scientist in a retro-futuristic reality.",
+      "My family includes a pilot and a rocky-skinned teammate.",
+      "I help face a cosmic threat.",
+      "My body stretches.",
+      "Pedro Pascal portrays me."
+    ],
+    "explanation": "Mister Fantastic (Earth-828) — Pedro Pascal in The Fantastic Four: First Steps (2025).",
+    "sourceNotes": "The Fantastic Four: First Steps (2025); film and cast reference; encyclopedia reed-richards-pedro-pascal",
+    "profile": "/character/reed-richards-pedro-pascal"
+  },
+  {
+    "id": "guess-the-thing-michael-chiklis",
+    "portrayalId": "portrayal-the-thing-story",
+    "displayName": "The Thing",
+    "actor": "Michael Chiklis",
+    "universe": "story-fantastic-four",
+    "scope": "Story F4",
+    "acceptedAnswers": [
+      "the thing",
+      "thing",
+      "ben grimm",
+      "2005 thing"
+    ],
+    "ambiguousAnswers": [],
+    "filmIds": [
+      "fantastic-four-2005"
+    ],
+    "spoilerYear": 2005,
+    "clues": [
+      "I join a mission into space.",
+      "I was a close friend of the mission's scientist.",
+      "Cosmic exposure changes my appearance.",
+      "My body resembles orange rock.",
+      "Michael Chiklis portrays me."
+    ],
+    "explanation": "The Thing — Michael Chiklis in Fantastic Four (2005).",
+    "sourceNotes": "Fantastic Four (2005); film and cast reference; encyclopedia the-thing-michael-chiklis",
+    "profile": "/character/the-thing-michael-chiklis"
+  },
+  {
+    "id": "guess-venom-tom-hardy",
+    "portrayalId": "portrayal-venom-sony",
+    "displayName": "Venom",
+    "actor": "Tom Hardy",
+    "universe": "sony-ssu",
+    "scope": "SSU",
+    "acceptedAnswers": [
+      "venom",
+      "eddie brock",
+      "tom hardy venom"
+    ],
+    "ambiguousAnswers": [],
+    "filmIds": [
+      "venom-2018"
+    ],
+    "spoilerYear": 2018,
+    "clues": [
+      "I am a journalist investigating a company.",
+      "I become bonded to an alien organism.",
+      "My companion speaks to me internally.",
+      "Together we have a dark symbiote form.",
+      "Tom Hardy portrays my human host."
+    ],
+    "explanation": "Venom — Tom Hardy in Venom (2018).",
+    "sourceNotes": "Venom (2018); film and cast reference; encyclopedia venom-tom-hardy",
+    "profile": "/character/venom-tom-hardy"
+  },
+  {
+    "id": "guess-blade-wesley-snipes",
+    "portrayalId": "portrayal-blade-snipes",
+    "displayName": "Blade",
+    "actor": "Wesley Snipes",
+    "universe": "trill-blade",
+    "scope": "Blade",
+    "acceptedAnswers": [
+      "blade",
+      "eric brooks",
+      "daywalker"
+    ],
+    "ambiguousAnswers": [],
+    "filmIds": [
+      "blade-1998"
+    ],
+    "spoilerYear": 1998,
+    "clues": [
+      "My mentor helps maintain my equipment.",
+      "I fight a hidden supernatural underworld.",
+      "My physiology differs from ordinary humans.",
+      "I hunt vampires and can tolerate daylight.",
+      "Wesley Snipes portrays me."
+    ],
+    "explanation": "Blade — Wesley Snipes in Blade (1998).",
+    "sourceNotes": "Blade (1998); film and cast reference; encyclopedia blade-wesley-snipes",
+    "profile": "/character/blade-wesley-snipes"
+  },
+  {
+    "id": "guess-ghost-rider-nicolas-cage",
+    "portrayalId": "portrayal-ghost-rider-nicolas-cage",
+    "displayName": "Ghost Rider",
+    "actor": "Nicolas Cage",
+    "universe": "sony-ghost-rider",
+    "scope": "Ghost Rider",
+    "acceptedAnswers": [
+      "ghost rider",
+      "johnny blaze"
+    ],
+    "ambiguousAnswers": [],
+    "filmIds": [
+      "ghost-rider-2007"
+    ],
+    "spoilerYear": 2007,
+    "clues": [
+      "I make a bargain involving my father's illness.",
+      "I perform motorcycle stunts.",
+      "A supernatural contract changes my life.",
+      "My head becomes a flaming skull.",
+      "My name is Johnny Blaze."
+    ],
+    "explanation": "Ghost Rider — Nicolas Cage in Ghost Rider (2007).",
+    "sourceNotes": "Ghost Rider (2007); film and cast reference; encyclopedia ghost-rider-nicolas-cage",
+    "profile": "/character/ghost-rider-nicolas-cage"
+  },
+  {
+    "id": "guess-daredevil-ben-affleck",
+    "portrayalId": "portrayal-daredevil-ben-affleck",
+    "displayName": "Daredevil",
+    "actor": "Ben Affleck",
+    "universe": "fox-daredevil",
+    "scope": "Daredevil (Fox)",
+    "acceptedAnswers": [
+      "daredevil",
+      "matt murdock",
+      "ben affleck daredevil"
+    ],
+    "ambiguousAnswers": [],
+    "filmIds": [
+      "daredevil-2003"
+    ],
+    "spoilerYear": 2003,
+    "clues": [
+      "An accident in childhood changes my senses.",
+      "I practice law.",
+      "I protect Hell's Kitchen.",
+      "I navigate using heightened senses.",
+      "My name is Matt Murdock."
+    ],
+    "explanation": "Daredevil — Ben Affleck in Daredevil (2003).",
+    "sourceNotes": "Daredevil (2003); film and cast reference; encyclopedia daredevil-ben-affleck",
+    "profile": "/character/daredevil-ben-affleck"
+  },
+  {
+    "id": "guess-punisher-thomas-jane",
+    "portrayalId": "portrayal-punisher-thomas-jane",
+    "displayName": "The Punisher (2004)",
+    "actor": "Thomas Jane",
+    "universe": "punisher-2004",
+    "scope": "Punisher (2004)",
+    "acceptedAnswers": [
+      "punisher 2004",
+      "2004 punisher",
+      "thomas jane punisher",
+      "frank castle 2004"
+    ],
+    "ambiguousAnswers": [
+      "punisher",
+      "the punisher",
+      "frank castle"
+    ],
+    "filmIds": [
+      "the-punisher-2004"
+    ],
+    "spoilerYear": 2004,
+    "clues": [
+      "I have a background in law enforcement.",
+      "I confront Howard Saint.",
+      "A tragedy involving my family shapes my campaign.",
+      "I wear a skull emblem.",
+      "Thomas Jane portrays me."
+    ],
+    "explanation": "The Punisher (2004) — Thomas Jane in The Punisher (2004).",
+    "sourceNotes": "The Punisher (2004); film and cast reference; encyclopedia punisher-thomas-jane",
+    "profile": "/character/punisher-thomas-jane"
+  },
+  {
+    "id": "guess-punisher-ray-stevenson",
+    "portrayalId": "portrayal-punisher-ray-stevenson",
+    "displayName": "The Punisher (War Zone)",
+    "actor": "Ray Stevenson",
+    "universe": "punisher-war-zone-2008",
+    "scope": "War Zone (2008)",
+    "acceptedAnswers": [
+      "punisher war zone",
+      "war zone punisher",
+      "punisher 2008",
+      "2008 punisher",
+      "ray stevenson punisher",
+      "frank castle 2008"
+    ],
+    "ambiguousAnswers": [
+      "punisher",
+      "the punisher",
+      "frank castle"
+    ],
+    "filmIds": [
+      "punisher-war-zone-2008"
+    ],
+    "spoilerYear": 2008,
+    "clues": [
+      "I conduct a campaign against organized crime.",
+      "A confrontation produces a disfigured adversary.",
+      "That adversary is known as Jigsaw.",
+      "I wear a skull emblem.",
+      "Ray Stevenson portrays me."
+    ],
+    "explanation": "The Punisher (War Zone) — Ray Stevenson in Punisher: War Zone (2008).",
+    "sourceNotes": "Punisher: War Zone (2008); film and cast reference; encyclopedia punisher-ray-stevenson",
+    "profile": "/character/punisher-ray-stevenson"
+  }
+]
