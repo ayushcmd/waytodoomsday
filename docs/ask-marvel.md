@@ -1,0 +1,20 @@
+# Ask Marvel — Issue #12, phase 1
+
+## Design decision
+The current project uses static Astro pages and React islands on Vercel. No Astro server adapter, AI credentials, external model, database, or spending authorization is present in this change. This PR implements a local, deterministic knowledge-base experience inside the existing enquiry widget. The label "Ask Marvel AI" is retained as requested, with an explicit "Local knowledge mode / Live AI is not enabled" disclosure. This is not a live LLM, general assistant, or completion of every Issue #12 requirement.
+
+## Data flow
+- Opening the widget loads the chat island and requests the public, prerendered `/api/ask-marvel/knowledge.json` snapshot (GET, no question in the URL). The snapshot is generated from published portrayals, universe, film and team data, approved movie fields, shared official watchlist, and existing Doomsday cast/evidence records.
+- Movie streaming/download fields, portraits, unpublished portrayals and arbitrary raw source objects are not included. No provider keys are needed. Browser Q&A uses deterministic matching; local answers cite actual character/team routes, the official watchlist, or allowlisted evidence links. No arbitrary HTML or URL execution.
+- Chat questions, turns and spoiler preference are in memory only. Clear and close discard the chat session. Switching tabs preserves chat and support draft. No questions are posted to any endpoint.
+- Enquiry retains its original Formspree destination, category options, payload, validation, and submission outcomes. It never shares chat state. Tests must mock Formspree to avoid sending real feedback.
+- The browser fetches public knowledge only when opened. There is no paid API to rate limit. Input is capped at 500 characters and sessions at 20 turns. The file is regenerated on builds.
+
+## Coverage and limitations
+Ask about named characters, actors, film appearances, alternate portrayals, named team rosters, watchlists, MCU phases, and recorded Doomsday evidence. Matching is heuristic and limited; follow-ups must name their subject again. Unsupported questions receive a Marvel-only redirect. Story and detailed powers require a released-film spoiler opt-in. Public identity, film appearance, and team lists can still imply crossover or membership spoilers. Cast answers distinguish confirmed records from preview, undisclosed, reported and unverified evidence; the snapshot does not live-check new announcements or the final theatrical cut.
+
+## Before enabling live AI (owner decision required)
+Compare current official provider pricing, region eligibility, quotas, data use/retention and hard budget controls. No provider has been selected; no cost estimates or free-tier entitlement are asserted in this PR. Choose Vercel serverless or an Astro on-demand endpoint while retaining prerendered pages. Approve the provider and budget explicitly. Add server-side-only credentials, validated same-origin POST contract, bounded retrieval/history/output, durable global and per-visitor rate limits, kill switch, privacy-minimal logging, timeout, XSS and injection defenses, structured citation validation and privacy disclosure specific to the chosen provider. Never send Formspree submissions to the provider. Keep local mode if those prerequisites are absent. Do not close #12 until the agreed live-AI scope and acceptance tests are complete.
+
+## Verification
+Run `npm test` and `npm run build`. Check the prerendered JSON and browser bundles for unrelated URL fields and credentials. In a Vercel preview: confirm one launcher; Chat default; tab switch retains drafts; no chat questions appear in Network; mock a successful/error Formspree submission; clear/close and reopen; keyboard arrows, Tab, Shift+Tab, Escape, return focus; load failure/retry; no horizontal overflow or hidden composer at 320/360/390/430px, desktop and mobile keyboard. Check existing watchlist progress and other pages. The new tests include deterministic answer fixtures and data boundary checks. This PR requires browser QA before merge.

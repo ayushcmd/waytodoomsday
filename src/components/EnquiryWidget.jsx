@@ -1,4 +1,5 @@
-import React, { useState, useEffect, useRef } from "react";
+import React, { lazy, Suspense, useState, useEffect, useRef } from "react";
+const AskMarvelChat = lazy(() => import("./AskMarvelChat.jsx"));
 
 const FORMSPREE_ENDPOINT = "https://formspree.io/f/mjyyvbal";
 
@@ -12,6 +13,8 @@ const ENQUIRY_TYPES = [
 
 export default function EnquiryWidget() {
   const [isOpen, setIsOpen] = useState(false);
+  const [activeMode, setActiveMode] = useState("chat");
+  const [viewport, setViewport] = useState(null);
   const [enquiryType, setEnquiryType] = useState(ENQUIRY_TYPES[0]);
   const [message, setMessage] = useState("");
   const [validationError, setValidationError] = useState("");
@@ -23,36 +26,73 @@ export default function EnquiryWidget() {
   const textareaRef = useRef(null);
   const triggerButtonRef = useRef(null);
 
-  // Close on Escape key press
+  const chatTabRef = useRef(null);
+  const enquiryTabRef = useRef(null);
+
+  // Shared modal: trap keyboard focus, lock background scrolling, restore focus on close.
   useEffect(() => {
-    function handleKeyDown(e) {
-      if (e.key === "Escape" && isOpen) {
+    if (!isOpen) return;
+    const previousOverflow = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    const focusable = () => Array.from(panelRef.current?.querySelectorAll(
+      'button:not([disabled]), a[href], input:not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])'
+    ) ?? []).filter(node => node.tabIndex >= 0 && node.getClientRects().length);
+    const onKey = (event) => {
+      if (event.key === "Escape") {
+        event.preventDefault();
         setIsOpen(false);
-        triggerButtonRef.current?.focus();
+      } else if (event.key === "Tab") {
+        const nodes = focusable();
+        if (!nodes.length) { event.preventDefault(); return; }
+        const first = nodes[0], last = nodes[nodes.length - 1];
+        if (event.shiftKey && (document.activeElement === first || !panelRef.current?.contains(document.activeElement))) {
+          event.preventDefault(); last.focus();
+        } else if (!event.shiftKey && (document.activeElement === last || !panelRef.current?.contains(document.activeElement))) {
+          event.preventDefault(); first.focus();
+        }
       }
-    }
-    window.addEventListener("keydown", handleKeyDown);
-    return () => window.removeEventListener("keydown", handleKeyDown);
+    };
+    const onFocus = (event) => {
+      if (!panelRef.current?.contains(event.target)) chatTabRef.current?.focus();
+    };
+    const vv = window.visualViewport;
+    const syncViewport = () => setViewport({
+      height: vv?.height ?? window.innerHeight,
+      top: vv?.offsetTop ?? 0,
+      keyboard: !!vv && window.innerHeight - vv.height > 100,
+    });
+    syncViewport();
+    vv?.addEventListener("resize", syncViewport);
+    vv?.addEventListener("scroll", syncViewport);
+    window.addEventListener("resize", syncViewport);
+    document.addEventListener("keydown", onKey);
+    document.addEventListener("focusin", onFocus);
+    const frame = requestAnimationFrame(() => chatTabRef.current?.focus());
+    return () => {
+      cancelAnimationFrame(frame);
+      document.body.style.overflow = previousOverflow;
+      vv?.removeEventListener("resize", syncViewport);
+      vv?.removeEventListener("scroll", syncViewport);
+      window.removeEventListener("resize", syncViewport);
+      document.removeEventListener("keydown", onKey);
+      document.removeEventListener("focusin", onFocus);
+      triggerButtonRef.current?.focus();
+    };
   }, [isOpen]);
 
-  // Focus textarea when panel opens
-  useEffect(() => {
-    if (isOpen) {
-      const timer = setTimeout(() => {
-        textareaRef.current?.focus();
-      }, 100);
-      return () => clearTimeout(timer);
-    }
-  }, [isOpen]);
-
+  const handleClose = () => setIsOpen(false);
   const toggleOpen = () => {
-    setIsOpen((prev) => !prev);
+    if (isOpen) handleClose();
+    else { setActiveMode("chat"); setIsOpen(true); }
     setShowTooltip(false);
   };
 
-  const handleClose = () => {
-    setIsOpen(false);
-    triggerButtonRef.current?.focus();
+  const handleTabKeys = (event) => {
+    if (!["ArrowLeft", "ArrowRight", "Home", "End"].includes(event.key)) return;
+    event.preventDefault();
+    const next = event.key === "Home" ? "chat" : event.key === "End" ? "enquiry" : activeMode === "chat" ? "enquiry" : "chat";
+    setActiveMode(next);
+    (next === "chat" ? chatTabRef : enquiryTabRef).current?.focus();
   };
 
   const handleSubmit = async (e) => {
@@ -128,6 +168,9 @@ export default function EnquiryWidget() {
         .enquiry-panel-animated {
           animation: enquiryPopIn 0.22s cubic-bezier(0.16, 1, 0.3, 1) forwards;
         }
+        @media (prefers-reduced-motion: reduce) {
+          .enquiry-panel-animated { animation: none; }
+        }
       `}</style>
 
       {/* Floating Trigger Button & Desktop Tooltip */}
@@ -147,7 +190,7 @@ export default function EnquiryWidget() {
               : "opacity-0 translate-x-2 pointer-events-none"
           }`}
         >
-          <span>Report a problem or ask a question</span>
+          <span>Ask Marvel or contact support</span>
           <div className="w-1.5 h-1.5 bg-black/90 border-t border-r border-white/15 transform rotate-45 ml-2 -mr-1"></div>
         </div>
 
@@ -161,11 +204,13 @@ export default function EnquiryWidget() {
           onFocus={() => setShowTooltip(true)}
           onBlur={() => setShowTooltip(false)}
           aria-label={
-            isOpen ? "Close enquiry modal" : "Report a problem or ask a question"
+            isOpen ? "Close Chat & Support" : "Ask Marvel or contact support"
           }
           aria-expanded={isOpen}
+          aria-controls={isOpen ? "chat-support-dialog" : undefined}
+          tabIndex={isOpen ? -1 : 0}
           aria-haspopup="dialog"
-          title="Report a problem or ask a question"
+          title="Ask Marvel or contact support"
           className={`relative group w-12 h-12 sm:w-13 sm:h-13 rounded-full flex items-center justify-center shadow-2xl transition-all duration-200 active:scale-95 focus:outline-none focus:ring-2 focus:ring-accent-bright focus:ring-offset-2 focus:ring-offset-black cursor-pointer ${
             isOpen
               ? "bg-[#1c1c20] text-white hover:bg-[#28282e] border border-white/25 shadow-black"
@@ -208,7 +253,7 @@ export default function EnquiryWidget() {
 
           {/* Pulse ring when closed */}
           {!isOpen && (
-            <span className="absolute -inset-1 rounded-full bg-accent-bright/25 animate-ping pointer-events-none -z-10" />
+            <span className="absolute -inset-1 rounded-full bg-accent-bright/25 motion-safe:animate-ping pointer-events-none -z-10" />
           )}
         </button>
       </div>
@@ -216,20 +261,23 @@ export default function EnquiryWidget() {
       {/* Backdrop & Enquiry Panel */}
       {isOpen && (
         <div
+          id="chat-support-dialog"
           role="dialog"
           aria-modal="true"
           aria-labelledby="enquiry-modal-title"
           className="fixed inset-0 z-[55] bg-black/60 backdrop-blur-sm flex items-end justify-center sm:justify-end p-3 sm:p-6 transition-opacity duration-200"
+          style={{ top: viewport?.top ?? 0, height: viewport ? viewport.height : "100dvh", bottom: "auto" }}
           onClick={handleClose}
         >
           <div
             ref={panelRef}
             onClick={(e) => e.stopPropagation()}
             style={{
-              maxHeight: "calc(100dvh - 6.5rem)",
-              marginBottom: "max(4.25rem, calc(env(safe-area-inset-bottom, 1.25rem) + 3.75rem))",
+              maxHeight: viewport?.keyboard ? "100%" : "calc(100% - max(4.25rem, calc(env(safe-area-inset-bottom, 0px) + 3.75rem)))",
+              marginBottom: viewport?.keyboard ? 0 : "max(4.25rem, calc(env(safe-area-inset-bottom, 0px) + 3.75rem))",
+              height: activeMode === "chat" ? "36rem" : undefined,
             }}
-            className="enquiry-panel-animated w-full sm:w-[390px] max-w-[420px] rounded-2xl bg-[#131317] border border-white/20 shadow-2xl shadow-black/95 flex flex-col text-left overflow-hidden"
+            className="enquiry-panel-animated min-h-0 w-full sm:w-[390px] max-w-[420px] rounded-2xl bg-[#131317] border border-white/20 shadow-2xl shadow-black/95 flex flex-col text-left overflow-hidden"
           >
             {/* Top Accent Gradient Bar */}
             <div className="h-1 w-full bg-gradient-to-r from-emerald-600 via-accent-bright to-emerald-500 rounded-t-2xl flex-shrink-0" />
@@ -238,25 +286,25 @@ export default function EnquiryWidget() {
             <div className="p-4 sm:p-5 border-b border-white/10 flex items-start justify-between gap-3 flex-shrink-0 bg-[#16161b]">
               <div>
                 <div className="inline-flex items-center gap-1.5 text-[10px] font-mono uppercase tracking-widest text-accent-bright font-semibold mb-1 px-2 py-0.5 rounded-full bg-accent-bright/10 border border-accent-bright/20">
-                  <span className="w-1.5 h-1.5 rounded-full bg-accent-bright animate-pulse" />
-                  Feedback & Support
+                  <span className="w-1.5 h-1.5 rounded-full bg-accent-bright motion-safe:animate-pulse" />
+                  Way to Doomsday
                 </div>
                 <h2
                   id="enquiry-modal-title"
                   className="font-display text-2xl tracking-wide text-white leading-none"
                 >
-                  WEBSITE <span className="text-accent-bright">ENQUIRY</span>
+                  CHAT &amp; <span className="text-accent-bright">SUPPORT</span>
                 </h2>
                 <p className="mt-1 text-xs text-muted leading-relaxed">
-                  Found a bug or have a question about this website? Let us know.
+                  Ask a Marvel question or send website feedback.
                 </p>
               </div>
 
               <button
                 type="button"
                 onClick={handleClose}
-                aria-label="Close enquiry modal"
-                className="text-muted hover:text-white p-1.5 rounded-lg hover:bg-white/10 transition-colors focus:outline-none focus:ring-1 focus:ring-accent-bright cursor-pointer"
+                aria-label="Close Chat & Support"
+                className="text-muted hover:text-white min-h-11 min-w-11 flex items-center justify-center rounded-lg hover:bg-white/10 transition-colors focus:outline-none focus:ring-1 focus:ring-accent-bright cursor-pointer"
               >
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
@@ -275,8 +323,31 @@ export default function EnquiryWidget() {
               </button>
             </div>
 
-            {/* Body (Scrollable) */}
-            <div className="p-4 sm:p-5 overflow-y-auto flex-1">
+            <div role="tablist" aria-label="Chat and support modes" onKeyDown={handleTabKeys}
+              className="mx-3 mt-2 grid grid-cols-2 gap-1 rounded-xl border border-white/10 bg-black/30 p-1 shrink-0">
+              {[
+                { id: "chat", title: "Ask Marvel AI", ref: chatTabRef },
+                { id: "enquiry", title: "Website Enquiry", ref: enquiryTabRef },
+              ].map(tab => (
+                <button key={tab.id} ref={tab.ref} id={tab.id + "-support-tab"} role="tab"
+                  type="button" aria-selected={activeMode === tab.id}
+                  aria-controls={tab.id + "-support-panel"} tabIndex={activeMode === tab.id ? 0 : -1}
+                  onClick={() => setActiveMode(tab.id)}
+                  className={`min-h-11 rounded-lg px-2 py-2 text-xs font-semibold transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent-bright ${activeMode === tab.id ? "bg-accent-bright text-black" : "text-neutral-300 hover:bg-white/10"}`}>
+                  {tab.title}
+                </button>
+              ))}
+            </div>
+            {/* Both modes remain mounted during the open session. Chat resets on close. */}
+            <div id="chat-support-panel" role="tabpanel" aria-labelledby="chat-support-tab"
+              hidden={activeMode !== "chat"} className={activeMode === "chat" ? "min-h-0 flex flex-col flex-1" : "hidden"}>
+              <Suspense fallback={<p role="status" className="p-4 text-sm text-muted">Loading Ask Marvel…</p>}>
+                <AskMarvelChat active={activeMode === "chat"} />
+              </Suspense>
+            </div>
+            <div id="enquiry-support-panel" role="tabpanel" aria-labelledby="enquiry-support-tab"
+              hidden={activeMode !== "enquiry"}
+              className={activeMode === "enquiry" ? "p-4 sm:p-5 overflow-y-auto flex-1 min-h-0 overscroll-contain" : "hidden"}>
               {status === "success" ? (
                 /* Success State */
                 <div className="py-6 px-2 flex flex-col items-center text-center">
@@ -476,7 +547,7 @@ export default function EnquiryWidget() {
                       />
                       <path d="M7 11V7a5 5 0 0 1 10 0v4" />
                     </svg>
-                    <span>Anonymous enquiry. No name or email collected.</span>
+                    <span>No name or email required. Avoid sensitive information.</span>
                   </div>
 
                   {/* Submit Button */}
