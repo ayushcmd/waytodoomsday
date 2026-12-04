@@ -58,7 +58,7 @@ export default function OfficialWatchlist() {
                 }`}>
                 <div className="w-12 h-16 shrink-0 rounded-md overflow-hidden bg-gradient-to-br from-green-950 to-zinc-900 flex items-center justify-center">
                   {item.poster ? (
-                    <img src={item.poster} alt="" loading="lazy" className="h-full w-full object-cover" />
+                    <img src={item.poster} alt="" loading="lazy" decoding="async" className="h-full w-full object-cover" />
                   ) : (
                     <span className="text-xs font-black text-white/70">X</span>
                   )}

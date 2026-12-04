@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from "react";
+import { observeActivity } from "../utils/visibleActivity.js";
 
 /**
  * Plays a looping playlist of clips as the background of whatever
@@ -17,15 +18,20 @@ export default function SectionVideo({ playlist = [], overlay = "strong" }) {
   const [index, setIndex] = useState(0);
   const isSingleClip = playlist.length === 1;
 
+  const source = playlist[index] ?? playlist[0];
   useEffect(() => {
     const video = videoRef.current;
-    if (!video || playlist.length === 0) return;
-    video.src = playlist[index];
-    video.play().catch(() => {
-      // Autoplay can be blocked until the first tap/scroll on some
-      // mobile browsers — it'll start playing on that interaction instead.
+    if (!video || !source) return;
+    return observeActivity(video, active => {
+      if (!active) {
+        video.pause();
+        return;
+      }
+      if (video.getAttribute("src") !== source) video.src = source;
+      // Muted autoplay can still be refused by browser policy.
+      video.play().catch(() => {});
     });
-  }, [index, playlist]);
+  }, [source]);
 
   // Only needed when there are 2+ clips to cycle through. With a single
   // clip, (0 + 1) % 1 always equals 0 — React sees no state change, the
@@ -51,7 +57,7 @@ export default function SectionVideo({ playlist = [], overlay = "strong" }) {
         className="absolute inset-0 w-full h-full object-cover"
         muted
         playsInline
-        autoPlay
+        preload="none"
         loop={isSingleClip}
         onEnded={handleEnded}
       />

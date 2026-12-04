@@ -58,19 +58,21 @@ const HERO_PLAYLIST = ["/bg/doomsday.mp4"];
     </div>
   </section>
 
-  <section class="relative overflow-hidden">
+  <section class="relative overflow-clip">
     <div class="starfield" aria-hidden="true">
-      <div class="stars stars-small"></div>
-      <div class="stars stars-medium"></div>
-      <div class="stars stars-large"></div>
+      <div class="starfield-viewport" data-starfield>
+        <div class="stars stars-small"></div>
+        <div class="stars stars-medium"></div>
+        <div class="stars stars-large"></div>
+      </div>
     </div>
     <main class="relative z-10 pt-10">
-      <App client:load />
+      <App client:visible={{ rootMargin: "700px" }} />
     </main>
   </section>
 
-  <OfficialWatchlist client:load />
-  <RoadToDoomsday client:load />
+  <OfficialWatchlist client:visible={{ rootMargin: "500px" }} />
+  <RoadToDoomsday client:visible={{ rootMargin: "500px" }} />
 
   
 </Layout>
@@ -94,16 +96,25 @@ const HERO_PLAYLIST = ["/bg/doomsday.mp4"];
     position: absolute;
     inset: 0;
     z-index: 0;
-    background: radial-gradient(ellipse at 50% 0%, rgba(120,255,170,0.04), transparent 60%);
-    overflow: hidden;
+    overflow: clip;
     pointer-events: none;
+  }
+
+  /* The sticky layer follows the viewport within the timeline, never the
+     height of the whole movie list. Clip without creating a scroll container. */
+  .starfield-viewport {
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    height: 100svh;
+    overflow: clip;
+    contain: paint;
+    background: radial-gradient(ellipse at 50% 0%, rgba(120,255,170,0.04), transparent 60%);
   }
 
   .stars {
     position: absolute;
-    inset: -50%;
-    width: 200%;
-    height: 200%;
+    inset: -220px;
     background-repeat: repeat;
   }
 
@@ -148,7 +159,19 @@ const HERO_PLAYLIST = ["/bg/doomsday.mp4"];
     to { opacity: 1; }
   }
 
+  .starfield-viewport:not([data-active="true"]) .stars {
+    animation-play-state: paused;
+  }
+
   @media (prefers-reduced-motion: reduce) {
     .stars { animation: none !important; }
   }
 </style>
+
+<script>
+  import { observeActivity } from "../utils/visibleActivity.js";
+  const viewport = document.querySelector<HTMLElement>("[data-starfield]");
+  if (viewport) {
+    observeActivity(viewport, active => { viewport.dataset.active = String(active); });
+  }
+</script>

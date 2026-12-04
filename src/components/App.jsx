@@ -1,4 +1,4 @@
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { motion } from "framer-motion";
 import movies from "../data/movies.json";
 import MovieCard from "./MovieCard.jsx";
@@ -8,6 +8,9 @@ import { useWatched } from "../hooks/useWatched.js";
 
 const VIEW_STORAGE_KEY = "waytodoomsday:view";
 const SORT_STORAGE_KEY = "waytodoomsday:sortMode";
+const movieSearchIndex = new Map(movies.map(item => [
+  item.id, `${item.title} ${item.desc} ${item.cast} ${item.year}`.toLowerCase()
+]));
 const BRAVE_DOWNLOAD_URL = "https://brave.com/download/";
 const BRAVE_DOWNLOAD_MOBILE_URL = "https://play.google.com/store/apps/details?id=com.brave.browser&hl=en_US&pli=1";
 
@@ -19,13 +22,15 @@ const FILTERS = [
 
 function loadView() {
   if (typeof window === "undefined") return "timeline";
-  const saved = window.localStorage.getItem(VIEW_STORAGE_KEY);
+  let saved;
+  try { saved = window.localStorage.getItem(VIEW_STORAGE_KEY); } catch { /* storage unavailable */ }
   return saved === "grid" || saved === "timeline" ? saved : "timeline";
 }
 
 function loadSortMode() {
   if (typeof window === "undefined") return "story";
-  const saved = window.localStorage.getItem(SORT_STORAGE_KEY);
+  let saved;
+  try { saved = window.localStorage.getItem(SORT_STORAGE_KEY); } catch { /* storage unavailable */ }
   return saved === "story" || saved === "release" ? saved : "story";
 }
 
@@ -94,18 +99,20 @@ export default function App() {
   const [query, setQuery] = useState("");
   const [typeFilter, setTypeFilter] = useState("all");
   const [activePhase, setActivePhase] = useState(null); // null = all phases
-  const [view, setView] = useState(loadView);
-  const [sortMode, setSortMode] = useState(loadSortMode);
+  const [view, setView] = useState("timeline");
+  const [sortMode, setSortMode] = useState("story");
+  // Match static HTML on hydration; restore preferences after mounting.
+  useEffect(() => { setView(loadView()); setSortMode(loadSortMode()); }, []);
   const { watchedMap, toggleWatched } = useWatched();
 
   const setViewPersisted = (v) => {
     setView(v);
-    window.localStorage.setItem(VIEW_STORAGE_KEY, v);
+    try { window.localStorage.setItem(VIEW_STORAGE_KEY, v); } catch { /* still usable */ }
   };
 
   const setSortModePersisted = (s) => {
     setSortMode(s);
-    window.localStorage.setItem(SORT_STORAGE_KEY, s);
+    try { window.localStorage.setItem(SORT_STORAGE_KEY, s); } catch { /* still usable */ }
   };
 
   const sorted = useMemo(() => {
@@ -119,8 +126,7 @@ export default function App() {
       if (typeFilter !== "all" && item.type !== typeFilter) return false;
       if (activePhase !== null && item.phase !== activePhase) return false;
       if (!q) return true;
-      const haystack = `${item.title} ${item.desc} ${item.cast} ${item.year}`.toLowerCase();
-      return haystack.includes(q);
+      return movieSearchIndex.get(item.id).includes(q);
     });
   }, [sorted, query, typeFilter, activePhase]);
 
@@ -254,12 +260,7 @@ export default function App() {
       {/* Timeline view */}
       {view === "timeline" && filtered.length > 0 && (
         <div className="relative max-w-5xl mx-auto px-4 sm:px-6 pb-16">
-          <motion.div
-            initial={{ scaleY: 0 }}
-            whileInView={{ scaleY: 1 }}
-            viewport={{ once: true }}
-            transition={{ duration: 1, ease: "easeOut" }}
-            style={{ transformOrigin: "top" }}
+          <div
             className="hidden md:block absolute left-1/2 top-0 bottom-0 w-1 -translate-x-1/2 bg-gradient-to-b from-accent-bright to-accent rounded-full shadow-[0_0_20px_rgba(237,29,36,0.25)]"
           />
 

@@ -56,3 +56,15 @@ body {
     scroll-behavior: auto !important;
   }
 }
+
+/* Keep the full catalogue in the DOM. Only skip painting fixed-ratio media
+   outside the viewport, without guessed card heights or scroll jumps. */
+.bounded-card-media { content-visibility: auto; contain: paint; }
+.movie-card { transition: transform .2s ease, border-color .3s ease; }
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .movie-card:hover { transform: translateY(-6px) scale(1.015); }
+}
+.movie-card button:active { transform: scale(.96); }
+@media (prefers-reduced-motion: reduce) {
+  .movie-card button:active, .bounded-card-media img { transform: none !important; }
+}

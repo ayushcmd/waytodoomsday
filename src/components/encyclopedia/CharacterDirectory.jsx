@@ -12,6 +12,8 @@ import {
   searchAndFilterPortrayals,
 } from "../../data/encyclopedia/index.js";
 
+const universeCounts = new Map(UNIVERSES.map(u => [u.id, PORTRAYALS.filter(p => p.universeId === u.id).length]));
+
 export default function CharacterDirectory() {
   const searchInputId = useId();
 
@@ -118,7 +120,7 @@ export default function CharacterDirectory() {
               All Multiverses ({PORTRAYALS.length})
             </button>
             {UNIVERSES.map((u) => {
-              const count = PORTRAYALS.filter((p) => p.universeId === u.id).length;
+              const count = universeCounts.get(u.id) ?? 0;
               if (count === 0) return null;
               const isActive = universe === u.id;
               return (

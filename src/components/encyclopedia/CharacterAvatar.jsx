@@ -62,7 +62,7 @@ export default function CharacterAvatar({
             }`}
           />
           {!loaded && (
-            <div className="absolute inset-0 bg-neutral-900 animate-pulse" />
+            <div className="absolute inset-0 bg-neutral-900" />
           )}
         </>
       ) : (

@@ -1,5 +1,6 @@
 import { useState, useEffect, useRef } from "react";
-import { motion, AnimatePresence } from "framer-motion";
+import { motion, AnimatePresence, useReducedMotion } from "framer-motion";
+import { observeActivity } from "../utils/visibleActivity.js";
 import { CHARACTERS } from "../data/characters.js";
 
 const AUTO_INTERVAL = 5000;
@@ -7,25 +8,26 @@ const AUTO_INTERVAL = 5000;
 export default function CharacterSpotlight() {
   const [index, setIndex] = useState(0);
   const [direction, setDirection] = useState(1);
-  const timerRef = useRef(null);
-
-  const resetTimer = () => {
-    if (timerRef.current) clearInterval(timerRef.current);
-    timerRef.current = setInterval(() => {
-      setDirection(1);
-      setIndex((i) => (i + 1) % CHARACTERS.length);
-    }, AUTO_INTERVAL);
-  };
+  const spotlightRef = useRef(null);
+  const reducedMotion = useReducedMotion();
+  const [paused, setPaused] = useState(false);
 
   useEffect(() => {
-    resetTimer();
-    return () => clearInterval(timerRef.current);
-  }, []);
+    let timer;
+    const stop = () => { clearInterval(timer); timer = undefined; };
+    const dispose = observeActivity(spotlightRef.current, active => {
+      stop();
+      if (active && !paused) timer = setInterval(() => {
+        setDirection(1);
+        setIndex(i => (i + 1) % CHARACTERS.length);
+      }, AUTO_INTERVAL);
+    });
+    return () => { dispose(); stop(); };
+  }, [index, paused]);
 
   const goTo = (newIndex, dir) => {
     setDirection(dir);
     setIndex(newIndex);
-    resetTimer();
   };
 
   const next = () => goTo((index + 1) % CHARACTERS.length, 1);
@@ -41,7 +43,8 @@ export default function CharacterSpotlight() {
 
   return (
     <motion.div
-      initial={{ opacity: 0, y: 24 }}
+      ref={spotlightRef}
+      initial={false}
       animate={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.6, delay: 0.3, ease: "easeOut" }}
       className="relative w-full max-w-xs mx-auto lg:mx-0 rounded-2xl overflow-hidden border border-white/15 bg-white/5 backdrop-blur-xl shadow-2xl shadow-black/60"
@@ -55,10 +58,11 @@ export default function CharacterSpotlight() {
             alt={current.name}
             custom={direction}
             variants={variants}
-            initial="enter"
+            initial={reducedMotion ? false : "enter"}
             animate="center"
-            exit="exit"
-            transition={{ duration: 0.4, ease: "easeOut" }}
+            exit={reducedMotion ? "center" : "exit"}
+            transition={{ duration: reducedMotion ? 0 : 0.4, ease: "easeOut" }}
+            decoding="async"
             className="absolute inset-0 w-full h-full object-cover"
           />
         </AnimatePresence>
@@ -100,6 +104,11 @@ export default function CharacterSpotlight() {
         >
           Watch {current.name} →
         </a>
+
+        <button type="button" aria-pressed={paused} onClick={() => setPaused(value => !value)}
+          className="block mx-auto mt-3 text-[10px] text-muted hover:text-white motion-reduce:hidden">
+          {paused ? "Resume rotation" : "Pause rotation"}
+        </button>
 
         {/* Dots */}
         <div className="flex items-center justify-center gap-1.5 mt-3">
