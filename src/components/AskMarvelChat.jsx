@@ -84,19 +84,21 @@ export default function AskMarvelChat({ active }) {
 
   return (
     <div className="flex min-h-0 flex-1 flex-col">
-      <div className="px-3 pt-2 pb-2 border-b border-white/10 shrink-0">
+      <div className="px-3 py-1 border-b border-white/10 shrink-0">
         <div className="flex items-center justify-between gap-2">
-          <span className="text-[11px] font-semibold text-accent-bright">Local knowledge mode</span>
-          <button type="button" onClick={clear} className="text-xs text-neutral-300 underline underline-offset-2 min-h-8 px-2 focus-visible:outline focus-visible:outline-accent-bright">Clear chat</button>
+          <p className="min-w-0 text-[11px] leading-tight text-muted">
+            <span className="font-semibold text-accent-bright">Local knowledge mode</span>
+            <span className="block sm:inline"> · Live AI off</span>
+          </p>
+          <button type="button" onClick={clear} className="shrink-0 min-h-9 px-2 text-xs text-neutral-300 underline underline-offset-2 focus-visible:outline focus-visible:outline-accent-bright">Clear chat</button>
         </div>
-        <p className="text-[11px] text-muted leading-snug">Live AI is not enabled. Answers use the site's reviewed Marvel records, not live news. Ask by character or film name.</p>
-        <label className="flex items-center gap-2 mt-2 text-xs text-neutral-300">
-          <input type="checkbox" checked={spoilers} onChange={e => setSpoilers(e.target.checked)} className="accent-green-400 h-4 w-4" />
-          Allow released-film story spoilers
+        <label className="flex items-center gap-2 min-h-8 text-xs text-neutral-300 cursor-pointer">
+          <input type="checkbox" checked={spoilers} onChange={e => setSpoilers(e.target.checked)} className="accent-green-400 h-4 w-4 shrink-0" />
+          Allow released-film spoilers
         </label>
       </div>
       <div role="log" aria-live="polite" aria-relevant="additions" aria-label="Marvel chat conversation"
-        className="min-h-0 flex-1 overflow-y-auto overscroll-contain space-y-3 p-3 text-sm">
+        className="min-h-0 flex-1 overflow-y-auto overscroll-contain space-y-3 px-3 py-2 text-sm [scrollbar-color:#52525b_transparent] [scrollbar-width:thin]">
         {!ready && !loadError && <p role="status" className="text-muted">Loading the Marvel knowledge base…</p>}
         {loadError && (
           <div role="alert" className="rounded-lg border border-red-400/30 bg-red-950/20 p-3 text-red-200">
@@ -107,7 +109,7 @@ export default function AskMarvelChat({ active }) {
         {!turns.length && ready && (
           <div className="space-y-2">
             <p className="rounded-xl border border-white/10 bg-white/5 p-3 text-neutral-200">
-              Welcome, Marvel fan! Explore characters, teams, movie appearances and the official Doomsday watchlist. I may ask you to specify a continuity.
+              Ask about characters, teams, movies or the Doomsday watchlist. Answers use the site's reviewed Marvel records, not live news.
             </p>
             {STARTERS.map(question => (
               <button key={question} type="button" onClick={() => send(question)}
@@ -141,7 +143,7 @@ export default function AskMarvelChat({ active }) {
         <div ref={endRef} aria-hidden="true" />
       </div>
       <form onSubmit={event => { event.preventDefault(); send(draft); }}
-        className="border-t border-white/10 p-3 bg-[#16161b] shrink-0">
+        className="border-t border-white/10 px-3 py-2 bg-[#16161b] shrink-0">
         {capped && <p role="status" className="text-xs text-muted mb-2">Session limit reached. Clear chat to ask more questions.</p>}
         <label className="sr-only" htmlFor="ask-marvel-question">Marvel question</label>
         <div className="flex items-end gap-2">
@@ -153,11 +155,11 @@ export default function AskMarvelChat({ active }) {
               }
             }}
             disabled={!ready || capped} placeholder="Ask a Marvel question…"
-            className="min-w-0 flex-1 resize-none rounded-xl bg-black/50 border border-white/15 px-3 py-2 text-base sm:text-sm text-white focus:outline-none focus:ring-1 focus:ring-accent-bright disabled:opacity-60" />
+            className="min-w-0 flex-1 resize-none rounded-xl bg-black/50 border border-white/15 px-3 py-1.5 text-base sm:text-sm text-white focus:outline-none focus:ring-1 focus:ring-accent-bright disabled:opacity-60" />
           <button type="submit" disabled={!ready || capped || !draft.trim()}
             className="min-h-11 px-3 rounded-lg bg-accent-bright text-black text-xs font-bold disabled:opacity-40 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-bright">{answerError ? "Retry" : "Send"}</button>
         </div>
-        <p className="text-[10px] text-muted mt-1 leading-snug">Questions stay in this browser session. Appearance and roster lists may imply crossover spoilers. <a className="underline" href="/privacy-policy" target="_blank" rel="noopener noreferrer">Privacy</a></p>
+        <p className="text-[10px] text-muted mt-1 leading-snug">Chat stays on this device. Lists may imply spoilers. <a className="underline" href="/privacy-policy" target="_blank" rel="noopener noreferrer">Privacy</a></p>
       </form>
     </div>
   );
