@@ -41,7 +41,8 @@ function MovieCard({ item, watched, onToggleWatched, layout = "timeline", sortMo
   const posterIsPlaceholder = item.poster?.includes("PLACEHOLDER");
   const timeLeft = useCountdown(item.releaseDate, cardRef);
   const pendingRelease = Boolean(item.releaseDate) && timeLeft === undefined;
-  const isUpcoming = pendingRelease || Boolean(timeLeft);
+  // A configured watch link makes the title available even during countdown hydration.
+  const isUpcoming = !item.link && (pendingRelease || Boolean(timeLeft));
 
   // Plain external link — set this per-movie in movies.json (e.g. "link": "https://...").
   const downloadUrl = item.link || null;

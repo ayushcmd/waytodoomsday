@@ -8,8 +8,10 @@ import CharacterSpotlight from "../components/CharacterSpotlight.jsx";
 import RoadToDoomsday from "../components/RoadToDoomsday.jsx";
 import OfficialWatchlist from "../components/OfficialWatchlist.jsx";
 import App from "../components/App.jsx";
+import movies from "../data/movies.json";
 
 const HERO_PLAYLIST = ["/bg/doomsday.mp4"];
+const doomsdayWatchUrl = movies.find(item => item.id === "avengers-doomsday")?.link;
 ---
 
 <Layout>
@@ -40,6 +42,13 @@ const HERO_PLAYLIST = ["/bg/doomsday.mp4"];
             <span class="text-xs uppercase tracking-widest text-muted">Countdown to release</span>
             <CountdownTimer client:load />
           </div>
+
+          {doomsdayWatchUrl && (
+            <a href={doomsdayWatchUrl} target="_blank" rel="noopener noreferrer"
+              class="relative inline-flex items-center justify-center gap-2 text-sm font-bold uppercase tracking-wide px-6 py-3 rounded-full bg-accent text-white hover:bg-accent-bright transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent-bright">
+              ▶ Watch Doomsday
+            </a>
+          )}
 
           <DoomsdayCastShowcase client:load />
 
