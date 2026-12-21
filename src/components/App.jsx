@@ -1,5 +1,5 @@
-import { useEffect, useMemo, useState } from "react";
-import { motion } from "framer-motion";
+import { useEffect, useMemo, useRef, useState } from "react";
+import { AnimatePresence, motion } from "framer-motion";
 import movies from "../data/movies.json";
 import MovieCard from "./MovieCard.jsx";
 import ProgressBar from "./ProgressBar.jsx";
@@ -101,9 +101,60 @@ export default function App() {
   const [activePhase, setActivePhase] = useState(null); // null = all phases
   const [view, setView] = useState("timeline");
   const [sortMode, setSortMode] = useState("story");
+  const [showDock, setShowDock] = useState(false);
+  const [mobileFiltersOpen, setMobileFiltersOpen] = useState(false);
+  const controlsRef = useRef(null);
+  const mainSearchRef = useRef(null);
+  const dockSearchRef = useRef(null);
   // Match static HTML on hydration; restore preferences after mounting.
   useEffect(() => { setView(loadView()); setSortMode(loadSortMode()); }, []);
+
+  // Show the floating bottom dock once the main controls bar scrolls above the viewport.
+  useEffect(() => {
+    const el = controlsRef.current;
+    if (!el || typeof IntersectionObserver === "undefined") return;
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        const scrolledPast = !entry.isIntersecting && entry.boundingClientRect.top < 0;
+        setShowDock(scrolledPast);
+        if (!scrolledPast) setMobileFiltersOpen(false);
+      },
+      { threshold: 0 }
+    );
+    observer.observe(el);
+    return () => observer.disconnect();
+  }, []);
+
+  // Keyboard shortcut: "/" or Ctrl/Cmd+K focuses the active search input.
+  useEffect(() => {
+    const onKeyDown = (e) => {
+      const target = e.target;
+      const isTyping =
+        target instanceof HTMLElement &&
+        (target.tagName === "INPUT" || target.tagName === "TEXTAREA" || target.isContentEditable);
+
+      if ((e.key === "k" && (e.ctrlKey || e.metaKey)) || (e.key === "/" && !isTyping)) {
+        e.preventDefault();
+        if (showDock && dockSearchRef.current) {
+          dockSearchRef.current.focus();
+        } else {
+          mainSearchRef.current?.focus();
+        }
+      } else if (e.key === "Escape" && mobileFiltersOpen) {
+        setMobileFiltersOpen(false);
+      }
+    };
+    window.addEventListener("keydown", onKeyDown);
+    return () => window.removeEventListener("keydown", onKeyDown);
+  }, [showDock, mobileFiltersOpen]);
+
   const { watchedMap, toggleWatched } = useWatched();
+
+  const activeFilterCount = (typeFilter !== "all" ? 1 : 0) + (sortMode !== "story" ? 1 : 0) + (view !== "timeline" ? 1 : 0);
+
+  const scrollToControls = () => {
+    controlsRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
+  };
 
   const setViewPersisted = (v) => {
     setView(v);
@@ -137,8 +188,8 @@ export default function App() {
 
   return (
     <div id="timeline" className="w-full scroll-mt-24">
-      {/* Controls row — glass panel */}
-      <div className="sticky top-3 z-30 max-w-6xl mx-auto px-4 sm:px-6 mb-4">
+      {/* Controls row — glass panel (un-stuck so it never clips under SiteNav) */}
+      <div ref={controlsRef} className="relative z-20 max-w-6xl mx-auto px-4 sm:px-6 mb-4 scroll-mt-24">
         <div className="flex flex-wrap items-center gap-3 justify-between rounded-2xl border border-white/10 bg-white/5 backdrop-blur-xl shadow-lg shadow-black/40 px-3 py-3">
           <div className="flex items-center gap-3 flex-wrap flex-1 min-w-[260px]">
             <div className="flex items-center gap-2 bg-white/10 rounded-xl px-3 py-2 min-w-[260px] flex-1 max-w-sm shadow-inner shadow-black/40">
@@ -147,12 +198,23 @@ export default function App() {
                 <circle cx="11" cy="11" r="6" />
               </svg>
               <input
+                ref={mainSearchRef}
                 value={query}
                 onChange={(e) => setQuery(e.target.value)}
                 placeholder="Search title, year, cast..."
                 aria-label="Search timeline"
                 className="bg-transparent outline-none text-sm w-full placeholder:text-muted/70"
               />
+              {query && (
+                <button
+                  type="button"
+                  onClick={() => setQuery("")}
+                  aria-label="Clear search"
+                  className="text-muted hover:text-white transition-colors px-1 text-base leading-none"
+                >
+                  ×
+                </button>
+              )}
             </div>
 
             <div className="relative flex items-center gap-1 flex-wrap" role="list" aria-label="Type filters">
@@ -301,6 +363,198 @@ export default function App() {
           ))}
         </div>
       )}
+
+      {/* Floating bottom dock (appears after scrolling past the main controls bar) */}
+      <AnimatePresence>
+        {showDock && (
+          <motion.div
+            initial={{ y: 90, opacity: 0 }}
+            animate={{ y: 0, opacity: 1 }}
+            exit={{ y: 90, opacity: 0 }}
+            transition={{ type: "spring", stiffness: 360, damping: 32 }}
+            className="fixed bottom-4 inset-x-0 z-30 pointer-events-none flex justify-center pl-3 pr-20 sm:px-6"
+          >
+            <div className="relative pointer-events-auto w-full max-w-4xl">
+              {/* Mobile filter popover */}
+              <AnimatePresence>
+                {mobileFiltersOpen && (
+                  <motion.div
+                    initial={{ y: 12, opacity: 0, scale: 0.98 }}
+                    animate={{ y: 0, opacity: 1, scale: 1 }}
+                    exit={{ y: 12, opacity: 0, scale: 0.98 }}
+                    transition={{ duration: 0.16, ease: "easeOut" }}
+                    className="md:hidden mb-2 rounded-2xl border border-white/15 bg-[#0e1012]/95 backdrop-blur-xl shadow-2xl shadow-black/60 p-3 flex flex-col gap-3"
+                  >
+                    <div className="flex flex-wrap items-center gap-1.5" role="group" aria-label="Filter by type">
+                      {FILTERS.map((f) => (
+                        <button
+                          key={f.key}
+                          type="button"
+                          onClick={() => setTypeFilter(f.key)}
+                          className={`text-[11px] font-bold uppercase tracking-wide px-3 py-1.5 rounded-full transition-colors ${
+                            typeFilter === f.key
+                              ? "bg-accent text-white"
+                              : "bg-white/10 text-muted hover:text-white"
+                          }`}
+                        >
+                          {f.label}
+                        </button>
+                      ))}
+                    </div>
+
+                    <div className="flex flex-wrap items-center gap-2">
+                      <div className="flex items-center gap-1 bg-white/10 rounded-xl p-1 flex-1 min-w-[160px]">
+                        {["story", "release"].map((s) => (
+                          <button
+                            key={s}
+                            type="button"
+                            onClick={() => setSortModePersisted(s)}
+                            aria-pressed={sortMode === s}
+                            className={`flex-1 px-2.5 py-1.5 rounded-lg text-[11px] font-bold uppercase tracking-wide transition-colors ${
+                              sortMode === s ? "bg-accent text-white" : "text-muted hover:text-white"
+                            }`}
+                          >
+                            {s === "story" ? "Story" : "Release"}
+                          </button>
+                        ))}
+                      </div>
+
+                      <div className="flex items-center gap-1 bg-white/10 rounded-xl p-1 flex-1 min-w-[140px]">
+                        {["timeline", "grid"].map((v) => (
+                          <button
+                            key={v}
+                            type="button"
+                            onClick={() => setViewPersisted(v)}
+                            aria-pressed={view === v}
+                            className={`flex-1 px-2.5 py-1.5 rounded-lg text-[11px] font-bold uppercase tracking-wide transition-colors ${
+                              view === v ? "bg-accent text-white" : "text-muted hover:text-white"
+                            }`}
+                          >
+                            {v === "timeline" ? "Timeline" : "Grid"}
+                          </button>
+                        ))}
+                      </div>
+                    </div>
+                  </motion.div>
+                )}
+              </AnimatePresence>
+
+              {/* Main floating dock bar */}
+              <div
+                role="region"
+                aria-label="Quick search and filter dock"
+                className="flex items-center gap-2 rounded-2xl border border-white/15 bg-[#0e1012]/90 backdrop-blur-xl shadow-2xl shadow-black/70 px-2.5 py-2"
+              >
+                {/* Synced search input */}
+                <div className="flex items-center gap-2 bg-white/10 rounded-xl px-2.5 py-1.5 flex-1 min-w-[120px] shadow-inner shadow-black/40">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" className="text-muted shrink-0">
+                    <path d="M21 21l-4.35-4.35" />
+                    <circle cx="11" cy="11" r="6" />
+                  </svg>
+                  <input
+                    ref={dockSearchRef}
+                    value={query}
+                    onChange={(e) => setQuery(e.target.value)}
+                    placeholder="Search... (/)"
+                    aria-label="Quick search timeline"
+                    className="bg-transparent outline-none text-xs sm:text-sm w-full placeholder:text-muted/70"
+                  />
+                  {query && (
+                    <button
+                      type="button"
+                      onClick={() => setQuery("")}
+                      aria-label="Clear search"
+                      className="text-muted hover:text-white transition-colors px-1 text-base leading-none"
+                    >
+                      ×
+                    </button>
+                  )}
+                </div>
+
+                {/* Desktop inline controls */}
+                <div className="hidden md:flex items-center gap-2 shrink-0">
+                  <div className="flex items-center gap-1 bg-white/5 rounded-xl p-1" role="group" aria-label="Quick type filters">
+                    {FILTERS.map((f) => (
+                      <button
+                        key={f.key}
+                        type="button"
+                        onClick={() => setTypeFilter(f.key)}
+                        className={`px-2.5 py-1.5 rounded-lg text-[11px] font-bold uppercase tracking-wide transition-colors ${
+                          typeFilter === f.key ? "bg-accent text-white" : "text-muted hover:text-white"
+                        }`}
+                      >
+                        {f.label}
+                      </button>
+                    ))}
+                  </div>
+
+                  <div className="flex items-center gap-1 bg-white/5 rounded-xl p-1" role="group" aria-label="Quick sort order">
+                    {["story", "release"].map((s) => (
+                      <button
+                        key={s}
+                        type="button"
+                        onClick={() => setSortModePersisted(s)}
+                        aria-pressed={sortMode === s}
+                        className={`px-2.5 py-1.5 rounded-lg text-[11px] font-bold uppercase tracking-wide transition-colors ${
+                          sortMode === s ? "bg-accent text-white" : "text-muted hover:text-white"
+                        }`}
+                      >
+                        {s === "story" ? "Story" : "Release"}
+                      </button>
+                    ))}
+                  </div>
+
+                  <div className="flex items-center gap-1 bg-white/5 rounded-xl p-1" role="group" aria-label="Quick layout view">
+                    {["timeline", "grid"].map((v) => (
+                      <button
+                        key={v}
+                        type="button"
+                        onClick={() => setViewPersisted(v)}
+                        aria-pressed={view === v}
+                        className={`px-2.5 py-1.5 rounded-lg text-[11px] font-bold uppercase tracking-wide transition-colors ${
+                          view === v ? "bg-accent text-white" : "text-muted hover:text-white"
+                        }`}
+                      >
+                        {v === "timeline" ? "Timeline" : "Grid"}
+                      </button>
+                    ))}
+                  </div>
+                </div>
+
+                {/* Mobile Filters toggle */}
+                <button
+                  type="button"
+                  onClick={() => setMobileFiltersOpen((prev) => !prev)}
+                  aria-expanded={mobileFiltersOpen}
+                  className={`md:hidden shrink-0 inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-xl text-[11px] font-bold uppercase tracking-wide border transition-colors ${
+                    mobileFiltersOpen || activeFilterCount > 0
+                      ? "bg-accent/20 border-accent/60 text-accent-bright"
+                      : "bg-white/10 border-white/10 text-white"
+                  }`}
+                >
+                  Filters
+                  {activeFilterCount > 0 && (
+                    <span className="inline-flex items-center justify-center w-4 h-4 rounded-full bg-accent text-white text-[10px]">
+                      {activeFilterCount}
+                    </span>
+                  )}
+                </button>
+
+                {/* Scroll back to top of controls */}
+                <button
+                  type="button"
+                  onClick={scrollToControls}
+                  title="Back to top"
+                  aria-label="Scroll back to top controls"
+                  className="shrink-0 inline-flex items-center justify-center w-8 h-8 rounded-xl bg-white/10 hover:bg-white/20 text-white transition-colors"
+                >
+                  ↑
+                </button>
+              </div>
+            </div>
+          </motion.div>
+        )}
+      </AnimatePresence>
     </div>
   );
 }

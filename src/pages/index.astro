@@ -2,6 +2,7 @@
 import Layout from "../layouts/Layout.astro";
 import SiteNav from "../components/SiteNav.astro";
 import CountdownTimer from "../components/CountdownTimer.jsx";
+import SecretWarsCountdown from "../components/SecretWarsCountdown.jsx";
 import DoomsdayCastShowcase from "../components/DoomsdayCastShowcase.jsx";
 import SectionVideo from "../components/SectionVideo.jsx";
 import CharacterSpotlight from "../components/CharacterSpotlight.jsx";
@@ -49,6 +50,8 @@ const doomsdayWatchUrl = movies.find(item => item.id === "avengers-doomsday")?.l
               ▶ Watch Doomsday
             </a>
           )}
+
+          <SecretWarsCountdown client:load />
 
           <DoomsdayCastShowcase client:load />
 

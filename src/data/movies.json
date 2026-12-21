@@ -701,5 +701,19 @@
     "releaseDate": "2026-12-18",
     "link": "https://drive.google.com/file/d/1rcjtH5gBhAk9WuBBmIel881VteEq0xmQ/view?usp=drivesdk",
     "play": ""
+  },
+  {
+    "id": "avengers-secret-wars",
+    "title": "Avengers: Secret Wars",
+    "type": "movie",
+    "year": 2027,
+    "phase": 6,
+    "chronologicalYear": 2031,
+    "poster": "/banner/secret-wars.jpg",
+    "desc": "The Multiverse Saga reaches its epic climax as heroes and villains collide on Battleworld.",
+    "cast": "Ensemble",
+    "releaseDate": "2027-12-17",
+    "link": "",
+    "play": ""
   }
 ]
